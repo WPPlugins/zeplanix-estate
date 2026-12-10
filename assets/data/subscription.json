@@ -1,0 +1,313 @@
+{
+  "author": "Zeplanix",
+  "product": "Zeplanix Estate Pro",
+  "translations": {
+    "en": {
+      "expiringSoon": {
+        "title": "Your subscription expires on {date}",
+        "body": "Renew to keep editing your Pro design and receiving updates and support.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "Your subscription has ended",
+        "body": "Your website keeps its last saved design. Pro design changes, updates and support are paused. Renew to use them again.",
+        "action": "renew"
+      },
+      "lockedSetting": "Available with an active Zeplanix Estate Pro subscription.",
+      "buttons": {
+        "renew": "Renew",
+        "viewSubscription": "View subscription",
+        "comparePlans": "Compare plans"
+      }
+    },
+    "nl": {
+      "expiringSoon": {
+        "title": "Je abonnement loopt af op {date}",
+        "body": "Verleng om je Pro-vormgeving te blijven aanpassen en updates en ondersteuning te ontvangen.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "Je abonnement is afgelopen",
+        "body": "Je website behoudt het laatst bewaarde ontwerp. Aanpassingen aan de Pro-vormgeving, updates en ondersteuning staan op slot. Verleng om ze weer te gebruiken.",
+        "action": "renew"
+      },
+      "lockedSetting": "Beschikbaar met een actief Zeplanix Estate Pro-abonnement.",
+      "buttons": {
+        "renew": "Verlengen",
+        "viewSubscription": "Abonnement bekijken",
+        "comparePlans": "Pakketten vergelijken"
+      }
+    },
+    "fr": {
+      "expiringSoon": {
+        "title": "Votre abonnement prend fin le {date}",
+        "body": "Renouvelez pour continuer à modifier l’apparence Pro et à bénéficier des mises à jour et de l’assistance.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "Votre abonnement a pris fin",
+        "body": "Votre site conserve sa dernière apparence enregistrée. Les modifications Pro, les mises à jour et l’assistance sont suspendues. Renouvelez pour y accéder de nouveau.",
+        "action": "renew"
+      },
+      "lockedSetting": "Disponible avec un abonnement Zeplanix Estate Pro actif.",
+      "buttons": {
+        "renew": "Renouveler",
+        "viewSubscription": "Voir l’abonnement",
+        "comparePlans": "Comparer les formules"
+      }
+    },
+    "de": {
+      "expiringSoon": {
+        "title": "Ihr Abonnement läuft am {date} ab",
+        "body": "Verlängern Sie, um die Pro-Gestaltung weiter zu bearbeiten und Updates und Support zu erhalten.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "Ihr Abonnement ist abgelaufen",
+        "body": "Ihre Website behält die zuletzt gespeicherte Gestaltung. Änderungen an der Pro-Gestaltung, Updates und Support sind gesperrt. Verlängern Sie, um sie wieder zu nutzen.",
+        "action": "renew"
+      },
+      "lockedSetting": "Mit einem aktiven Zeplanix Estate Pro-Abonnement verfügbar.",
+      "buttons": {
+        "renew": "Verlängern",
+        "viewSubscription": "Abonnement ansehen",
+        "comparePlans": "Tarife vergleichen"
+      }
+    },
+    "es": {
+      "expiringSoon": {
+        "title": "Tu suscripción vence el {date}",
+        "body": "Renueva para seguir editando el diseño Pro y recibir actualizaciones y asistencia.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "Tu suscripción ha terminado",
+        "body": "Tu sitio conserva el último diseño guardado. Los cambios de diseño Pro, las actualizaciones y la asistencia quedan en pausa. Renueva para volver a usarlos.",
+        "action": "renew"
+      },
+      "lockedSetting": "Disponible con una suscripción activa a Zeplanix Estate Pro.",
+      "buttons": {
+        "renew": "Renovar",
+        "viewSubscription": "Ver la suscripción",
+        "comparePlans": "Comparar planes"
+      }
+    },
+    "it": {
+      "expiringSoon": {
+        "title": "Il tuo abbonamento scade il {date}",
+        "body": "Rinnova per continuare a modificare l’aspetto Pro e ricevere aggiornamenti e assistenza.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "Il tuo abbonamento è scaduto",
+        "body": "Il tuo sito mantiene l’ultimo aspetto salvato. Le modifiche all’aspetto Pro, gli aggiornamenti e l’assistenza sono sospesi. Rinnova per usarli di nuovo.",
+        "action": "renew"
+      },
+      "lockedSetting": "Disponibile con un abbonamento attivo a Zeplanix Estate Pro.",
+      "buttons": {
+        "renew": "Rinnova",
+        "viewSubscription": "Vedi l’abbonamento",
+        "comparePlans": "Confronta i piani"
+      }
+    },
+    "pl": {
+      "expiringSoon": {
+        "title": "Subskrypcja wygasa {date}",
+        "body": "Odnowienie pozwoli dalej zmieniać wygląd Pro oraz korzystać z aktualizacji i pomocy.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "Subskrypcja wygasła",
+        "body": "Witryna zachowuje ostatnio zapisany wygląd. Zmiany wyglądu Pro, aktualizacje i pomoc są wstrzymane. Odnowienie przywróci do nich dostęp.",
+        "action": "renew"
+      },
+      "lockedSetting": "Opcja dostępna przy aktywnej subskrypcji Zeplanix Estate Pro.",
+      "buttons": {
+        "renew": "Odnów",
+        "viewSubscription": "Zobacz subskrypcję",
+        "comparePlans": "Porównaj pakiety"
+      }
+    },
+    "pt": {
+      "expiringSoon": {
+        "title": "A subscrição termina em {date}",
+        "body": "Renove para continuar a alterar o design Pro e receber atualizações e apoio.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "A subscrição terminou",
+        "body": "O site mantém o último design guardado. As alterações Pro, atualizações e apoio ficam suspensos. Renove para os reativar.",
+        "action": "renew"
+      },
+      "lockedSetting": "Disponível com uma subscrição ativa do Zeplanix Estate Pro.",
+      "buttons": {
+        "renew": "Renovar",
+        "viewSubscription": "Ver subscrição",
+        "comparePlans": "Comparar planos"
+      }
+    },
+    "cs": {
+      "expiringSoon": {
+        "title": "Předplatné končí {date}",
+        "body": "Obnovte předplatné pro další úpravy vzhledu Pro, aktualizace a podporu.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "Předplatné skončilo",
+        "body": "Web si zachová naposledy uložený vzhled. Úpravy Pro, aktualizace a podpora jsou pozastaveny. Obnovením je znovu zpřístupníte.",
+        "action": "renew"
+      },
+      "lockedSetting": "Dostupné s aktivním předplatným Zeplanix Estate Pro.",
+      "buttons": {
+        "renew": "Obnovit",
+        "viewSubscription": "Zobrazit předplatné",
+        "comparePlans": "Porovnat plány"
+      }
+    },
+    "ro": {
+      "expiringSoon": {
+        "title": "Abonamentul expiră la {date}",
+        "body": "Reînnoiți pentru a continua modificarea designului Pro și a primi actualizări și asistență.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "Abonamentul a expirat",
+        "body": "Site-ul păstrează ultimul design salvat. Modificările Pro, actualizările și asistența sunt suspendate. Reînnoiți pentru a le reactiva.",
+        "action": "renew"
+      },
+      "lockedSetting": "Disponibil cu un abonament activ Zeplanix Estate Pro.",
+      "buttons": {
+        "renew": "Reînnoiește",
+        "viewSubscription": "Vezi abonamentul",
+        "comparePlans": "Compară planurile"
+      }
+    },
+    "tr": {
+      "expiringSoon": {
+        "title": "Aboneliğiniz {date} tarihinde sona eriyor",
+        "body": "Pro tasarımını düzenlemeye, güncelleme ve destek almaya devam etmek için yenileyin.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "Aboneliğiniz sona erdi",
+        "body": "Web siteniz son kaydedilen tasarımı korur. Pro düzenlemeleri, güncellemeler ve destek duraklatılır. Yenileyerek tekrar kullanabilirsiniz.",
+        "action": "renew"
+      },
+      "lockedSetting": "Aktif Zeplanix Estate Pro aboneliğiyle kullanılabilir.",
+      "buttons": {
+        "renew": "Yenile",
+        "viewSubscription": "Aboneliği görüntüle",
+        "comparePlans": "Planları karşılaştır"
+      }
+    },
+    "ru": {
+      "expiringSoon": {
+        "title": "Подписка заканчивается {date}",
+        "body": "Продлите подписку, чтобы редактировать дизайн Pro и получать обновления и поддержку.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "Срок подписки истёк",
+        "body": "Сайт сохраняет последний сохранённый дизайн. Изменения Pro, обновления и поддержка приостановлены. Продлите подписку, чтобы возобновить их.",
+        "action": "renew"
+      },
+      "lockedSetting": "Доступно с активной подпиской Zeplanix Estate Pro.",
+      "buttons": {
+        "renew": "Продлить",
+        "viewSubscription": "Просмотреть подписку",
+        "comparePlans": "Сравнить планы"
+      }
+    },
+    "hr": {
+      "expiringSoon": {
+        "title": "Pretplata istječe {date}",
+        "body": "Obnovite za daljnje uređivanje Pro dizajna te primanje ažuriranja i podrške.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "Pretplata je istekla",
+        "body": "Web-stranica zadržava posljednji spremljeni dizajn. Pro izmjene, ažuriranja i podrška su zaustavljeni. Obnovite za ponovno korištenje.",
+        "action": "renew"
+      },
+      "lockedSetting": "Dostupno uz aktivnu pretplatu Zeplanix Estate Pro.",
+      "buttons": {
+        "renew": "Obnovi",
+        "viewSubscription": "Pogledaj pretplatu",
+        "comparePlans": "Usporedi pakete"
+      }
+    },
+    "sv": {
+      "expiringSoon": {
+        "title": "Din prenumeration löper ut {date}",
+        "body": "Förnya för att fortsätta ändra din Pro-design och få uppdateringar och support.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "Din prenumeration har löpt ut",
+        "body": "Webbplatsen behåller sin senast sparade design. Pro-ändringar, uppdateringar och support är pausade. Förnya för att använda dem igen.",
+        "action": "renew"
+      },
+      "lockedSetting": "Tillgängligt med en aktiv prenumeration på Zeplanix Estate Pro.",
+      "buttons": {
+        "renew": "Förnya",
+        "viewSubscription": "Visa prenumeration",
+        "comparePlans": "Jämför abonnemang"
+      }
+    },
+    "ar": {
+      "expiringSoon": {
+        "title": "ينتهي اشتراكك في {date}",
+        "body": "جدد لمتابعة تعديل تصميم Pro والحصول على التحديثات والدعم.",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "انتهى اشتراكك",
+        "body": "يحتفظ موقعك بآخر تصميم محفوظ. تتوقف تعديلات Pro والتحديثات والدعم مؤقتًا. جدد لاستخدامها مجددًا.",
+        "action": "renew"
+      },
+      "lockedSetting": "متاح مع اشتراك Zeplanix Estate Pro نشط.",
+      "buttons": {
+        "renew": "تجديد",
+        "viewSubscription": "عرض الاشتراك",
+        "comparePlans": "مقارنة الخطط"
+      }
+    },
+    "zh": {
+      "expiringSoon": {
+        "title": "您的订阅将于{date}到期",
+        "body": "续订即可继续修改Pro设计并获得更新和支持。",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "您的订阅已到期",
+        "body": "网站保留最后保存的设计。Pro设计修改、更新和支持暂停。续订后可恢复使用。",
+        "action": "renew"
+      },
+      "lockedSetting": "需要有效的Zeplanix Estate Pro订阅。",
+      "buttons": {
+        "renew": "续订",
+        "viewSubscription": "查看订阅",
+        "comparePlans": "比较方案"
+      }
+    },
+    "ja": {
+      "expiringSoon": {
+        "title": "契約は{date}に終了します",
+        "body": "更新するとProデザインの編集、アップデート、サポートを引き続き利用できます。",
+        "action": "renew"
+      },
+      "expired": {
+        "title": "契約が終了しました",
+        "body": "サイトは最後に保存したデザインを維持します。Proの変更、アップデート、サポートは停止中です。更新すると再開できます。",
+        "action": "renew"
+      },
+      "lockedSetting": "有効なZeplanix Estate Pro契約で利用できます。",
+      "buttons": {
+        "renew": "更新",
+        "viewSubscription": "契約を表示",
+        "comparePlans": "プランを比較"
+      }
+    }
+  },
+  "noticeDaysBeforeExpiration": 14
+}

@@ -1,0 +1,10 @@
+/* Zeplanix Estate: property fields box in the editor (1.0.5: moved from inline CSS). */
+.zxes-pbox{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:4px 18px}
+.zxes-pgh{grid-column:1/-1;margin:14px 0 2px;padding-top:12px;border-top:1px solid #e0e3e8;font-size:13px}
+.zxes-pgh:first-child{border:0;margin-top:0;padding-top:0}
+.zxes-pf label{display:block;font-weight:600;margin-bottom:4px}
+.zxes-pf input,.zxes-pf select,.zxes-pf textarea{width:100%}
+.zxes-pf small{display:block;color:#646970}
+.zxes-pf-gallery{grid-column:1/-1}
+.zxes-gal{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.zxes-gal img{width:72px;height:72px;object-fit:cover;border-radius:6px}

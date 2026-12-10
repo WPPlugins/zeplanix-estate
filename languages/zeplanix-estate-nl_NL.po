@@ -1,0 +1,1617 @@
+# Zeplanix Estate – nl_NL
+msgid ""
+msgstr ""
+"Project-Id-Version: Zeplanix Estate 1.0.4\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: zeplanix-estate\n"
+
+msgid "Back to the offer"
+msgstr "Terug naar het aanbod"
+
+msgid "View %d photo"
+msgstr "Bekijk %d foto"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Description"
+msgstr "Omschrijving"
+
+msgid "On this page"
+msgstr "Op deze pagina"
+
+msgid "Read more"
+msgstr "Lees meer"
+
+msgid "Highlights"
+msgstr "Troeven"
+
+msgid "Print version"
+msgstr "Afdrukversie"
+
+msgid "Download brochure"
+msgstr "Brochure downloaden"
+
+msgid "Similar properties"
+msgstr "Vergelijkbare panden"
+
+msgid "Your agent"
+msgstr "Je makelaar"
+
+msgid "Call the office"
+msgstr "Bel het kantoor"
+
+msgid "Highlights (one per line)"
+msgstr "Troeven (één per regel)"
+
+msgid "What is your message about?"
+msgstr "Waar gaat je bericht over?"
+
+msgid "More information"
+msgstr "Meer informatie"
+
+msgid "Something else"
+msgstr "Iets anders"
+
+msgid "Subject"
+msgstr "Onderwerp"
+
+msgid "Previous photo"
+msgstr "Vorige foto"
+
+msgid "Next photo"
+msgstr "Volgende foto"
+
+msgid "Compare"
+msgstr "Vergelijken"
+
+msgid "Grid"
+msgstr "Raster"
+
+msgid "List"
+msgstr "Lijst"
+
+msgid "Recently viewed"
+msgstr "Laatst bekeken"
+
+msgid "Clear comparison"
+msgstr "Vergelijking wissen"
+
+msgid "for rent"
+msgstr "te huur"
+
+msgid "for sale"
+msgstr "te koop"
+
+msgid "%1$s %2$s in %3$s"
+msgstr "%1$s %2$s in %3$s"
+
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+msgid "%1$s at %2$s. See photos, prices and details, and plan a visit."
+msgstr "%1$s bij %2$s. Bekijk foto's, prijzen en details, en plan een bezoek."
+
+msgid "Search by town"
+msgstr "Zoek per gemeente"
+
+msgid "Save as favourite"
+msgstr "Bewaren als favoriet"
+
+msgid "Show all properties"
+msgstr "Toon alle panden"
+
+msgid "Favourites"
+msgstr "Favorieten"
+
+msgid "Previous page"
+msgstr "Vorige pagina"
+
+msgid "Next page"
+msgstr "Volgende pagina"
+
+msgid "Page %1$d of %2$d"
+msgstr "Pagina %1$d van %2$d"
+
+msgid "Price from"
+msgstr "Prijs vanaf"
+
+msgid "No minimum"
+msgstr "Geen minimum"
+
+msgid "Price to"
+msgstr "Prijs tot"
+
+msgid "No maximum"
+msgstr "Geen maximum"
+
+msgid "%s or better"
+msgstr "%s of beter"
+
+msgid "Building type"
+msgstr "Bebouwing"
+
+msgid "Features"
+msgstr "Kenmerken"
+
+msgid "Available from %s"
+msgstr "Beschikbaar vanaf %s"
+
+msgid "Mandatory information"
+msgstr "Verplichte informatie"
+
+msgid "Reference"
+msgstr "Referentie"
+
+msgid "Width"
+msgstr "Breedte"
+
+msgid "Full screen width"
+msgstr "Volledige schermbreedte"
+
+msgid "Width of my WordPress theme"
+msgstr "Breedte van mijn WordPress-thema"
+
+msgid "Garden"
+msgstr "Tuin"
+
+msgid "Terrace"
+msgstr "Terras"
+
+msgid "Parking or garage"
+msgstr "Parking of garage"
+
+msgid "Solar panels"
+msgstr "Zonnepanelen"
+
+msgid "New build"
+msgstr "Nieuwbouw"
+
+msgid "Investment property"
+msgstr "Opbrengsteigendom"
+
+msgid "Available from"
+msgstr "Beschikbaar vanaf"
+
+msgid "Video (link)"
+msgstr "Video (link)"
+
+msgid "EPC certificate number"
+msgstr "EPC-certificaatnummer"
+
+msgid "Cadastral income (per year)"
+msgstr "Kadastraal inkomen (per jaar)"
+
+msgid "Planning permission"
+msgstr "Stedenbouwkundige vergunning"
+
+msgid "Subdivision permit"
+msgstr "Verkavelingsvergunning"
+
+msgid "Zoning"
+msgstr "Bestemming"
+
+msgid "Right of pre-emption"
+msgstr "Voorkooprecht"
+
+msgid "Planning summons or court order"
+msgstr "Dagvaarding of herstelvordering"
+
+msgid "Flood risk"
+msgstr "Overstromingsgevoeligheid"
+
+msgid "Flood scores (P-score / G-score)"
+msgstr "Overstromingsscores (P-score / G-score)"
+
+msgid "Asbestos certificate"
+msgstr "Asbestattest"
+
+msgid "Detached"
+msgstr "Open bebouwing"
+
+msgid "Semi-detached"
+msgstr "Halfopen bebouwing"
+
+msgid "Terraced"
+msgstr "Gesloten bebouwing"
+
+msgid "Not in a flood-risk area"
+msgstr "Niet overstromingsgevoelig"
+
+msgid "Possible flood risk"
+msgstr "Mogelijk overstromingsgevoelig"
+
+msgid "Flood-risk area"
+msgstr "Effectief overstromingsgevoelig"
+
+msgid "Not yet available"
+msgstr "Nog niet beschikbaar"
+
+msgid "Not required"
+msgstr "Niet vereist"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "No"
+msgstr "Nee"
+
+msgid "Price reduced"
+msgstr "Prijsdaling"
+
+msgid "Zeplanix Estate viewing requests"
+msgstr "Bezoekaanvragen Zeplanix Estate"
+
+msgid "Viewing requests"
+msgstr "Bezoekaanvragen"
+
+msgid "Show properties for sale and rent on your WordPress site. Help visitors find a property and request a viewing."
+msgstr "Toon panden te koop en te huur op je WordPress-site. Help bezoekers een pand te vinden en een bezoek aan te vragen."
+
+msgid "Zeplanix Estate"
+msgstr "Zeplanix Estate"
+
+msgid "https://zeplanix.com/"
+msgstr "https://zeplanix.com/nl/"
+
+msgid "Property showroom for sale and rent, and direct bookings for hotels, B&Bs, holiday homes, parks and campsites."
+msgstr "Showroom voor vastgoed te koop en te huur, en rechtstreeks boeken voor hotels, B&B's, vakantiehuizen, parken en campings."
+
+msgid "Zeplanix"
+msgstr "Zeplanix"
+
+msgid "Estate"
+msgstr "Estate"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "New property"
+msgstr "Nieuw pand"
+
+msgid "New accommodation"
+msgstr "Nieuw verblijf"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Setup wizard"
+msgstr "Installatiewizard"
+
+msgid "Properties"
+msgstr "Panden"
+
+msgid "Accommodations"
+msgstr "Verblijven"
+
+msgid "Room and unit types"
+msgstr "Kamer- en verblijfstypes"
+
+msgid "Overview"
+msgstr "Overzicht"
+
+msgid "Stay"
+msgstr "Stay"
+
+msgid "System"
+msgstr "Systeem"
+
+msgid "Free"
+msgstr "Gratis"
+
+msgid "Set up your website in four short steps."
+msgstr "Zet je website klaar in vier korte stappen."
+
+msgid "Start the setup wizard"
+msgstr "Installatiewizard starten"
+
+msgid "What would you like to do today?"
+msgstr "Wat wil je vandaag doen?"
+
+msgid "Your properties, accommodations and bookings in one place."
+msgstr "Je panden, verblijven en boekingen op één plek."
+
+msgid "Add property"
+msgstr "Pand toevoegen"
+
+msgid "Add accommodation"
+msgstr "Verblijf toevoegen"
+
+msgid "Properties online"
+msgstr "Panden online"
+
+msgid "Property drafts"
+msgstr "Pandconcepten"
+
+msgid "Accommodations online"
+msgstr "Verblijven online"
+
+msgid "Choose what you offer"
+msgstr "Kies wat je aanbiedt"
+
+msgid "Add your contact details"
+msgstr "Vul je contactgegevens in"
+
+msgid "Publish your first property"
+msgstr "Publiceer je eerste pand"
+
+msgid "Publish your first accommodation"
+msgstr "Publiceer je eerste verblijf"
+
+msgid "Add a room or unit type"
+msgstr "Voeg een kamer- of verblijfstype toe"
+
+msgid "Getting started"
+msgstr "Aan de slag"
+
+msgid "%1$d of %2$d done"
+msgstr "%1$d van %2$d klaar"
+
+msgid "Go to"
+msgstr "Snel naar"
+
+msgid "Homes, apartments and land for sale or rent."
+msgstr "Woningen, appartementen en grond te koop of te huur."
+
+msgid "Open properties"
+msgstr "Naar panden"
+
+msgid "Hotels, B&Bs, holiday homes, parks and campsites."
+msgstr "Hotels, B&B's, vakantiehuizen, parken en campings."
+
+msgid "Open accommodations"
+msgstr "Naar verblijven"
+
+msgid "What guests book: rooms, chalets, pitches or the whole home."
+msgstr "Wat gasten boeken: kamers, chalets, staanplaatsen of het hele huis."
+
+msgid "Open types"
+msgstr "Naar types"
+
+msgid "Country, currency, units, contact details and colour."
+msgstr "Land, valuta, eenheden, contactgegevens en kleur."
+
+msgid "Open settings"
+msgstr "Naar instellingen"
+
+msgid "Bookings, requests and the showroom page follow in the next versions."
+msgstr "Boekingen, aanvragen en de showroompagina volgen in de volgende versies."
+
+msgid "Estate: sale and rental"
+msgstr "Estate: verkoop en verhuur"
+
+msgid "Stay: overnight accommodation"
+msgstr "Stay: logies en verblijf"
+
+msgid "Country of your business"
+msgstr "Land van je bedrijf"
+
+msgid "Decides which legal fields we show, for example the energy label."
+msgstr "Bepaalt welke wettelijke velden we tonen, bijvoorbeeld het energielabel."
+
+msgid "Currency"
+msgstr "Valuta"
+
+msgid "Default for new properties and accommodations. You can change it per accommodation."
+msgstr "Standaard voor nieuwe panden en verblijven. Per verblijf aan te passen."
+
+msgid "Units"
+msgstr "Eenheden"
+
+msgid "Metric (m², km)"
+msgstr "Metrisch (m², km)"
+
+msgid "Imperial (ft², mi)"
+msgstr "Imperiaal (ft², mi)"
+
+msgid "Business name"
+msgstr "Bedrijfsnaam"
+
+msgid "E-mail for requests and bookings"
+msgstr "E-mail voor aanvragen en boekingen"
+
+msgid "Phone"
+msgstr "Telefoon"
+
+msgid "Brand colour"
+msgstr "Huisstijlkleur"
+
+msgid "Buttons and highlights in the admin and on your website."
+msgstr "Knoppen en accenten in het beheer en op je website."
+
+msgid "Saved."
+msgstr "Bewaard."
+
+msgid "What you offer"
+msgstr "Wat je aanbiedt"
+
+msgid "Turning an offer off only hides it in the menu. Your properties and accommodations stay."
+msgstr "Uitzetten verbergt het alleen in het menu. Je panden en verblijven blijven bewaard."
+
+msgid "Country, currency and units"
+msgstr "Land, valuta en eenheden"
+
+msgid "Business details"
+msgstr "Bedrijfsgegevens"
+
+msgid "Save"
+msgstr "Bewaren"
+
+msgid "You are not allowed to do this."
+msgstr "Je hebt hier geen toegang toe."
+
+msgid "Your offer"
+msgstr "Je aanbod"
+
+msgid "Country and currency"
+msgstr "Land en valuta"
+
+msgid "Ready"
+msgstr "Klaar"
+
+msgid "All set"
+msgstr "Klaar"
+
+msgid "Your website is ready for its first listing"
+msgstr "Je website is klaar voor je eerste aanbod"
+
+msgid "You can change every choice later under Settings."
+msgstr "Je kunt elke keuze later wijzigen onder Instellingen."
+
+msgid "Business"
+msgstr "Bedrijf"
+
+msgid "Add your first property"
+msgstr "Je eerste pand toevoegen"
+
+msgid "Add your first accommodation"
+msgstr "Je eerste verblijf toevoegen"
+
+msgid "Go to Start"
+msgstr "Naar Start"
+
+msgid "Step 1"
+msgstr "Stap 1"
+
+msgid "What do you offer?"
+msgstr "Wat bied je aan?"
+
+msgid "Choose everything that applies. A hotel with holiday homes, or an agency with a holiday park, is fine."
+msgstr "Kies alles wat van toepassing is. Een hotel met vakantiehuizen of een kantoor met een vakantiepark kan ook."
+
+msgid "Choose at least one offer."
+msgstr "Kies minstens één aanbod."
+
+msgid "Step 2"
+msgstr "Stap 2"
+
+msgid "Where are you based?"
+msgstr "Waar is je bedrijf gevestigd?"
+
+msgid "We use this for prices, units and the fields your country requires."
+msgstr "Dit gebruiken we voor prijzen, eenheden en de velden die je land verplicht."
+
+msgid "Step 3"
+msgstr "Stap 3"
+
+msgid "Your business details"
+msgstr "Je bedrijfsgegevens"
+
+msgid "Shown with your listings and used for notifications."
+msgstr "Zichtbaar bij je aanbod en gebruikt voor meldingen."
+
+msgid "Back"
+msgstr "Terug"
+
+msgid "Continue"
+msgstr "Verder"
+
+msgid "Property"
+msgstr "Pand"
+
+msgid "Edit property"
+msgstr "Pand bewerken"
+
+msgctxt "URL slug"
+msgid "property"
+msgstr "pand"
+
+msgid "Accommodation"
+msgstr "Verblijf"
+
+msgid "Edit accommodation"
+msgstr "Verblijf bewerken"
+
+msgctxt "URL slug"
+msgid "stay"
+msgstr "verblijf"
+
+msgid "Room or unit type"
+msgstr "Kamer- of verblijfstype"
+
+msgid "Add room or unit type"
+msgstr "Kamer- of verblijfstype toevoegen"
+
+msgid "Edit room or unit type"
+msgstr "Kamer- of verblijfstype bewerken"
+
+msgid "Property for sale"
+msgstr "Vastgoed te koop"
+
+msgid "Houses, apartments, land and commercial property."
+msgstr "Woningen, appartementen, grond en bedrijfsvastgoed."
+
+msgid "Long-term rental"
+msgstr "Woninghuur"
+
+msgid "Homes and apartments rented per month."
+msgstr "Woningen en appartementen per maand verhuurd."
+
+msgid "New-build projects"
+msgstr "Nieuwbouwprojecten"
+
+msgid "Projects with buildings, floors and units."
+msgstr "Projecten met gebouwen, verdiepingen en units."
+
+msgid "Hotel"
+msgstr "Hotel"
+
+msgid "Hotels and aparthotels with room types."
+msgstr "Hotels en aparthotels met kamertypes."
+
+msgid "B&B or guest rooms"
+msgstr "B&B of gastenkamers"
+
+msgid "A house with a few rooms, often with breakfast."
+msgstr "Een huis met enkele kamers, vaak met ontbijt."
+
+msgid "Holiday home or apartment"
+msgstr "Vakantiehuis of appartement"
+
+msgid "One or more self-contained homes, booked as a whole."
+msgstr "Eén of meer zelfstandige woningen, in hun geheel geboekt."
+
+msgid "Holiday park or resort"
+msgstr "Vakantiepark of resort"
+
+msgid "A park with chalets, lodges or cottages."
+msgstr "Een park met chalets, lodges of cottages."
+
+msgid "Camping and glamping"
+msgstr "Camping en glamping"
+
+msgid "Pitches, camper spots, tents and cabins."
+msgstr "Staanplaatsen, camperplaatsen, tenten en cabins."
+
+msgid "Belgium"
+msgstr "België"
+
+msgid "Netherlands"
+msgstr "Nederland"
+
+msgid "Luxembourg"
+msgstr "Luxemburg"
+
+msgid "Germany"
+msgstr "Duitsland"
+
+msgid "France"
+msgstr "Frankrijk"
+
+msgid "Spain"
+msgstr "Spanje"
+
+msgid "Italy"
+msgstr "Italië"
+
+msgid "Portugal"
+msgstr "Portugal"
+
+msgid "Austria"
+msgstr "Oostenrijk"
+
+msgid "Poland"
+msgstr "Polen"
+
+msgid "Czechia"
+msgstr "Tsjechië"
+
+msgid "Croatia"
+msgstr "Kroatië"
+
+msgid "Sweden"
+msgstr "Zweden"
+
+msgid "Switzerland"
+msgstr "Zwitserland"
+
+msgid "United Kingdom"
+msgstr "Verenigd Koninkrijk"
+
+msgid "Türkiye"
+msgstr "Turkije"
+
+msgid "United Arab Emirates"
+msgstr "Verenigde Arabische Emiraten"
+
+msgid "United States"
+msgstr "Verenigde Staten"
+
+msgid "Sale and rent"
+msgstr "Verkoop & verhuur"
+
+msgid "Stays"
+msgstr "Verblijven"
+
+msgid "Sale and rental"
+msgstr "Verkoop en verhuur"
+
+msgid "Overnight stays"
+msgstr "Logies en verblijf"
+
+msgid "Design"
+msgstr "Vormgeving"
+
+msgid "Requests"
+msgstr "Aanvragen"
+
+msgid "Price on request"
+msgstr "Prijs op aanvraag"
+
+msgid "per month"
+msgstr "per maand"
+
+msgid "For rent"
+msgstr "Te huur"
+
+msgid "For sale"
+msgstr "Te koop"
+
+msgid "%s bedroom"
+msgstr "%s slaapkamer"
+
+msgid "View"
+msgstr "Bekijken"
+
+msgid "Plan a visit"
+msgstr "Plan een bezoek"
+
+msgid "Offer"
+msgstr "Aanbod"
+
+msgid "Rent a home that fits"
+msgstr "Huur een woning die bij je past"
+
+msgid "Find a home that fits"
+msgstr "Vind een woning die bij je past"
+
+msgid "Town, street or keyword"
+msgstr "Plaats, straat of trefwoord"
+
+msgid "Search"
+msgstr "Zoeken"
+
+msgid "%s result"
+msgstr "%s resultaat"
+
+msgid "Sort"
+msgstr "Sorteren"
+
+msgid "Newest"
+msgstr "Nieuwste"
+
+msgid "Price low to high"
+msgstr "Prijs laag naar hoog"
+
+msgid "Price high to low"
+msgstr "Prijs hoog naar laag"
+
+msgid "Largest living area"
+msgstr "Grootste woonoppervlakte"
+
+msgid "Nothing matches these filters."
+msgstr "Niets gevonden met deze filters."
+
+msgid "Pages"
+msgstr "Pagina's"
+
+msgid "Filters"
+msgstr "Filters"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Maximum price"
+msgstr "Maximumprijs"
+
+msgid "Bedrooms"
+msgstr "Slaapkamers"
+
+msgid "Show results"
+msgstr "Toon resultaten"
+
+msgid "Clear filters"
+msgstr "Filters wissen"
+
+msgid "Photo %d"
+msgstr "Foto %d"
+
+msgid "Bathrooms"
+msgstr "Badkamers"
+
+msgid "Living area"
+msgstr "Woonoppervlakte"
+
+msgid "Plot area"
+msgstr "Perceeloppervlakte"
+
+msgid "Year built"
+msgstr "Bouwjaar"
+
+msgid "Energy"
+msgstr "Energie"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "Choose how your offer looks on your website. Colours, fonts, layout and cards change together."
+msgstr "Kies hoe je aanbod eruitziet op je website. Kleuren, lettertypes, indeling en kaarten veranderen samen."
+
+msgid "Overview page"
+msgstr "Overzichtspagina"
+
+msgid "Your offer is shown on this page:"
+msgstr "Je aanbod staat op deze pagina:"
+
+msgid "Place [zeplanix_estate] on any page, or let us create a page for you."
+msgstr "Zet [zeplanix_estate] op een pagina naar keuze, of laat ons een pagina voor je maken."
+
+msgid "Create overview page"
+msgstr "Overzichtspagina maken"
+
+msgid "Theme"
+msgstr "Thema"
+
+msgid "Zeplanix Estate Pro adds 27 more themes and 25 card styles."
+msgstr "Zeplanix Estate Pro voegt 27 extra thema's en 25 kaartstijlen toe."
+
+msgid "Our offer"
+msgstr "Ons aanbod"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Property type"
+msgstr "Soort pand"
+
+msgid "Price"
+msgstr "Prijs"
+
+msgid "Street and number (private)"
+msgstr "Straat en nummer (niet openbaar)"
+
+msgid "Postcode"
+msgstr "Postcode"
+
+msgid "Town"
+msgstr "Plaats"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Living area (m²)"
+msgstr "Woonoppervlakte (m²)"
+
+msgid "Plot area (m²)"
+msgstr "Perceeloppervlakte (m²)"
+
+msgid "Energy label"
+msgstr "Energielabel"
+
+msgid "Energy score (kWh/m² per year)"
+msgstr "Energiescore (kWh/m² per jaar)"
+
+msgid "Photos"
+msgstr "Foto's"
+
+msgid "Available"
+msgstr "Beschikbaar"
+
+msgid "Under option"
+msgstr "Onder optie"
+
+msgid "Sold"
+msgstr "Verkocht"
+
+msgid "Rented"
+msgstr "Verhuurd"
+
+msgid "House"
+msgstr "Woning"
+
+msgid "Villa"
+msgstr "Villa"
+
+msgid "Apartment"
+msgstr "Appartement"
+
+msgid "Building land"
+msgstr "Bouwgrond"
+
+msgid "Commercial property"
+msgstr "Handelspand"
+
+msgid "Garage or parking"
+msgstr "Garage of parkeerplaats"
+
+msgid "Property details"
+msgstr "Gegevens van het pand"
+
+msgid "Unknown"
+msgstr "Onbekend"
+
+msgid "e.g. 395.000 or 1.250"
+msgstr "bv. 395.000 of 1.250"
+
+msgid "Sale: total price. Rent: per month."
+msgstr "Koop: totaalprijs. Huur: per maand."
+
+msgid "Choose photos"
+msgstr "Foto's kiezen"
+
+msgid "The featured image is shown first."
+msgstr "De uitgelichte afbeelding komt eerst."
+
+msgid "Leave a field empty when it is unknown. Unknown values are not shown on your website."
+msgstr "Laat een veld leeg als je het niet weet. Onbekende waarden komen niet op je website."
+
+msgid "Request"
+msgstr "Aanvraag"
+
+msgid "New"
+msgstr "Nieuw"
+
+msgid "In progress"
+msgstr "In behandeling"
+
+msgid "Visit planned"
+msgstr "Bezoek gepland"
+
+msgid "Closed"
+msgstr "Afgesloten"
+
+msgid "Thank you. We received your request and will contact you to confirm a time."
+msgstr "Bedankt. We hebben je aanvraag ontvangen en nemen contact op om een moment te bevestigen."
+
+msgid "Please fill in your name and a valid e-mail address."
+msgstr "Vul je naam en een geldig e-mailadres in."
+
+msgid "Too many requests. Please try again later."
+msgstr "Te veel aanvragen. Probeer het later opnieuw."
+
+msgid "Name"
+msgstr "Naam"
+
+msgid "E-mail"
+msgstr "E-mail"
+
+msgid "Phone (optional)"
+msgstr "Telefoon (optioneel)"
+
+msgid "Preferred moment"
+msgstr "Voorkeursmoment"
+
+msgid "Question (optional)"
+msgstr "Vraag (optioneel)"
+
+msgid "Send request"
+msgstr "Aanvraag versturen"
+
+msgid "This property is not available."
+msgstr "Dit pand is niet beschikbaar."
+
+msgid "New viewing request: %s"
+msgstr "Nieuwe bezoekaanvraag: %s"
+
+msgid "A new request is waiting in Estate › Requests:"
+msgstr "Er wacht een nieuwe aanvraag in Estate › Aanvragen:"
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Question"
+msgstr "Vraag"
+
+msgid "None"
+msgstr "Geen"
+
+msgid "adds 39 more themes, 25 card styles and full control over colours, fonts, shape and layout."
+msgstr "voegt 39 extra thema's, 25 kaartstijlen en volledige controle over kleuren, lettertypes, vorm en indeling toe."
+
+msgid "Delete"
+msgstr "Verwijderen"
+
+msgid "Preview size"
+msgstr "Grootte van het voorbeeld"
+
+msgid "Computer"
+msgstr "Computer"
+
+msgid "Live preview"
+msgstr "Live voorbeeld"
+
+msgid "Create the overview page to see a live preview."
+msgstr "Maak de overzichtspagina om een live voorbeeld te zien."
+
+msgid "Not saved yet"
+msgstr "Nog niet bewaard"
+
+msgid "Latitude"
+msgstr "Breedtegraad"
+
+msgid "Longitude"
+msgstr "Lengtegraad"
+
+msgid "Show on the map"
+msgstr "Tonen op de kaart"
+
+msgid "As in Settings"
+msgstr "Zoals in Instellingen"
+
+msgid "Location on the map"
+msgstr "Ligging op de kaart"
+
+msgid "Exact location"
+msgstr "Exacte ligging"
+
+msgid "Approximate area only"
+msgstr "Alleen de buurt bij benadering"
+
+msgid "Do not show"
+msgstr "Niet tonen"
+
+msgid "Map"
+msgstr "Kaart"
+
+msgid "In this map area"
+msgstr "In dit kaartgebied"
+
+msgid "None of these properties has a location yet."
+msgstr "Geen van deze panden heeft al een ligging."
+
+msgid "Location"
+msgstr "Ligging"
+
+msgid "Location on the website"
+msgstr "Ligging op de website"
+
+msgid "Default for every property. You can change it per property. The exact address is never shown."
+msgstr "Standaard voor elk pand. Je kunt het per pand aanpassen. Het exacte adres wordt nooit getoond."
+
+msgid "Loading the map"
+msgstr "Kaart laden"
+
+msgid "After a click on \"Show map\" (recommended)"
+msgstr "Na een klik op \"Kaart tonen\" (aanbevolen)"
+
+msgid "Directly (only with your own cookie consent tool)"
+msgstr "Meteen (alleen met je eigen cookietool)"
+
+msgid "Map images come from an outside service, which sees the visitor's IP address."
+msgstr "De kaartbeelden komen van een externe dienst, die het IP-adres van de bezoeker ziet."
+
+msgid "Map images"
+msgstr "Kaartbeelden"
+
+msgid "Own map service"
+msgstr "Eigen kaartdienst"
+
+msgid "OpenStreetMap is free for normal use. For a busy website, choose a map service with your own key."
+msgstr "OpenStreetMap is gratis voor normaal gebruik. Kies voor een drukke website een kaartdienst met een eigen sleutel."
+
+msgid "Address of the map images"
+msgstr "Adres van de kaartbeelden"
+
+msgid "Only for your own map service. Must start with https:// and contain {z}, {x} and {y}."
+msgstr "Alleen voor je eigen kaartdienst. Moet beginnen met https:// en {z}, {x} en {y} bevatten."
+
+msgid "Credit line of the map service"
+msgstr "Bronvermelding van de kaartdienst"
+
+msgid "Find coordinates from the address"
+msgstr "Coördinaten zoeken via het adres"
+
+msgid "Sends street, postcode, town and country to OpenStreetMap (Nominatim) once. Check the result."
+msgstr "Stuurt straat, postcode, gemeente en land één keer naar OpenStreetMap (Nominatim). Controleer het resultaat."
+
+msgid "No location found. Fill in the coordinates by hand."
+msgstr "Geen ligging gevonden. Vul de coördinaten zelf in."
+
+msgid "Found. Check the location before you publish."
+msgstr "Gevonden. Controleer de ligging voor je publiceert."
+
+msgid "Searching…"
+msgstr "Zoeken…"
+
+msgid "Search in this area"
+msgstr "Zoek in dit gebied"
+
+msgid "Zoom in"
+msgstr "Inzoomen"
+
+msgid "Zoom out"
+msgstr "Uitzoomen"
+
+msgid "The map is loaded from %s. That service sees your IP address."
+msgstr "De kaart wordt geladen van %s. Die dienst ziet je IP-adres."
+
+msgid "Show map"
+msgstr "Kaart tonen"
+
+msgid "Remember my choice"
+msgstr "Onthoud mijn keuze"
+
+msgid "Approximate area. The office gives the exact address."
+msgstr "Buurt bij benadering. Het kantoor geeft het exacte adres."
+
+msgid "Locations are approximate"
+msgstr "Locaties bij benadering"
+
+msgid "Step %1$d of %2$d"
+msgstr "Stap %1$d van %2$d"
+
+msgid "Number of properties"
+msgstr "Aantal panden"
+
+msgid "Unit"
+msgstr "Unit"
+
+msgid "Removes the sample properties, accommodations and their photos. Your own content stays."
+msgstr "Verwijdert de voorbeeldpanden, -verblijven en hun foto's. Je eigen inhoud blijft staan."
+
+msgid "Remove all demo content?"
+msgstr "Alle demo-inhoud verwijderen?"
+
+msgid "Remove demo content"
+msgstr "Demo-inhoud verwijderen"
+
+msgid "Sample"
+msgstr "Voorbeeld"
+
+msgid "Set up your offer and design for your first property or accommodation."
+msgstr "Zet je aanbod en huisstijl klaar voor je eerste pand of verblijf."
+
+msgid "Demo content"
+msgstr "Demo-inhoud"
+
+msgid "Welcome"
+msgstr "Welkom"
+
+msgid "Office details"
+msgstr "Kantoorgegevens"
+
+msgid "Sales and rentals"
+msgstr "Verkoop en verhuur"
+
+msgid "Publish properties for sale and rent and receive viewing requests."
+msgstr "Publiceer panden te koop en te huur en ontvang bezoekaanvragen."
+
+msgid "Manage hotels, B&Bs, holiday homes, parks and campsites."
+msgstr "Beheer hotels, B&B’s, vakantiehuizen, parken en campings."
+
+msgid "Both"
+msgstr "Allebei"
+
+msgid "Manage properties and accommodation from the same Estate menu."
+msgstr "Beheer vastgoed en verblijven vanuit hetzelfde Estate-menu."
+
+msgid "Setup steps"
+msgstr "Stappen van de installatiewizard"
+
+msgid "Welcome to Zeplanix Estate"
+msgstr "Welkom bij Zeplanix Estate"
+
+msgid "Setup takes about 3 minutes."
+msgstr "De installatie duurt ongeveer 3 minuten."
+
+msgid "Choose which parts of Estate you want to use."
+msgstr "Kies welke onderdelen je in Estate wilt gebruiken."
+
+msgid "Choose your offer to continue."
+msgstr "Kies je aanbod om verder te gaan."
+
+msgid "Enter your office details"
+msgstr "Vul je kantoorgegevens in"
+
+msgid "Use an email address your team checks. That’s where viewing requests arrive."
+msgstr "Gebruik een e-mailadres dat je team opvolgt. Daar komen bezoekaanvragen binnen."
+
+msgid "Office name"
+msgstr "Naam van het kantoor"
+
+msgid "Enter a name and a valid email address."
+msgstr "Vul een naam en een geldig e-mailadres in."
+
+msgid "Choose a theme"
+msgstr "Kies een thema"
+
+msgid "See how photos, colours and cards work together. You can change your choice later under Design."
+msgstr "Bekijk hoe foto’s, kleuren en kaarten samenkomen. Je kunt je keuze later aanpassen in Vormgeving."
+
+msgid "Free themes"
+msgstr "Gratis thema’s"
+
+msgid "Pro preview"
+msgstr "Pro-voorbeeld"
+
+msgid "Preview a Pro theme. Your free choice stays selected."
+msgstr "Bekijk een Pro-thema. Je gratis keuze blijft geselecteerd."
+
+msgid "View preview"
+msgstr "Bekijk voorbeeld"
+
+msgid "Close preview"
+msgstr "Sluit voorbeeld"
+
+msgid "How would you like to start?"
+msgstr "Hoe wil je beginnen?"
+
+msgid "Explore the overview with sample content or start with your own data."
+msgstr "Bekijk het aanbod met voorbeeldinhoud of begin met je eigen gegevens."
+
+msgid "Import demo content"
+msgstr "Importeer demo-inhoud"
+
+msgid "Add 12 sample properties and 4 sample accommodations, with photos and descriptions."
+msgstr "Voeg 12 voorbeeldpanden en 4 voorbeeldverblijven toe, met foto’s en teksten."
+
+msgid "Start empty"
+msgstr "Begin leeg"
+
+msgid "Add your first property or accommodation yourself."
+msgstr "Voeg zelf je eerste pand of verblijf toe."
+
+msgid "Demo content is marked as sample content."
+msgstr "Demo-inhoud is herkenbaar als voorbeeld."
+
+msgid "The demo content could not be imported. Try again or start empty."
+msgstr "De demo-inhoud kon niet worden geïmporteerd. Probeer opnieuw of begin leeg."
+
+msgid "Start setup"
+msgstr "Start de installatie"
+
+msgid "Finish setup"
+msgstr "Installatie afronden"
+
+msgid "Zeplanix Estate is ready"
+msgstr "Zeplanix Estate staat klaar"
+
+msgid "Add your first property, view the overview or refine your design."
+msgstr "Voeg je eerste pand toe, bekijk het aanbodoverzicht of werk je vormgeving af."
+
+msgid "Sales, rentals and accommodation"
+msgstr "Verkoop, verhuur en verblijven"
+
+msgid "Imported"
+msgstr "Geïmporteerd"
+
+msgid "Started empty"
+msgstr "Leeg begonnen"
+
+msgid "View the overview"
+msgstr "Overzicht bekijken"
+
+msgid "Open Design"
+msgstr "Vormgeving openen"
+
+msgid "On"
+msgstr "Aan"
+
+msgid "Off"
+msgstr "Uit"
+
+msgid "Fill the frame"
+msgstr "Vul het kader"
+
+msgid "Show the whole photo"
+msgstr "Toon de hele foto"
+
+msgid "Gallery layout"
+msgstr "Galerij-indeling"
+
+msgid "Mosaic"
+msgstr "Mozaïek"
+
+msgid "Wide slider"
+msgstr "Brede slider"
+
+msgid "Compact slider"
+msgstr "Compacte slider"
+
+msgid "Gallery photo ratio"
+msgstr "Fotoverhouding in de galerij"
+
+msgid "Gallery photo framing"
+msgstr "Uitsnede in de galerij"
+
+msgid "Thumbnails"
+msgstr "Miniaturen"
+
+msgid "Photo transition"
+msgstr "Foto-overgang"
+
+msgid "Crossfade"
+msgstr "Vervagen"
+
+msgid "Slide"
+msgstr "Schuiven"
+
+msgid "Autoplay on the property page"
+msgstr "Automatisch afspelen op de pandpagina"
+
+msgid "Every 5 seconds"
+msgstr "Elke 5 seconden"
+
+msgid "Every 8 seconds"
+msgstr "Elke 8 seconden"
+
+msgid "Slider on property cards"
+msgstr "Slider op aanbodkaarten"
+
+msgid "Photos per card"
+msgstr "Foto’s per kaart"
+
+msgid "Card photo framing"
+msgstr "Uitsnede op de kaarten"
+
+msgid "Photo unavailable"
+msgstr "Foto niet beschikbaar"
+
+msgid "Open photos in full screen"
+msgstr "Open foto’s op volledig scherm"
+
+msgid "Pause slideshow"
+msgstr "Pauzeer de diavoorstelling"
+
+msgid "Zoom in or out"
+msgstr "In- of uitzoomen"
+
+msgid "Close photo viewer"
+msgstr "Sluit de fotoweergave"
+
+msgid "Play slideshow"
+msgstr "Speel de diavoorstelling af"
+
+msgid "Property page"
+msgstr "Pandpagina"
+
+msgid "Property cards"
+msgstr "Aanbodkaarten"
+
+msgid "Photo viewing mode"
+msgstr "Fotoweergave"
+
+msgid "Slider and full-screen viewer"
+msgstr "Slider en fotoviewer"
+
+msgid "Slider only"
+msgstr "Alleen slider"
+
+msgid "Full-screen viewer only"
+msgstr "Alleen fotoviewer"
+
+msgid "Delete all data when uninstalling"
+msgstr "Alle gegevens wissen bij verwijderen"
+
+msgid "Arrival"
+msgstr "Aankomst"
+
+msgid "Departure"
+msgstr "Vertrek"
+
+msgid "Guests"
+msgstr "Gasten"
+
+msgid "Complete all required fields."
+msgstr "Vul alle verplichte velden in."
+
+msgid "Choose a room type that fits your guest numbers."
+msgstr "Kies een kamertype dat past bij je aantal gasten."
+
+msgid "Arrival is not possible on this day. Choose another date."
+msgstr "Aankomen kan niet op deze dag. Kies een andere datum."
+
+msgid "You do not have permission to do this."
+msgstr "Je hebt geen toestemming om dit te doen."
+
+msgid "Room type"
+msgstr "Kamertype"
+
+msgid "Add room type"
+msgstr "Kamertype toevoegen"
+
+msgid "Address"
+msgstr "Adres"
+
+msgid "Time zone"
+msgstr "Tijdzone"
+
+msgid "Check-in from"
+msgstr "Inchecken vanaf"
+
+msgid "Check-out by"
+msgstr "Uitchecken vóór"
+
+msgid "House rules"
+msgstr "Huisregels"
+
+msgid "Price per night"
+msgstr "Prijs per nacht"
+
+msgid "Maximum guests per unit"
+msgstr "Maximum gasten per eenheid"
+
+msgid "Number of units"
+msgstr "Aantal eenheden"
+
+msgid "Amenities"
+msgstr "Voorzieningen"
+
+msgid "Minimum nights"
+msgstr "Minimumaantal nachten"
+
+msgid "Seasons"
+msgstr "Seizoenen"
+
+msgid "Add season"
+msgstr "Seizoen toevoegen"
+
+msgid "Start date"
+msgstr "Begindatum"
+
+msgid "End date"
+msgstr "Einddatum"
+
+msgid "Allowed arrival days"
+msgstr "Toegestane aankomstdagen"
+
+msgid "Closed dates"
+msgstr "Gesloten dagen"
+
+msgid "Close dates"
+msgstr "Dagen sluiten"
+
+msgid "Reopen dates"
+msgstr "Dagen heropenen"
+
+msgid "Inventory"
+msgstr "Voorraad"
+
+msgid "Available units"
+msgstr "Beschikbare eenheden"
+
+msgid "No room types yet"
+msgstr "Nog geen kamertypes"
+
+msgid "You have unsaved changes."
+msgstr "Je hebt niet-opgeslagen wijzigingen."
+
+msgid "Enter the price in the selected currency."
+msgstr "Voer de prijs in de gekozen munteenheid in."
+
+msgid "Count separate rooms or homes, not beds."
+msgstr "Tel afzonderlijke kamers of woningen, geen bedden."
+
+msgid "Dates and times use the accommodation’s time zone."
+msgstr "Datums en tijden volgen de tijdzone van het verblijf."
+
+msgid "Availability is prepared for the next 365 days."
+msgstr "De beschikbaarheid wordt voor de komende 365 dagen klaargezet."
+
+msgid "Enter a valid price of zero or more."
+msgstr "Voer een geldige prijs van nul of meer in."
+
+msgid "Enter a whole number of at least 1."
+msgstr "Voer een geheel getal van minimaal 1 in."
+
+msgid "These season dates overlap. Adjust the dates."
+msgstr "Deze seizoensdatums overlappen. Pas de datums aan."
+
+msgid "Delete season “{name}”?"
+msgstr "Seizoen ‘{name}’ verwijderen?"
+
+msgid "Changes could not be saved. Try again."
+msgstr "De wijzigingen konden niet worden opgeslagen. Probeer opnieuw."
+
+msgctxt "season name"
+msgid "Name"
+msgstr "Naam"
+
+msgid "The end date must be on or after the start date."
+msgstr "De einddatum moet op of na de begindatum liggen."
+
+msgid "The end date is the last night that is included."
+msgstr "De einddatum is de laatste nacht die meetelt."
+
+msgid "Leave price empty to use the room type’s price. Leave minimum nights empty to use the accommodation’s minimum."
+msgstr "Laat de prijs leeg om de prijs van het kamertype te gebruiken. Laat het minimumaantal nachten leeg om het minimum van het verblijf te gebruiken."
+
+msgid "Leave the end date empty to close a single night."
+msgstr "Laat de einddatum leeg om één nacht te sluiten."
+
+msgid "Fully booked"
+msgstr "Volgeboekt"
+
+msgid "Some nights have more bookings than units. Check the inventory."
+msgstr "Voor sommige nachten zijn er meer boekingen dan eenheden. Controleer de voorraad."
+
+msgid "Previous month"
+msgstr "Vorige maand"
+
+msgid "Next month"
+msgstr "Volgende maand"
+
+msgid "Choose month"
+msgstr "Kies maand"
+
+msgid "Selected night"
+msgstr "Geselecteerde nacht"
+
+msgid "Outside the inventory window"
+msgstr "Buiten de voorraadperiode"
+
+msgid "Inventory window: {start}–{end}."
+msgstr "Voorraadperiode: {start}–{end}."
+
+msgid "{available} of {capacity} units available"
+msgstr "{available} van {capacity} eenheden beschikbaar"
+
+msgid "One month at a time. Select a night for details."
+msgstr "Eén maand tegelijk. Selecteer een nacht voor details."
+
+msgid "Check availability"
+msgstr "Beschikbaarheid bekijken"
+
+msgid "Unavailable"
+msgstr "Niet beschikbaar"
+
+msgid "Total for your stay"
+msgstr "Totaal voor je verblijf"
+
+msgid "Price details"
+msgstr "Prijsopbouw"
+
+msgid "Booking reference"
+msgstr "Boekingsreferentie"
+
+msgid "Choose a departure date after your arrival date."
+msgstr "Kies een vertrekdatum na je aankomstdatum."
+
+msgid "Minimum number of nights: {nights}."
+msgstr "Minimumaantal nachten: {nights}."
+
+msgid "No availability for these dates and guest numbers. Try different dates."
+msgstr "Geen beschikbaarheid voor deze datums en dit aantal gasten. Probeer andere datums."
+
+msgid "Your selection is held until {time}."
+msgstr "Je keuze wordt tot {time} vastgehouden."
+
+msgid "Your hold has expired. Check availability again."
+msgstr "Je tijdelijke reservering is verlopen. Bekijk de beschikbaarheid opnieuw."
+
+msgid "Price or availability has changed. Review your selection before continuing."
+msgstr "Prijs of beschikbaarheid is gewijzigd. Bekijk je keuze voordat je doorgaat."
+
+msgid "Amount"
+msgstr "Bedrag"
+
+msgid "This could not be loaded. Try again."
+msgstr "Dit kon niet worden geladen. Probeer opnieuw."
+
+msgid "Choose your dates"
+msgstr "Kies je datums"
+
+msgid "Choose your room"
+msgstr "Kies je kamer"
+
+msgid "No availability this month."
+msgstr "Geen beschikbaarheid in deze maand."
+
+msgid "{date}, {status}"
+msgstr "{date}, {status}"
+
+msgid "Guests: {count}"
+msgstr "Gasten: {count}"
+
+msgid "Season"
+msgstr "Seizoen"
+
+msgid "Taxes and fees"
+msgstr "Belastingen en kosten"
+
+msgid "Choose an allowed arrival day."
+msgstr "Kies een toegestane aankomstdag."
+
+msgctxt "guest calendar night"
+msgid "Closed"
+msgstr "Gesloten"
+
+msgid "Your booking at {property} is confirmed"
+msgstr "Je boeking bij {property} is bevestigd"
+
+msgid "Hello {name},\n\nYour stay at {property} is confirmed. Check-in: {arrival_date}. Check-out: {departure_date}. Your booking reference is {booking_reference}.\n\nSee you soon,\n{office}"
+msgstr "Hoi {name},\n\nJe verblijf bij {property} is bevestigd. Aankomst: {arrival_date}. Vertrek: {departure_date}. Je boekingsnummer is {booking_reference}.\n\nTot binnenkort,\n{office}"
+
+msgid "Payment received for {property}"
+msgstr "Betaling ontvangen voor {property}"
+
+msgid "Hello {name},\n\nWe’ve received your payment of {amount} for {property}. Your booking reference is {booking_reference}.\n\nThank you,\n{office}"
+msgstr "Hoi {name},\n\nWe hebben je betaling van {amount} voor {property} ontvangen. Je boekingsnummer is {booking_reference}.\n\nDank je wel,\n{office}"
+
+msgid "See you in three days at {property}"
+msgstr "Over drie dagen zien we je bij {property}"
+
+msgid "Hello {name},\n\nYour stay at {property} begins on {date}. Check-in opens at {check_in_time}. Your booking reference is {booking_reference}. Let us know if you have any questions about arriving.\n\nSee you soon,\n{office}"
+msgstr "Hoi {name},\n\nJe verblijf bij {property} begint op {date}. Inchecken kan vanaf {check_in_time}. Je boekingsnummer is {booking_reference}. Laat het ons weten als je vragen hebt over je aankomst.\n\nTot snel,\n{office}"
+
+msgid "Your booking at {property} has been cancelled"
+msgstr "Je boeking bij {property} is geannuleerd"
+
+msgid "Hello {name},\n\nYour booking at {property}, reference {booking_reference}, for arrival on {date} has been cancelled. Reply to this email if you have any questions.\n\nKind regards,\n{office}"
+msgstr "Hoi {name},\n\nJe boeking bij {property} met nummer {booking_reference} en aankomst op {date} is geannuleerd. Heb je een vraag over de afhandeling? Reageer gerust op deze e-mail.\n\nGroet,\n{office}"
+
+msgid "Breakfast"
+msgstr "Ontbijt"
+
+msgid "Enter a whole number in the allowed range."
+msgstr "Voer een geheel getal binnen het toegestane bereik in."
+
+msgid "Wi-Fi"
+msgstr "Wifi"
+
+msgid "Request this stay"
+msgstr "Dit verblijf aanvragen"
+
+msgid "No payment now. The accommodation confirms availability and the price by email."
+msgstr "Je betaalt nu niets. Het verblijf bevestigt de beschikbaarheid en de prijs per e-mail."
+
+msgid "Thank you. We received your stay request and will contact you to confirm availability."
+msgstr "Bedankt. We hebben je verblijfsaanvraag ontvangen en nemen contact op om de beschikbaarheid te bevestigen."
+
+msgid "Viewing request"
+msgstr "Bezoekaanvraag"
+
+msgid "Stay request"
+msgstr "Verblijfsaanvraag"
+
+#. translators: %s: version number of Zeplanix Estate Pro, e.g. 1.4.1.
+#, php-format
+msgid "Online booking and payments are now part of Estate Pro + Stay. Install Zeplanix Estate Pro %s or later, or update to it, so guests can keep booking and paying online."
+msgstr "Online boeken en betalen horen nu bij Estate Pro + Stay. Installeer Zeplanix Estate Pro %s of nieuwer, of werk de plugin bij, zodat gasten online kunnen blijven boeken en betalen."
+
+msgid "Booking details"
+msgstr "Boekingsgegevens"
+
+msgid "Zeplanix Estate bookings"
+msgstr "Zeplanix Estate-boekingen"
+
+msgid "Upcoming or ongoing stay or unresolved payment problem: personal data for booking {reference} is kept for now."
+msgstr "Komend of lopend verblijf of onopgelost betaalprobleem: de persoonsgegevens van boeking {reference} blijven voorlopig bewaard."
+
+#: includes/admin.php
+msgid "Not now"
+msgstr "Niet nu"
+
+#: includes/admin.php
+msgid "Hide this notice"
+msgstr "Deze melding verbergen"

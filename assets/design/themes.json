@@ -1,0 +1,179 @@
+{
+  "themes": [
+    {
+      "id": "baksteenhof",
+      "name": {
+        "en": "Studio",
+        "nl": "Studio",
+        "fr": "Studio",
+        "de": "Studio",
+        "es": "Studio",
+        "it": "Studio",
+        "pl": "Studio",
+        "pt": "Studio",
+        "cs": "Studio",
+        "ro": "Studio",
+        "tr": "Studio",
+        "ru": "Studio",
+        "hr": "Studio",
+        "sv": "Studio",
+        "ar": "Studio",
+        "zh": "Studio",
+        "ja": "Studio"
+      },
+      "mode": "light",
+      "tokens": {
+        "bg": "#FFFFFF",
+        "surface": "#FFFFFF",
+        "ink": "#1D1D1F",
+        "muted": "#5E5E63",
+        "line": "#E5E5EA",
+        "accent": "#1D1D1F",
+        "accentInk": "#FFFFFF",
+        "heroBg": "#0B0C0E",
+        "heroInk": "#FFFFFF",
+        "heroGlow": "#3A3A3C",
+        "radius": 14,
+        "radiusButton": 999,
+        "shadow": "soft",
+        "fontHeading": "Bricolage Grotesque",
+        "fontBody": "DM Sans",
+        "headingWeight": 740,
+        "letterSpacing": -0.027
+      },
+      "layout": {
+        "intro": "entrance-aside",
+        "filterDock": "below",
+        "results": "even-three",
+        "density": "balanced",
+        "cardTreatment": "framed"
+      },
+      "preview": "baksteenhof.webp"
+    },
+    {
+      "id": "kalkgewelf",
+      "name": {
+        "en": "Mist",
+        "nl": "Mist",
+        "fr": "Mist",
+        "de": "Mist",
+        "es": "Mist",
+        "it": "Mist",
+        "pl": "Mist",
+        "pt": "Mist",
+        "cs": "Mist",
+        "ro": "Mist",
+        "tr": "Mist",
+        "ru": "Mist",
+        "hr": "Mist",
+        "sv": "Mist",
+        "ar": "Mist",
+        "zh": "Mist",
+        "ja": "Mist"
+      },
+      "mode": "light",
+      "tokens": {
+        "bg": "#F5F5F7",
+        "surface": "#FFFFFF",
+        "ink": "#1D1D1F",
+        "muted": "#5E5E63",
+        "line": "#E5E5EA",
+        "accent": "#3B4250",
+        "accentInk": "#FFFFFF",
+        "heroBg": "#F5F5F7",
+        "heroInk": "#1D1D1F",
+        "heroGlow": "#D2D2D7",
+        "radius": 5,
+        "radiusButton": 5,
+        "shadow": "none",
+        "fontHeading": "DM Sans",
+        "fontBody": "DM Sans",
+        "headingWeight": 600,
+        "letterSpacing": -0.03
+      },
+      "layout": {
+        "intro": "central-court",
+        "filterDock": "inset",
+        "results": "even-two",
+        "density": "open",
+        "cardTreatment": "outline"
+      },
+      "preview": "kalkgewelf.webp"
+    },
+    {
+      "id": "rietdak",
+      "name": {
+        "en": "Horizon",
+        "nl": "Horizon",
+        "fr": "Horizon",
+        "de": "Horizon",
+        "es": "Horizon",
+        "it": "Horizon",
+        "pl": "Horizon",
+        "pt": "Horizon",
+        "cs": "Horizon",
+        "ro": "Horizon",
+        "tr": "Horizon",
+        "ru": "Horizon",
+        "hr": "Horizon",
+        "sv": "Horizon",
+        "ar": "Horizon",
+        "zh": "Horizon",
+        "ja": "Horizon"
+      },
+      "mode": "light",
+      "tokens": {
+        "bg": "#EEF0F3",
+        "surface": "#FFFFFF",
+        "ink": "#1D1D1F",
+        "muted": "#5E5E63",
+        "line": "#E3E6EB",
+        "accent": "#0066CC",
+        "accentInk": "#FFFFFF",
+        "heroBg": "#14171C",
+        "heroInk": "#FFFFFF",
+        "heroGlow": "#3A3A3C",
+        "radius": 18,
+        "radiusButton": 999,
+        "shadow": "soft",
+        "fontHeading": "Bricolage Grotesque",
+        "fontBody": "DM Sans",
+        "headingWeight": 680,
+        "letterSpacing": -0.027
+      },
+      "layout": {
+        "intro": "central-court",
+        "filterDock": "inset",
+        "results": "even-three",
+        "density": "balanced",
+        "cardTreatment": "soft"
+      },
+      "preview": "rietdak.webp"
+    }
+  ],
+  "upsell": [
+    {
+      "id": "haardkamer",
+      "name": {
+        "en": "Noir",
+        "nl": "Noir",
+        "fr": "Noir",
+        "de": "Noir",
+        "es": "Noir",
+        "it": "Noir",
+        "pl": "Noir",
+        "pt": "Noir",
+        "cs": "Noir",
+        "ro": "Noir",
+        "tr": "Noir",
+        "ru": "Noir",
+        "hr": "Noir",
+        "sv": "Noir",
+        "ar": "Noir",
+        "zh": "Noir",
+        "ja": "Noir"
+      },
+      "preview": "haardkamer.webp"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+/* Logical component direction. Arabic: bundled Noto Sans Arabic (OFL, fonts/OFL-noto-sans-arabic.txt), loaded only for Arabic characters.
+   Chinese and Japanese: system fonts (no download, no external requests). Arrows are chosen per direction in PHP, never mirrored here. */
+@font-face{font-family:"Noto Sans Arabic";src:url(fonts/noto-sans-arabic-wght.woff2) format("woff2");font-weight:100 900;font-stretch:62.5% 100%;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0898-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF,U+10EFD-10EFF}
+.es[dir="rtl"],.zxes-dir-rtl .zxes{direction:rtl;text-align:start;--hf:"Noto Sans Arabic",Tahoma,"Geeza Pro",Arial,sans-serif!important;--bf:"Noto Sans Arabic",Tahoma,"Geeza Pro",Arial,sans-serif!important;line-height:1.65;letter-spacing:0}
+.es[dir="rtl"] input[type="email"],.es[dir="rtl"] input[type="tel"],.es[dir="rtl"] input[type="url"],.es[dir="rtl"] input[inputmode="numeric"]{direction:ltr;text-align:start;unicode-bidi:plaintext}
+.es[dir="rtl"] .es-pill,.es[dir="rtl"] .es-facts{unicode-bidi:plaintext}
+.es[dir="rtl"] .es-lprice,.es[dir="rtl"] .es-tools,.es[dir="rtl"] .es-tabs{flex-direction:row}
+.es[dir="rtl"] .es-dlgx{right:auto;left:14px}
+.es[dir="rtl"] [data-photo-prev]{left:auto;right:12px}
+.es[dir="rtl"] [data-photo-next]{right:auto;left:12px}
+.es[dir="rtl"] .es-map{direction:ltr}
+.es[dir="rtl"] .es-map .leaflet-popup-content{direction:rtl;text-align:start}
+.es[dir="rtl"] .es-crumbs svg{transform:scaleX(-1)}
+.es .es-price{font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:reduce){.es *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+.es[dir="rtl"] .es-utbl th{text-align:start}
+/* The full-width breakout must follow the containing block's inline direction. */
+html[dir="rtl"] .zxes-front.zxes-full{left:auto!important;right:auto!important;margin-left:0!important;margin-right:calc(50% - min(940px,50vw - 20px))!important}
+.zxes-dir-rtl .es-hp{left:0!important;right:auto!important;width:1px!important;height:1px!important;padding:0!important;margin:0!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap}
+.zxps-viewer[dir="rtl"]{direction:rtl;font-family:"Noto Sans Arabic",Tahoma,"Geeza Pro",Arial,sans-serif}
+
+@media(max-width:900px){html[dir="rtl"] .zxes-front.zxes-full{margin-right:calc(50% - 50vw + 8px)!important}}
+.zxps-viewer[dir="rtl"] [data-photo-count],.es[dir="rtl"] [data-photo-count]{direction:ltr;unicode-bidi:isolate}
+
+/* Chinese (Simplified) and Japanese: regional system fonts, so shared Han characters take the right regional form. */
+.es:lang(zh),.zxes:lang(zh),.zxps-viewer:lang(zh){--hf:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC","Noto Sans SC",sans-serif!important;--bf:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC","Noto Sans SC",sans-serif!important;line-height:1.6;letter-spacing:0}
+.es:lang(ja),.zxes:lang(ja),.zxps-viewer:lang(ja){--hf:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo","Noto Sans CJK JP","Source Han Sans JP","Noto Sans JP",sans-serif!important;--bf:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo","Noto Sans CJK JP","Source Han Sans JP","Noto Sans JP",sans-serif!important;line-height:1.65;letter-spacing:0}
+.zxps-viewer:lang(zh){font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+.zxps-viewer:lang(ja){font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","Noto Sans CJK JP",sans-serif}
+/* Direction-aware arrows (zxes_dir_icon). */
+.zxes-di{width:1em;height:1em;flex:none;vertical-align:-.125em}
+.es .es-pv .zxes-di{width:16px;height:16px;display:block}
+.es .es-back .zxes-di{width:15px;height:15px;vertical-align:-2px}
+.es-pop .zxes-di{width:13px;height:13px;vertical-align:-2px}
+.zxps-button .zxps-di{width:20px;height:20px;display:block}
+.es[dir="rtl"] .es-card:hover .es-act .es-i{transform:translateX(-4px)}
+/* 0.9.5 price font: themes with a fontPrice token (Pro style families) show amounts in that face, weight and tabular digits; other themes keep their look. */
+.es .es-price b,.es .es-po,.zxes-front .es-pin{font-family:var(--pf,var(--bf,inherit));font-variant-numeric:tabular-nums}
+.es .es-price b{font-weight:var(--pw,800)}
+.es .es-po{font-weight:var(--pw,800)}
+.zxes-front .es-pin{font-weight:var(--pw,700)}

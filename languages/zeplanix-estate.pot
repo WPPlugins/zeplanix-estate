@@ -1,0 +1,2104 @@
+# Copyright (C) 2026 Zeplanix
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Zeplanix Estate 0.9.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zeplanix-estate\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-12T09:19:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: zeplanix-estate\n"
+
+#. Plugin Name of the plugin
+#: zeplanix-estate.php
+msgid "Zeplanix Estate"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: zeplanix-estate.php
+msgid "https://zeplanix.com/"
+msgstr ""
+
+#. Description of the plugin
+#: zeplanix-estate.php
+msgid "Show properties for sale and rent on your WordPress site. Help visitors find a property and request a viewing."
+msgstr ""
+
+#. Author of the plugin
+#: zeplanix-estate.php
+msgid "Zeplanix"
+msgstr ""
+
+#: includes/admin.php:74
+#: includes/admin.php:226
+msgid "Start"
+msgstr ""
+
+#: includes/admin.php:76
+msgid "New property"
+msgstr ""
+
+#: includes/admin.php:79
+msgid "New accommodation"
+msgstr ""
+
+#: includes/admin.php:81
+#: includes/pages.php:194
+msgid "Design"
+msgstr ""
+
+#: includes/admin.php:82
+#: includes/pages.php:82
+#: includes/pages.php:147
+msgid "Settings"
+msgstr ""
+
+#: includes/admin.php:83
+#: includes/admin.php:226
+#: includes/wizard.php:50
+msgid "Setup wizard"
+msgstr ""
+
+#: includes/admin.php:139
+#: includes/pages.php:75
+#: includes/post-types.php:34
+#: includes/seo.php:161
+msgid "Properties"
+msgstr ""
+
+#: includes/admin.php:140
+#: includes/pages.php:78
+#: includes/post-types.php:57
+msgid "Accommodations"
+msgstr ""
+
+#: includes/admin.php:141
+#: includes/pages.php:44
+#: includes/pages.php:79
+#: includes/post-types.php:81
+msgid "Room and unit types"
+msgstr ""
+
+#: includes/admin.php:142
+#: includes/requests.php:19
+msgid "Requests"
+msgstr ""
+
+#: includes/admin.php:166
+msgid "Overview"
+msgstr ""
+
+#: includes/admin.php:167
+msgid "Sale and rent"
+msgstr ""
+
+#: includes/admin.php:168
+msgid "Stays"
+msgstr ""
+
+#: includes/admin.php:169
+#: includes/pages.php:147
+msgid "System"
+msgstr ""
+
+#: includes/data-removal.php:5
+msgid "Delete all data when uninstalling"
+msgstr ""
+
+#: includes/demo.php:186
+#: includes/pages.php:171
+#: includes/pages.php:240
+#: includes/pages.php:253
+#: includes/wizard.php:146
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/demo.php:202
+#: includes/wizard.php:17
+#: includes/wizard.php:116
+msgid "Demo content"
+msgstr ""
+
+#: includes/demo.php:202
+msgid "Removes the sample properties, accommodations and their photos. Your own content stays."
+msgstr ""
+
+#: includes/demo.php:202
+msgid "Remove all demo content?"
+msgstr ""
+
+#: includes/demo.php:202
+msgid "Remove demo content"
+msgstr ""
+
+#: includes/demo.php:211
+msgid "Sample"
+msgstr ""
+
+#: includes/frontend.php:43
+#: includes/map.php:235
+msgid "Price on request"
+msgstr ""
+
+#: includes/frontend.php:45
+msgid "per month"
+msgstr ""
+
+#: includes/frontend.php:92
+#: includes/frontend.php:193
+#: includes/frontend.php:527
+#: includes/property.php:70
+msgid "For rent"
+msgstr ""
+
+#: includes/frontend.php:92
+#: includes/frontend.php:193
+#: includes/frontend.php:527
+#: includes/property.php:70
+msgid "For sale"
+msgstr ""
+
+#. translators: %s: number of bedrooms
+#: includes/frontend.php:100
+#, php-format
+msgid "%s bedroom"
+msgid_plural "%s bedrooms"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/frontend.php:110
+msgid "Save as favourite"
+msgstr ""
+
+#: includes/frontend.php:110
+#: includes/frontend.php:238
+#: includes/frontend.php:369
+msgid "Compare"
+msgstr ""
+
+#: includes/frontend.php:115
+#: includes/frontend.php:200
+#: includes/map.php:258
+msgid "View"
+msgstr ""
+
+#: includes/frontend.php:115
+#: includes/requests.php:61
+#: includes/requests.php:65
+msgid "Plan a visit"
+msgstr ""
+
+#: includes/frontend.php:174
+#: includes/property.php:14
+#: includes/wizard.php:114
+msgid "Offer"
+msgstr ""
+
+#: includes/frontend.php:193
+msgid "Rent a home that fits"
+msgstr ""
+
+#: includes/frontend.php:193
+msgid "Find a home that fits"
+msgstr ""
+
+#. translators: %s: number of results
+#: includes/frontend.php:193
+#: includes/frontend.php:196
+#, php-format
+msgid "%s result"
+msgid_plural "%s results"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of results
+#: includes/frontend.php:194
+msgid "Town, street or keyword"
+msgstr ""
+
+#. translators: %s: number of results
+#: includes/frontend.php:194
+msgid "Search"
+msgstr ""
+
+#. translators: %s: number of results
+#: includes/frontend.php:197
+#: includes/frontend.php:369
+msgid "Show all properties"
+msgstr ""
+
+#. translators: %s: number of results
+#: includes/frontend.php:197
+msgid "Favourites"
+msgstr ""
+
+#: includes/frontend.php:201
+msgid "Grid"
+msgstr ""
+
+#: includes/frontend.php:201
+msgid "List"
+msgstr ""
+
+#: includes/frontend.php:204
+#: includes/map.php:97
+msgid "Map"
+msgstr ""
+
+#: includes/frontend.php:205
+msgid "In this map area"
+msgstr ""
+
+#: includes/frontend.php:206
+#: includes/frontend.php:210
+msgid "Sort"
+msgstr ""
+
+#: includes/frontend.php:207
+msgid "Newest"
+msgstr ""
+
+#: includes/frontend.php:207
+msgid "Price low to high"
+msgstr ""
+
+#: includes/frontend.php:207
+msgid "Price high to low"
+msgstr ""
+
+#: includes/frontend.php:207
+msgid "Largest living area"
+msgstr ""
+
+#: includes/frontend.php:211
+#: includes/frontend.php:371
+msgid "Nothing matches these filters."
+msgstr ""
+
+#: includes/frontend.php:217
+msgid "None of these properties has a location yet."
+msgstr ""
+
+#: includes/frontend.php:222
+msgid "Pages"
+msgstr ""
+
+#: includes/frontend.php:223
+msgid "Previous page"
+msgstr ""
+
+#: includes/frontend.php:231
+msgid "Next page"
+msgstr ""
+
+#. translators: 1: current page, 2: number of pages
+#: includes/frontend.php:233
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: includes/frontend.php:236
+msgid "Recently viewed"
+msgstr ""
+
+#: includes/frontend.php:238
+msgid "Clear comparison"
+msgstr ""
+
+#: includes/frontend.php:320
+msgid "All"
+msgstr ""
+
+#: includes/frontend.php:339
+msgid "Filters"
+msgstr ""
+
+#: includes/frontend.php:340
+msgid "Type"
+msgstr ""
+
+#: includes/frontend.php:341
+msgid "Price from"
+msgstr ""
+
+#: includes/frontend.php:341
+msgid "No minimum"
+msgstr ""
+
+#: includes/frontend.php:341
+msgid "Price to"
+msgstr ""
+
+#: includes/frontend.php:341
+msgid "No maximum"
+msgstr ""
+
+#: includes/frontend.php:342
+#: includes/frontend.php:556
+#: includes/property.php:24
+msgid "Bedrooms"
+msgstr ""
+
+#: includes/frontend.php:342
+#: includes/frontend.php:556
+#: includes/property.php:25
+msgid "Bathrooms"
+msgstr ""
+
+#: includes/frontend.php:343
+#: includes/frontend.php:556
+msgid "Living area"
+msgstr ""
+
+#: includes/frontend.php:343
+#: includes/property.php:29
+#: includes/property.php:339
+#: includes/property.php:341
+msgid "Energy label"
+msgstr ""
+
+#. translators: %s: energy label letter
+#: includes/frontend.php:343
+#, php-format
+msgid "%s or better"
+msgstr ""
+
+#: includes/frontend.php:345
+#: includes/property.php:32
+msgid "Building type"
+msgstr ""
+
+#: includes/frontend.php:349
+#: includes/frontend.php:368
+#: includes/frontend.php:427
+#: includes/frontend.php:533
+#: includes/frontend.php:563
+#: includes/property.php:61
+msgid "Features"
+msgstr ""
+
+#: includes/frontend.php:354
+msgid "Show results"
+msgstr ""
+
+#: includes/frontend.php:354
+msgid "Clear filters"
+msgstr ""
+
+#: includes/frontend.php:368
+#: includes/property.php:18
+msgid "Price"
+msgstr ""
+
+#. translators: %s: date
+#: includes/frontend.php:422
+#, php-format
+msgid "Available from %s"
+msgstr ""
+
+#: includes/frontend.php:448
+#: includes/frontend.php:533
+#: includes/property.php:62
+msgid "Mandatory information"
+msgstr ""
+
+#: includes/frontend.php:527
+msgid "Back to the offer"
+msgstr ""
+
+#: includes/frontend.php:529
+#: includes/property.php:17
+msgid "Reference"
+msgstr ""
+
+#: includes/frontend.php:533
+#: includes/frontend.php:545
+msgid "Description"
+msgstr ""
+
+#: includes/frontend.php:535
+#: includes/map.php:281
+msgid "Location"
+msgstr ""
+
+#: includes/frontend.php:537
+#: includes/requests.php:152
+msgid "Contact"
+msgstr ""
+
+#: includes/frontend.php:538
+msgid "On this page"
+msgstr ""
+
+#: includes/frontend.php:545
+msgid "Read more"
+msgstr ""
+
+#: includes/frontend.php:547
+msgid "Highlights"
+msgstr ""
+
+#: includes/frontend.php:556
+msgid "Plot area"
+msgstr ""
+
+#: includes/frontend.php:556
+#: includes/property.php:28
+msgid "Year built"
+msgstr ""
+
+#: includes/frontend.php:561
+msgid "Energy"
+msgstr ""
+
+#: includes/frontend.php:564
+msgid "Print version"
+msgstr ""
+
+#: includes/frontend.php:564
+msgid "Download brochure"
+msgstr ""
+
+#: includes/frontend.php:568
+msgid "Similar properties"
+msgstr ""
+
+#: includes/frontend.php:583
+msgid "Your agent"
+msgstr ""
+
+#: includes/frontend.php:583
+msgid "Call the office"
+msgstr ""
+
+#: includes/frontend.php:583
+#: includes/privacy.php:75
+#: includes/requests.php:66
+#: includes/requests.php:178
+#: includes/wizard.php:75
+msgid "E-mail"
+msgstr ""
+
+#: includes/map.php:98
+msgid "Location on the website"
+msgstr ""
+
+#: includes/map.php:98
+#: includes/property.php:82
+msgid "Approximate area only"
+msgstr ""
+
+#: includes/map.php:98
+#: includes/property.php:82
+msgid "Exact location"
+msgstr ""
+
+#: includes/map.php:98
+msgid "Default for every property. You can change it per property. The exact address is never shown."
+msgstr ""
+
+#: includes/map.php:99
+msgid "Loading the map"
+msgstr ""
+
+#: includes/map.php:99
+msgid "After a click on \"Show map\" (recommended)"
+msgstr ""
+
+#: includes/map.php:99
+msgid "Directly (only with your own cookie consent tool)"
+msgstr ""
+
+#: includes/map.php:99
+msgid "Map images come from an outside service, which sees the visitor's IP address."
+msgstr ""
+
+#: includes/map.php:100
+msgid "Map images"
+msgstr ""
+
+#: includes/map.php:100
+msgid "Own map service"
+msgstr ""
+
+#: includes/map.php:100
+msgid "OpenStreetMap is free for normal use. For a busy website, choose a map service with your own key."
+msgstr ""
+
+#: includes/map.php:101
+msgid "Address of the map images"
+msgstr ""
+
+#: includes/map.php:101
+msgid "Only for your own map service. Must start with https:// and contain {z}, {x} and {y}."
+msgstr ""
+
+#: includes/map.php:102
+msgid "Credit line of the map service"
+msgstr ""
+
+#: includes/map.php:202
+msgid "Find coordinates from the address"
+msgstr ""
+
+#: includes/map.php:202
+msgid "Sends street, postcode, town and country to OpenStreetMap (Nominatim) once. Check the result."
+msgstr ""
+
+#: includes/map.php:204
+msgid "No location found. Fill in the coordinates by hand."
+msgstr ""
+
+#: includes/map.php:205
+msgid "Found. Check the location before you publish."
+msgstr ""
+
+#: includes/map.php:206
+msgid "Searching…"
+msgstr ""
+
+#: includes/map.php:257
+#: includes/map.php:269
+msgid "Search in this area"
+msgstr ""
+
+#: includes/map.php:259
+msgid "Zoom in"
+msgstr ""
+
+#: includes/map.php:260
+msgid "Zoom out"
+msgstr ""
+
+#. translators: %s: host name of the map service, e.g. tile.openstreetmap.org
+#: includes/map.php:267
+#, php-format
+msgid "The map is loaded from %s. That service sees your IP address."
+msgstr ""
+
+#: includes/map.php:268
+msgid "Show map"
+msgstr ""
+
+#: includes/map.php:268
+msgid "Remember my choice"
+msgstr ""
+
+#: includes/map.php:270
+msgid "Approximate area. The office gives the exact address."
+msgstr ""
+
+#: includes/map.php:270
+msgid "Locations are approximate"
+msgstr ""
+
+#: includes/pages.php:24
+#: includes/wizard.php:65
+msgid "Set up your offer and design for your first property or accommodation."
+msgstr ""
+
+#: includes/pages.php:24
+msgid "Start the setup wizard"
+msgstr ""
+
+#: includes/pages.php:27
+msgid "What would you like to do today?"
+msgstr ""
+
+#: includes/pages.php:27
+msgid "Your properties, accommodations and bookings in one place."
+msgstr ""
+
+#: includes/pages.php:29
+#: includes/post-types.php:36
+msgid "Add property"
+msgstr ""
+
+#: includes/pages.php:32
+#: includes/post-types.php:59
+msgid "Add accommodation"
+msgstr ""
+
+#: includes/pages.php:39
+msgid "Properties online"
+msgstr ""
+
+#: includes/pages.php:40
+msgid "Property drafts"
+msgstr ""
+
+#: includes/pages.php:43
+msgid "Accommodations online"
+msgstr ""
+
+#: includes/pages.php:53
+msgid "Choose what you offer"
+msgstr ""
+
+#: includes/pages.php:54
+msgid "Add your contact details"
+msgstr ""
+
+#: includes/pages.php:57
+msgid "Publish your first property"
+msgstr ""
+
+#: includes/pages.php:60
+msgid "Publish your first accommodation"
+msgstr ""
+
+#: includes/pages.php:61
+msgid "Add a room or unit type"
+msgstr ""
+
+#: includes/pages.php:64
+msgid "Getting started"
+msgstr ""
+
+#. translators: 1: done, 2: total
+#: includes/pages.php:64
+#, php-format
+msgid "%1$d of %2$d done"
+msgstr ""
+
+#: includes/pages.php:73
+msgid "Go to"
+msgstr ""
+
+#: includes/pages.php:75
+msgid "Homes, apartments and land for sale or rent."
+msgstr ""
+
+#: includes/pages.php:75
+msgid "Open properties"
+msgstr ""
+
+#: includes/pages.php:78
+msgid "Hotels, B&Bs, holiday homes, parks and campsites."
+msgstr ""
+
+#: includes/pages.php:78
+msgid "Open accommodations"
+msgstr ""
+
+#: includes/pages.php:79
+msgid "What guests book: rooms, chalets, pitches or the whole home."
+msgstr ""
+
+#: includes/pages.php:79
+msgid "Open types"
+msgstr ""
+
+#: includes/pages.php:82
+msgid "Country, currency, units, contact details and colour."
+msgstr ""
+
+#: includes/pages.php:82
+msgid "Open settings"
+msgstr ""
+
+#: includes/pages.php:84
+msgid "Bookings, requests and the showroom page follow in the next versions."
+msgstr ""
+
+#: includes/pages.php:95
+msgid "Sale and rental"
+msgstr ""
+
+#: includes/pages.php:96
+msgid "Overnight stays"
+msgstr ""
+
+#: includes/pages.php:111
+msgid "Country of your business"
+msgstr ""
+
+#: includes/pages.php:115
+msgid "Decides which legal fields we show, for example the energy label."
+msgstr ""
+
+#: includes/pages.php:116
+#: includes/property.php:19
+msgid "Currency"
+msgstr ""
+
+#: includes/pages.php:120
+msgid "Default for new properties and accommodations. You can change it per accommodation."
+msgstr ""
+
+#: includes/pages.php:121
+msgid "Units"
+msgstr ""
+
+#: includes/pages.php:121
+msgid "Metric (m², km)"
+msgstr ""
+
+#: includes/pages.php:121
+msgid "Imperial (ft², mi)"
+msgstr ""
+
+#: includes/pages.php:126
+msgid "Business name"
+msgstr ""
+
+#: includes/pages.php:127
+msgid "E-mail for requests and bookings"
+msgstr ""
+
+#: includes/pages.php:128
+#: includes/pages.php:231
+#: includes/requests.php:178
+#: includes/wizard.php:75
+msgid "Phone"
+msgstr ""
+
+#: includes/pages.php:129
+msgid "Brand colour"
+msgstr ""
+
+#: includes/pages.php:129
+msgid "Buttons and highlights in the admin and on your website."
+msgstr ""
+
+#: includes/pages.php:149
+#: includes/pages.php:196
+msgid "Saved."
+msgstr ""
+
+#: includes/pages.php:153
+msgid "What you offer"
+msgstr ""
+
+#: includes/pages.php:153
+msgid "Turning an offer off only hides it in the menu. Your properties and accommodations stay."
+msgstr ""
+
+#: includes/pages.php:156
+msgid "Country, currency and units"
+msgstr ""
+
+#: includes/pages.php:158
+msgid "Business details"
+msgstr ""
+
+#: includes/pages.php:162
+#: includes/pages.php:233
+#: includes/photos.php:265
+#: includes/requests.php:187
+msgid "Save"
+msgstr ""
+
+#: includes/pages.php:194
+msgid "Website"
+msgstr ""
+
+#: includes/pages.php:194
+msgid "Choose how your offer looks on your website. Colours, fonts, layout and cards change together."
+msgstr ""
+
+#: includes/pages.php:199
+#: includes/photos.php:272
+msgid "Overview page"
+msgstr ""
+
+#: includes/pages.php:199
+msgid "Place [zeplanix_estate] on any page, or let us create a page for you."
+msgstr ""
+
+#: includes/pages.php:201
+msgid "Create overview page"
+msgstr ""
+
+#: includes/pages.php:224
+msgid "Width"
+msgstr ""
+
+#: includes/pages.php:224
+msgid "Full screen width"
+msgstr ""
+
+#: includes/pages.php:224
+msgid "Width of my WordPress theme"
+msgstr ""
+
+#: includes/pages.php:225
+#: includes/wizard.php:16
+#: includes/wizard.php:115
+msgid "Theme"
+msgstr ""
+
+#: includes/pages.php:229
+msgid "adds 39 more themes, 25 card styles and full control over colours, fonts, shape and layout."
+msgstr ""
+
+#: includes/pages.php:231
+msgid "Preview size"
+msgstr ""
+
+#: includes/pages.php:231
+msgid "Computer"
+msgstr ""
+
+#: includes/pages.php:231
+#: includes/pages.php:232
+#: includes/photos.php:267
+#: includes/photos.php:274
+msgid "Live preview"
+msgstr ""
+
+#: includes/pages.php:232
+msgid "Create the overview page to see a live preview."
+msgstr ""
+
+#: includes/pages.php:233
+msgid "Not saved yet"
+msgstr ""
+
+#: includes/pages.php:260
+#: includes/wizard.php:134
+msgid "Our offer"
+msgstr ""
+
+#: includes/photos.php:16
+msgid "On"
+msgstr ""
+
+#: includes/photos.php:16
+msgid "Off"
+msgstr ""
+
+#: includes/photos.php:17
+msgid "Fill the frame"
+msgstr ""
+
+#: includes/photos.php:17
+msgid "Show the whole photo"
+msgstr ""
+
+#: includes/photos.php:19
+msgid "Photo viewing mode"
+msgstr ""
+
+#: includes/photos.php:19
+msgid "Slider and full-screen viewer"
+msgstr ""
+
+#: includes/photos.php:19
+msgid "Slider only"
+msgstr ""
+
+#: includes/photos.php:19
+msgid "Full-screen viewer only"
+msgstr ""
+
+#: includes/photos.php:20
+msgid "Gallery layout"
+msgstr ""
+
+#: includes/photos.php:20
+msgid "Mosaic"
+msgstr ""
+
+#: includes/photos.php:20
+msgid "Wide slider"
+msgstr ""
+
+#: includes/photos.php:20
+msgid "Compact slider"
+msgstr ""
+
+#: includes/photos.php:21
+msgid "Gallery photo ratio"
+msgstr ""
+
+#: includes/photos.php:22
+msgid "Gallery photo framing"
+msgstr ""
+
+#: includes/photos.php:23
+#: includes/photos.php:187
+msgid "Thumbnails"
+msgstr ""
+
+#: includes/photos.php:24
+msgid "Photo transition"
+msgstr ""
+
+#: includes/photos.php:24
+msgid "Crossfade"
+msgstr ""
+
+#: includes/photos.php:24
+msgid "Slide"
+msgstr ""
+
+#: includes/photos.php:24
+msgid "None"
+msgstr ""
+
+#: includes/photos.php:25
+msgid "Autoplay on the property page"
+msgstr ""
+
+#: includes/photos.php:25
+msgid "Every 5 seconds"
+msgstr ""
+
+#: includes/photos.php:25
+msgid "Every 8 seconds"
+msgstr ""
+
+#: includes/photos.php:26
+msgid "Slider on property cards"
+msgstr ""
+
+#: includes/photos.php:27
+msgid "Photos per card"
+msgstr ""
+
+#: includes/photos.php:28
+msgid "Card photo framing"
+msgstr ""
+
+#: includes/photos.php:106
+msgid "Previous photo"
+msgstr ""
+
+#: includes/photos.php:106
+msgid "Next photo"
+msgstr ""
+
+#. translators: %d: the one-based photo number.
+#: includes/photos.php:126
+#: includes/photos.php:199
+msgid "Photo unavailable"
+msgstr ""
+
+#. translators: %d: the one-based photo number.
+#: includes/photos.php:126
+#: includes/photos.php:133
+#: includes/photos.php:144
+#: includes/photos.php:199
+#, php-format
+msgid "Photo %d"
+msgstr ""
+
+#: includes/photos.php:150
+msgid "Video"
+msgstr ""
+
+#: includes/photos.php:158
+msgid "Open photos in full screen"
+msgstr ""
+
+#. translators: %d: the one-based photo number.
+#: includes/photos.php:167
+#: includes/photos.php:199
+msgid "Pause slideshow"
+msgstr ""
+
+#. translators: %d: number of photos
+#: includes/photos.php:171
+#, php-format
+msgid "View %d photo"
+msgid_plural "View %d photos"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: the one-based photo number.
+#: includes/photos.php:195
+#: includes/photos.php:199
+#: includes/photos.php:261
+#: includes/property.php:31
+msgid "Photos"
+msgstr ""
+
+#: includes/photos.php:195
+msgid "Zoom in or out"
+msgstr ""
+
+#: includes/photos.php:195
+msgid "Close photo viewer"
+msgstr ""
+
+#. translators: %d: the one-based photo number.
+#: includes/photos.php:199
+msgid "Play slideshow"
+msgstr ""
+
+#: includes/photos.php:235
+#: includes/photos.php:269
+msgid "Property page"
+msgstr ""
+
+#: includes/photos.php:235
+msgid "Property cards"
+msgstr ""
+
+#: includes/post-types.php:35
+#: includes/privacy.php:80
+#: includes/requests.php:177
+msgid "Property"
+msgstr ""
+
+#: includes/post-types.php:37
+msgid "Edit property"
+msgstr ""
+
+#: includes/post-types.php:58
+#: includes/wizard.php:26
+msgid "Accommodation"
+msgstr ""
+
+#: includes/post-types.php:60
+msgid "Edit accommodation"
+msgstr ""
+
+#: includes/post-types.php:82
+msgid "Room or unit type"
+msgstr ""
+
+#: includes/post-types.php:83
+msgid "Add room or unit type"
+msgstr ""
+
+#: includes/post-types.php:84
+msgid "Edit room or unit type"
+msgstr ""
+
+#: includes/privacy.php:72
+#: includes/privacy.php:98
+msgid "Zeplanix Estate viewing requests"
+msgstr ""
+
+#: includes/privacy.php:75
+#: includes/requests.php:66
+#: includes/requests.php:178
+msgid "Name"
+msgstr ""
+
+#: includes/privacy.php:75
+#: includes/requests.php:67
+msgid "Phone (optional)"
+msgstr ""
+
+#: includes/privacy.php:75
+#: includes/requests.php:67
+#: includes/requests.php:178
+msgid "Preferred moment"
+msgstr ""
+
+#: includes/privacy.php:75
+#: includes/requests.php:178
+msgid "Question"
+msgstr ""
+
+#: includes/privacy.php:79
+#: includes/requests.php:152
+msgid "Date"
+msgstr ""
+
+#: includes/privacy.php:85
+msgid "Viewing requests"
+msgstr ""
+
+#: includes/property.php:15
+#: includes/requests.php:152
+#: includes/requests.php:182
+msgid "Status"
+msgstr ""
+
+#: includes/property.php:16
+msgid "Property type"
+msgstr ""
+
+#: includes/property.php:20
+msgid "Street and number (private)"
+msgstr ""
+
+#: includes/property.php:21
+msgid "Postcode"
+msgstr ""
+
+#: includes/property.php:22
+msgid "Town"
+msgstr ""
+
+#: includes/property.php:23
+msgid "Country"
+msgstr ""
+
+#: includes/property.php:26
+msgid "Living area (m²)"
+msgstr ""
+
+#: includes/property.php:27
+msgid "Plot area (m²)"
+msgstr ""
+
+#: includes/property.php:30
+msgid "Energy score (kWh/m² per year)"
+msgstr ""
+
+#: includes/property.php:33
+msgid "Garden"
+msgstr ""
+
+#: includes/property.php:34
+msgid "Terrace"
+msgstr ""
+
+#: includes/property.php:35
+msgid "Parking or garage"
+msgstr ""
+
+#: includes/property.php:36
+msgid "Solar panels"
+msgstr ""
+
+#: includes/property.php:37
+msgid "New build"
+msgstr ""
+
+#: includes/property.php:38
+msgid "Investment property"
+msgstr ""
+
+#: includes/property.php:39
+msgid "Available from"
+msgstr ""
+
+#: includes/property.php:40
+msgid "Video (link)"
+msgstr ""
+
+#: includes/property.php:41
+msgid "Highlights (one per line)"
+msgstr ""
+
+#: includes/property.php:42
+msgid "EPC certificate number"
+msgstr ""
+
+#: includes/property.php:43
+msgid "Cadastral income (per year)"
+msgstr ""
+
+#: includes/property.php:44
+msgid "Planning permission"
+msgstr ""
+
+#: includes/property.php:45
+msgid "Subdivision permit"
+msgstr ""
+
+#: includes/property.php:46
+msgid "Zoning"
+msgstr ""
+
+#: includes/property.php:47
+msgid "Right of pre-emption"
+msgstr ""
+
+#: includes/property.php:48
+msgid "Planning summons or court order"
+msgstr ""
+
+#: includes/property.php:49
+msgid "Flood risk"
+msgstr ""
+
+#: includes/property.php:50
+msgid "Flood scores (P-score / G-score)"
+msgstr ""
+
+#: includes/property.php:51
+msgid "Asbestos certificate"
+msgstr ""
+
+#: includes/property.php:52
+msgid "Latitude"
+msgstr ""
+
+#: includes/property.php:53
+msgid "Longitude"
+msgstr ""
+
+#: includes/property.php:54
+msgid "Show on the map"
+msgstr ""
+
+#: includes/property.php:54
+msgid "As in Settings"
+msgstr ""
+
+#: includes/property.php:60
+#: includes/property.php:121
+msgid "Property details"
+msgstr ""
+
+#: includes/property.php:63
+msgid "Location on the map"
+msgstr ""
+
+#: includes/property.php:72
+#: includes/property.php:80
+msgid "Available"
+msgstr ""
+
+#: includes/property.php:72
+msgid "Under option"
+msgstr ""
+
+#: includes/property.php:72
+msgid "Sold"
+msgstr ""
+
+#: includes/property.php:72
+msgid "Rented"
+msgstr ""
+
+#: includes/property.php:74
+msgid "House"
+msgstr ""
+
+#: includes/property.php:74
+msgid "Villa"
+msgstr ""
+
+#: includes/property.php:74
+msgid "Apartment"
+msgstr ""
+
+#: includes/property.php:74
+msgid "Building land"
+msgstr ""
+
+#: includes/property.php:74
+msgid "Commercial property"
+msgstr ""
+
+#: includes/property.php:74
+msgid "Garage or parking"
+msgstr ""
+
+#: includes/property.php:76
+msgid "Detached"
+msgstr ""
+
+#: includes/property.php:76
+msgid "Semi-detached"
+msgstr ""
+
+#: includes/property.php:76
+msgid "Terraced"
+msgstr ""
+
+#: includes/property.php:78
+msgid "Not in a flood-risk area"
+msgstr ""
+
+#: includes/property.php:78
+msgid "Possible flood risk"
+msgstr ""
+
+#: includes/property.php:78
+msgid "Flood-risk area"
+msgstr ""
+
+#: includes/property.php:80
+msgid "Not yet available"
+msgstr ""
+
+#: includes/property.php:80
+msgid "Not required"
+msgstr ""
+
+#: includes/property.php:82
+msgid "Do not show"
+msgstr ""
+
+#: includes/property.php:84
+msgid "Yes"
+msgstr ""
+
+#: includes/property.php:84
+msgid "No"
+msgstr ""
+
+#: includes/property.php:143
+#: includes/property.php:172
+msgid "Unknown"
+msgstr ""
+
+#: includes/property.php:166
+msgid "e.g. 395.000 or 1.250"
+msgstr ""
+
+#: includes/property.php:166
+msgid "Sale: total price. Rent: per month."
+msgstr ""
+
+#: includes/property.php:195
+msgid "Choose photos"
+msgstr ""
+
+#: includes/property.php:195
+msgid "The featured image is shown first."
+msgstr ""
+
+#: includes/property.php:203
+msgid "Leave a field empty when it is unknown. Unknown values are not shown on your website."
+msgstr ""
+
+#: includes/property.php:321
+msgid "Price reduced"
+msgstr ""
+
+#: includes/property.php:324
+#: includes/requests.php:52
+msgid "New"
+msgstr ""
+
+#: includes/requests.php:20
+#: includes/requests.php:21
+#: includes/requests.php:152
+#: includes/requests.php:174
+msgid "Request"
+msgstr ""
+
+#: includes/requests.php:52
+msgid "In progress"
+msgstr ""
+
+#: includes/requests.php:52
+msgid "Visit planned"
+msgstr ""
+
+#: includes/requests.php:52
+msgid "Closed"
+msgstr ""
+
+#: includes/requests.php:59
+msgid "Thank you. We received your request and will contact you to confirm a time."
+msgstr ""
+
+#: includes/requests.php:62
+msgid "Please fill in your name and a valid e-mail address."
+msgstr ""
+
+#: includes/requests.php:62
+msgid "Too many requests. Please try again later."
+msgstr ""
+
+#: includes/requests.php:65
+msgid "What is your message about?"
+msgstr ""
+
+#: includes/requests.php:65
+msgid "More information"
+msgstr ""
+
+#: includes/requests.php:65
+msgid "Something else"
+msgstr ""
+
+#: includes/requests.php:68
+msgid "Question (optional)"
+msgstr ""
+
+#: includes/requests.php:69
+msgid "Send request"
+msgstr ""
+
+#: includes/requests.php:82
+msgid "This property is not available."
+msgstr ""
+
+#. translators: %s: property title
+#: includes/requests.php:139
+#, php-format
+msgid "New viewing request: %s"
+msgstr ""
+
+#. translators: %s: property title
+#: includes/requests.php:139
+msgid "A new request is waiting in Estate › Requests:"
+msgstr ""
+
+#: includes/requests.php:178
+msgid "Unit"
+msgstr ""
+
+#: includes/requests.php:178
+msgid "Subject"
+msgstr ""
+
+#: includes/seo.php:162
+msgid "for rent"
+msgstr ""
+
+#: includes/seo.php:162
+msgid "for sale"
+msgstr ""
+
+#. translators: 1: property type, 2: for sale/for rent, 3: town
+#: includes/seo.php:165
+#, php-format
+msgid "%1$s %2$s in %3$s"
+msgstr ""
+
+#. translators: 1: property type, 2: for sale/for rent
+#: includes/seo.php:167
+#, php-format
+msgid "%1$s %2$s"
+msgstr ""
+
+#. translators: 1: heading like "House for sale in Lille", 2: company name
+#: includes/seo.php:211
+#, php-format
+msgid "%1$s at %2$s. See photos, prices and details, and plan a visit."
+msgstr ""
+
+#: includes/seo.php:223
+msgid "Search by town"
+msgstr ""
+
+#: includes/settings.php:13
+msgid "Property for sale"
+msgstr ""
+
+#: includes/settings.php:13
+msgid "Houses, apartments, land and commercial property."
+msgstr ""
+
+#: includes/settings.php:14
+msgid "Long-term rental"
+msgstr ""
+
+#: includes/settings.php:14
+msgid "Homes and apartments rented per month."
+msgstr ""
+
+#: includes/settings.php:15
+msgid "New-build projects"
+msgstr ""
+
+#: includes/settings.php:15
+msgid "Projects with buildings, floors and units."
+msgstr ""
+
+#: includes/settings.php:16
+msgid "Hotel"
+msgstr ""
+
+#: includes/settings.php:16
+msgid "Hotels and aparthotels with room types."
+msgstr ""
+
+#: includes/settings.php:17
+msgid "B&B or guest rooms"
+msgstr ""
+
+#: includes/settings.php:17
+msgid "A house with a few rooms, often with breakfast."
+msgstr ""
+
+#: includes/settings.php:18
+msgid "Holiday home or apartment"
+msgstr ""
+
+#: includes/settings.php:18
+msgid "One or more self-contained homes, booked as a whole."
+msgstr ""
+
+#: includes/settings.php:19
+msgid "Holiday park or resort"
+msgstr ""
+
+#: includes/settings.php:19
+msgid "A park with chalets, lodges or cottages."
+msgstr ""
+
+#: includes/settings.php:20
+msgid "Camping and glamping"
+msgstr ""
+
+#: includes/settings.php:20
+msgid "Pitches, camper spots, tents and cabins."
+msgstr ""
+
+#: includes/settings.php:27
+msgid "Belgium"
+msgstr ""
+
+#: includes/settings.php:28
+msgid "Netherlands"
+msgstr ""
+
+#: includes/settings.php:29
+msgid "Luxembourg"
+msgstr ""
+
+#: includes/settings.php:30
+msgid "Germany"
+msgstr ""
+
+#: includes/settings.php:31
+msgid "France"
+msgstr ""
+
+#: includes/settings.php:32
+msgid "Spain"
+msgstr ""
+
+#: includes/settings.php:33
+msgid "Italy"
+msgstr ""
+
+#: includes/settings.php:34
+msgid "Portugal"
+msgstr ""
+
+#: includes/settings.php:35
+msgid "Austria"
+msgstr ""
+
+#: includes/settings.php:36
+msgid "Poland"
+msgstr ""
+
+#: includes/settings.php:37
+msgid "Czechia"
+msgstr ""
+
+#: includes/settings.php:38
+msgid "Croatia"
+msgstr ""
+
+#: includes/settings.php:39
+msgid "Sweden"
+msgstr ""
+
+#: includes/settings.php:40
+msgid "Switzerland"
+msgstr ""
+
+#: includes/settings.php:41
+msgid "United Kingdom"
+msgstr ""
+
+#: includes/settings.php:42
+msgid "Türkiye"
+msgstr ""
+
+#: includes/settings.php:43
+msgid "United Arab Emirates"
+msgstr ""
+
+#: includes/settings.php:44
+msgid "United States"
+msgstr ""
+
+#: includes/wizard.php:13
+msgid "Welcome"
+msgstr ""
+
+#: includes/wizard.php:14
+msgid "Your offer"
+msgstr ""
+
+#: includes/wizard.php:15
+msgid "Office details"
+msgstr ""
+
+#: includes/wizard.php:18
+msgid "Ready"
+msgstr ""
+
+#: includes/wizard.php:25
+msgid "Sales and rentals"
+msgstr ""
+
+#: includes/wizard.php:25
+msgid "Publish properties for sale and rent and receive viewing requests."
+msgstr ""
+
+#: includes/wizard.php:26
+msgid "Manage hotels, B&Bs, holiday homes, parks and campsites."
+msgstr ""
+
+#: includes/wizard.php:27
+msgid "Both"
+msgstr ""
+
+#: includes/wizard.php:27
+msgid "Manage properties and accommodation from the same Estate menu."
+msgstr ""
+
+#: includes/wizard.php:50
+msgid "Setup steps"
+msgstr ""
+
+#. translators: 1: step, 2: number of steps
+#: includes/wizard.php:56
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr ""
+
+#: includes/wizard.php:65
+msgid "Welcome to Zeplanix Estate"
+msgstr ""
+
+#: includes/wizard.php:65
+msgid "Setup takes about 3 minutes."
+msgstr ""
+
+#: includes/wizard.php:67
+msgid "What do you offer?"
+msgstr ""
+
+#: includes/wizard.php:67
+msgid "Choose which parts of Estate you want to use."
+msgstr ""
+
+#: includes/wizard.php:72
+msgid "Choose your offer to continue."
+msgstr ""
+
+#: includes/wizard.php:74
+msgid "Enter your office details"
+msgstr ""
+
+#: includes/wizard.php:74
+msgid "Use an email address your team checks. That’s where viewing requests arrive."
+msgstr ""
+
+#: includes/wizard.php:75
+msgid "Office name"
+msgstr ""
+
+#: includes/wizard.php:77
+msgid "Enter a name and a valid email address."
+msgstr ""
+
+#: includes/wizard.php:84
+msgid "Choose a theme"
+msgstr ""
+
+#: includes/wizard.php:84
+msgid "See how photos, colours and cards work together. You can change your choice later under Design."
+msgstr ""
+
+#: includes/wizard.php:84
+msgid "Free themes"
+msgstr ""
+
+#: includes/wizard.php:93
+msgid "Pro preview"
+msgstr ""
+
+#: includes/wizard.php:93
+msgid "Preview a Pro theme. Your free choice stays selected."
+msgstr ""
+
+#: includes/wizard.php:93
+msgid "View preview"
+msgstr ""
+
+#: includes/wizard.php:93
+msgid "Close preview"
+msgstr ""
+
+#: includes/wizard.php:98
+msgid "How would you like to start?"
+msgstr ""
+
+#: includes/wizard.php:98
+msgid "Explore the overview with sample content or start with your own data."
+msgstr ""
+
+#: includes/wizard.php:99
+msgid "Import demo content"
+msgstr ""
+
+#: includes/wizard.php:99
+msgid "Add 12 sample properties and 4 sample accommodations, with photos and descriptions."
+msgstr ""
+
+#: includes/wizard.php:100
+msgid "Start empty"
+msgstr ""
+
+#: includes/wizard.php:100
+msgid "Add your first property or accommodation yourself."
+msgstr ""
+
+#: includes/wizard.php:101
+msgid "Demo content is marked as sample content."
+msgstr ""
+
+#: includes/wizard.php:102
+msgid "The demo content could not be imported. Try again or start empty."
+msgstr ""
+
+#: includes/wizard.php:104
+msgid "Back"
+msgstr ""
+
+#: includes/wizard.php:105
+msgid "Start setup"
+msgstr ""
+
+#: includes/wizard.php:105
+msgid "Finish setup"
+msgstr ""
+
+#: includes/wizard.php:105
+msgid "Continue"
+msgstr ""
+
+#: includes/wizard.php:113
+msgid "Zeplanix Estate is ready"
+msgstr ""
+
+#: includes/wizard.php:113
+msgid "Add your first property, view the overview or refine your design."
+msgstr ""
+
+#: includes/wizard.php:114
+msgid "Sales, rentals and accommodation"
+msgstr ""
+
+#: includes/wizard.php:116
+msgid "Imported"
+msgstr ""
+
+#: includes/wizard.php:116
+msgid "Started empty"
+msgstr ""
+
+#: includes/wizard.php:118
+msgid "Add your first property"
+msgstr ""
+
+#: includes/wizard.php:120
+msgid "Add your first accommodation"
+msgstr ""
+
+#: includes/wizard.php:122
+msgid "View the overview"
+msgstr ""
+
+#: includes/wizard.php:122
+msgid "Open Design"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Arrival"
+msgstr ""
+
+msgid "Departure"
+msgstr ""
+
+msgid "Guests"
+msgstr ""
+
+msgid "Complete all required fields."
+msgstr ""
+
+msgid "Choose a room type that fits your guest numbers."
+msgstr ""
+
+msgid "Arrival is not possible on this day. Choose another date."
+msgstr ""
+
+msgid "You do not have permission to do this."
+msgstr ""
+
+msgid "Room type"
+msgstr ""
+
+msgid "Add room type"
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "Time zone"
+msgstr ""
+
+msgid "Check-in from"
+msgstr ""
+
+msgid "Check-out by"
+msgstr ""
+
+msgid "House rules"
+msgstr ""
+
+msgid "Price per night"
+msgstr ""
+
+msgid "Maximum guests per unit"
+msgstr ""
+
+msgid "Number of units"
+msgstr ""
+
+msgid "Amenities"
+msgstr ""
+
+msgid "Minimum nights"
+msgstr ""
+
+msgid "Seasons"
+msgstr ""
+
+msgid "Add season"
+msgstr ""
+
+msgid "Start date"
+msgstr ""
+
+msgid "End date"
+msgstr ""
+
+msgid "Allowed arrival days"
+msgstr ""
+
+msgid "Closed dates"
+msgstr ""
+
+msgid "Close dates"
+msgstr ""
+
+msgid "Reopen dates"
+msgstr ""
+
+msgid "Inventory"
+msgstr ""
+
+msgid "Available units"
+msgstr ""
+
+msgid "No room types yet"
+msgstr ""
+
+msgid "You have unsaved changes."
+msgstr ""
+
+msgid "Enter the price in the selected currency."
+msgstr ""
+
+msgid "Count separate rooms or homes, not beds."
+msgstr ""
+
+msgid "Dates and times use the accommodation’s time zone."
+msgstr ""
+
+msgid "Availability is prepared for the next 365 days."
+msgstr ""
+
+msgid "The end date must be on or after the start date."
+msgstr ""
+
+msgid "Enter a valid price of zero or more."
+msgstr ""
+
+msgid "Enter a whole number of at least 1."
+msgstr ""
+
+msgid "These season dates overlap. Adjust the dates."
+msgstr ""
+
+msgid "Delete season “{name}”?"
+msgstr ""
+
+msgid "Changes could not be saved. Try again."
+msgstr ""
+
+msgctxt "season name"
+msgid "Name"
+msgstr ""
+
+msgid "The end date is the last night that is included."
+msgstr ""
+
+msgid "Leave price empty to use the room type’s price. Leave minimum nights empty to use the accommodation’s minimum."
+msgstr ""
+
+msgid "Leave the end date empty to close a single night."
+msgstr ""
+
+msgid "Fully booked"
+msgstr ""
+
+msgid "Some nights have more bookings than units. Check the inventory."
+msgstr ""
+
+msgid "Previous month"
+msgstr ""
+
+msgid "Next month"
+msgstr ""
+
+msgid "Choose month"
+msgstr ""
+
+msgid "Selected night"
+msgstr ""
+
+msgid "Outside the inventory window"
+msgstr ""
+
+msgid "Inventory window: {start}–{end}."
+msgstr ""
+
+msgid "{available} of {capacity} units available"
+msgstr ""
+
+msgid "One month at a time. Select a night for details."
+msgstr ""
+
+msgid "Check availability"
+msgstr ""
+
+msgid "Unavailable"
+msgstr ""
+
+msgid "Total for your stay"
+msgstr ""
+
+msgid "Price details"
+msgstr ""
+
+msgid "Booking reference"
+msgstr ""
+
+msgid "Choose a departure date after your arrival date."
+msgstr ""
+
+msgid "Minimum number of nights: {nights}."
+msgstr ""
+
+msgid "No availability for these dates and guest numbers. Try different dates."
+msgstr ""
+
+msgid "Your selection is held until {time}."
+msgstr ""
+
+msgid "Your hold has expired. Check availability again."
+msgstr ""
+
+msgid "Price or availability has changed. Review your selection before continuing."
+msgstr ""
+
+msgid "Amount"
+msgstr ""
+
+msgid "This could not be loaded. Try again."
+msgstr ""
+
+msgid "Choose your dates"
+msgstr ""
+
+msgid "Choose your room"
+msgstr ""
+
+msgid "No availability this month."
+msgstr ""
+
+msgid "{date}, {status}"
+msgstr ""
+
+msgid "Guests: {count}"
+msgstr ""
+
+msgid "Season"
+msgstr ""
+
+msgid "Taxes and fees"
+msgstr ""
+
+msgid "Choose an allowed arrival day."
+msgstr ""
+
+msgid "Your booking at {property} is confirmed"
+msgstr ""
+
+msgid "Hello {name},\n\nYour stay at {property} is confirmed. Check-in: {arrival_date}. Check-out: {departure_date}. Your booking reference is {booking_reference}.\n\nSee you soon,\n{office}"
+msgstr ""
+
+msgid "Payment received for {property}"
+msgstr ""
+
+msgid "Hello {name},\n\nWe’ve received your payment of {amount} for {property}. Your booking reference is {booking_reference}.\n\nThank you,\n{office}"
+msgstr ""
+
+msgid "See you in three days at {property}"
+msgstr ""
+
+msgid "Hello {name},\n\nYour stay at {property} begins on {date}. Check-in opens at {check_in_time}. Your booking reference is {booking_reference}. Let us know if you have any questions about arriving.\n\nSee you soon,\n{office}"
+msgstr ""
+
+msgid "Your booking at {property} has been cancelled"
+msgstr ""
+
+msgid "Hello {name},\n\nYour booking at {property}, reference {booking_reference}, for arrival on {date} has been cancelled. Reply to this email if you have any questions.\n\nKind regards,\n{office}"
+msgstr ""
+
+msgid "Breakfast"
+msgstr ""
+
+msgid "Enter a whole number in the allowed range."
+msgstr ""
+
+msgid "Wi-Fi"
+msgstr ""
+
+msgid "Request this stay"
+msgstr ""
+
+msgid "No payment now. The accommodation confirms availability and the price by email."
+msgstr ""
+
+msgid "Thank you. We received your stay request and will contact you to confirm availability."
+msgstr ""
+
+msgid "Viewing request"
+msgstr ""
+
+msgid "Stay request"
+msgstr ""
+
+#. translators: %s: version number of Zeplanix Estate Pro, e.g. 1.4.1.
+#, php-format
+msgid "Online booking and payments are now part of Estate Pro + Stay. Install Zeplanix Estate Pro %s or later, or update to it, so guests can keep booking and paying online."
+msgstr ""
+
+msgid "Booking details"
+msgstr ""
+
+msgid "Zeplanix Estate bookings"
+msgstr ""
+
+msgid "Upcoming or ongoing stay or unresolved payment problem: personal data for booking {reference} is kept for now."
+msgstr ""
+
+#: includes/admin.php
+msgid "Not now"
+msgstr ""
+
+#: includes/admin.php
+msgid "Hide this notice"
+msgstr ""

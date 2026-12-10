@@ -1,0 +1,129 @@
+/* Only the Estate branch of the WordPress menu. */
+#adminmenu #toplevel_page_zxes .wp-submenu {
+	box-sizing: border-box;
+	padding: 9px 6px 12px;
+	background: #111214; /* 1.0.1 house style */
+}
+
+#adminmenu #toplevel_page_zxes.wp-has-current-submenu > a.menu-top {
+	background: #000;
+	color: #fff;
+	box-shadow: inset 3px 0 #E2B43C;
+}
+
+#adminmenu #toplevel_page_zxes .wp-submenu li.zxes-m > a {
+	position: relative;
+	margin: 1px 0;
+	padding: 8px 8px 8px 30px;
+	border-radius: 6px;
+	color: #f1f1f2;
+	font-size: 13px;
+	font-weight: 500;
+	line-height: 1.25;
+}
+
+#adminmenu #toplevel_page_zxes .wp-submenu li.zxes-m > a::before {
+	position: absolute;
+	top: 50%;
+	left: 8px;
+	width: 15px;
+	height: 15px;
+	margin-top: -7.5px;
+	background: currentColor;
+	-webkit-mask: var(--zxes-ic) center / contain no-repeat;
+	mask: var(--zxes-ic) center / contain no-repeat;
+	content: "";
+	opacity: .88;
+}
+
+#adminmenu #toplevel_page_zxes .wp-submenu li.zxes-m > a:hover,
+#adminmenu #toplevel_page_zxes .wp-submenu li.zxes-m > a:focus {
+	background: #35373b;
+	color: #fff;
+}
+
+#adminmenu #toplevel_page_zxes .wp-submenu li.zxes-m > a:focus-visible {
+	outline: 2px solid #fff;
+	outline-offset: -2px;
+}
+
+#adminmenu #toplevel_page_zxes .wp-submenu li.zxes-m.current > a {
+	background: #3c3e42;
+	color: #fff;
+	font-weight: 650;
+}
+
+#adminmenu #toplevel_page_zxes .wp-submenu li.zxes-m.current > a::after {
+	position: absolute;
+	top: 7px;
+	bottom: 7px;
+	left: 0;
+	width: 2px;
+	border-radius: 2px;
+	background: #f0f0f0;
+	content: "";
+}
+
+#adminmenu #toplevel_page_zxes .wp-submenu li.zxes-sec::before {
+	display: block;
+	padding: 12px 8px 5px;
+	color: #c2c4c7;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: .12em;
+	text-transform: uppercase;
+}
+
+#adminmenu #toplevel_page_zxes .wp-submenu li.zxes-sec-overview::before { padding-top: 3px; }
+#adminmenu #toplevel_page_zxes .wp-submenu li.zxes-sec:not(.zxes-sec-overview)::before { margin-top: 7px; border-top: 1px solid #494b4f; }
+#adminmenu #toplevel_page_zxes:not(.wp-menu-open) .wp-submenu li.zxes-sec::before,
+.folded #adminmenu #toplevel_page_zxes .wp-submenu li.zxes-sec::before { display: none; }
+#adminmenu #toplevel_page_zxes:not(.wp-menu-open) .wp-submenu { border-radius: 0 8px 8px 0; box-shadow: 0 12px 24px #15151545; }
+
+#adminmenu #toplevel_page_zxes > a.menu-top .zxes-menu-wordmark {
+	display: block;
+	width: 118px;
+	max-width: 100%;
+	min-height: 18px;
+	background: url(zeplanix-estate-licht.svg) left center / contain no-repeat;
+	color: transparent;
+	white-space: nowrap;
+}
+
+.admin-color-light #adminmenu #toplevel_page_zxes:not(.wp-has-current-submenu) > a.menu-top .zxes-menu-wordmark {
+	background-image: url(zeplanix-estate-donker.svg);
+}
+
+.rtl #adminmenu #toplevel_page_zxes > a.menu-top .zxes-menu-wordmark {
+	background-position: right center;
+}
+
+@media (forced-colors: active) {
+	#adminmenu #toplevel_page_zxes > a.menu-top .zxes-menu-wordmark {
+		background: none;
+		color: inherit;
+	}
+}
+
+/* 1.0.5: menu icons as a fixed stylesheet (was inline). */
+#adminmenu #toplevel_page_zxes li.zxes-i-home>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2011.5%2012%204l9%207.5%22%2F%3E%3Cpath%20d%3D%22M5.5%2010v9.5h13V10%22%2F%3E%3Cpath%20d%3D%22M10%2019.5v-5h4v5%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-building>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%224%22%20y%3D%223%22%20width%3D%2211%22%20height%3D%2218%22%20rx%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M15%209h4.5v12H15M7.5%207h4M7.5%2011h4M7.5%2015h4%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-plus>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229%22%2F%3E%3Cpath%20d%3D%22M12%208v8M8%2012h8%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-bed>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2018V7M3%2014h18v4M21%2014v-2.5A2.5%202.5%200%200%200%2018.5%209H11v5%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%2211%22%20r%3D%222%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-layers>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m12%203%209%205-9%205-9-5%209-5Z%22%2F%3E%3Cpath%20d%3D%22m3%2013%209%205%209-5%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-gear>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%223%22%2F%3E%3Cpath%20d%3D%22M19.4%2015a1.7%201.7%200%200%200%20.3%201.8l.1.1a2%202%200%201%201-2.8%202.8l-.1-.1a1.7%201.7%200%200%200-1.8-.3%201.7%201.7%200%200%200-1%201.5V21a2%202%200%201%201-4%200v-.1a1.7%201.7%200%200%200-1.1-1.5%201.7%201.7%200%200%200-1.8.3l-.1.1a2%202%200%201%201-2.8-2.8l.1-.1a1.7%201.7%200%200%200%20.3-1.8%201.7%201.7%200%200%200-1.5-1H3a2%202%200%201%201%200-4h.1a1.7%201.7%200%200%200%201.5-1.1%201.7%201.7%200%200%200-.3-1.8l-.1-.1a2%202%200%201%201%202.8-2.8l.1.1a1.7%201.7%200%200%200%201.8.3H9a1.7%201.7%200%200%200%201-1.5V3a2%202%200%201%201%204%200v.1a1.7%201.7%200%200%200%201%201.5%201.7%201.7%200%200%200%201.8-.3l.1-.1a2%202%200%201%201%202.8%202.8l-.1.1a1.7%201.7%200%200%200-.3%201.8V9a1.7%201.7%200%200%200%201.5%201H21a2%202%200%201%201%200%204h-.1a1.7%201.7%200%200%200-1.5%201Z%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-wand>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m4%2020%2011-11M14%204v3M18.5%205.5l-2%202M20%2010h-3M9%204l.7%201.6L11.3%206l-1.6.7L9%208.3l-.7-1.6L6.7%206l1.6-.4L9%204Z%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-check>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m5%2012.5%204.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-inbox>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2013h5l1.5%203h5L16%2013h5%22%2F%3E%3Cpath%20d%3D%22M5.5%205h13L21%2013v6H3v-6Z%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-brush>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M14%204l6%206-8.5%208.5a3%203%200%200%201-4.2%200l-1.8-1.8a3%203%200%200%201%200-4.2Z%22%2F%3E%3Cpath%20d%3D%22m4%2020%203-3%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-arrow>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012h14M13%206l6%206-6%206%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-bell>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%2016V11a6%206%200%200%201%2012%200v5l1.5%202h-15L6%2016ZM10%2020a2%202%200%200%200%204%200%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-tag>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2012V4h8l10%2010-8%208L3%2012Z%22%2F%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%228.5%22%20r%3D%221.5%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-crane>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2021V4l14%203M5%207h14M17%207v5M15%2012h4v3h-4zM3%2021h6%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-calendar>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223.5%22%20y%3D%225%22%20width%3D%2217%22%20height%3D%2215.5%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M3.5%2010h17M8%203v4M16%203v4M7.5%2014h3M13.5%2014h3M7.5%2017.5h3%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-sync>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M19.5%209A8%208%200%200%200%205.2%207.2L3.5%209M4.5%2015a8%208%200%200%200%2014.3%201.8l1.7-1.8%22%2F%3E%3Cpath%20d%3D%22M3.5%204.5V9H8M20.5%2019.5V15H16%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-card>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%225.5%22%20width%3D%2218%22%20height%3D%2213%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M3%2010h18M7%2015h4%22%2F%3E%3C%2Fsvg%3E")}
+#adminmenu #toplevel_page_zxes li.zxes-i-pin>a{--zxes-ic:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2021s-7-6.2-7-11.5a7%207%200%200%201%2014%200C19%2014.8%2012%2021%2012%2021Z%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%229.5%22%20r%3D%222.5%22%2F%3E%3C%2Fsvg%3E")}
+
+/* 1.0.5: section labels come from data-zxes-sec (set by menu.js from translated text), not from inline CSS. */
+#adminmenu #toplevel_page_zxes .wp-submenu li.zxes-sec::before { content: attr(data-zxes-sec); }

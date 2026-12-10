@@ -1,0 +1,79 @@
+/* Zeplanix Estate – availability check on the accommodation page. Theme colours via the design variables; no blue. */
+.zxes-avail{--zx-acc:var(--acc,#0B0B0C);--zx-line:var(--line,#E6E6E8);margin:2em 0;padding:clamp(16px,2.5vw,28px);border:1px solid var(--zx-line);border-radius:var(--rad,14px);background:var(--card,#fff);color:var(--ink,inherit);font-family:var(--bf,inherit)}
+.zxes-avail h2{margin:0 0 14px;font-family:var(--hf,inherit);font-weight:var(--hw,700);font-size:clamp(20px,2vw,26px);line-height:1.2}
+.zxes-avail form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;align-items:end}
+.zxes-avail label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.zxes-avail input,.zxes-avail select{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--zx-line);border-radius:8px;background:var(--field,#fff);color:inherit;font:inherit;font-weight:400;box-sizing:border-box}
+.zxes-avail input:focus-visible,.zxes-avail select:focus-visible,.zxes-avail button:focus-visible,.zxes-avail summary:focus-visible{outline:2px solid var(--zx-acc);outline-offset:2px}
+.zxes-avail button{min-height:44px;padding:0 18px;border:0;border-radius:var(--radb,999px);background:var(--zx-acc);color:var(--acc-ink,#fff);font:inherit;font-weight:600;cursor:pointer}
+.zxes-avail form[aria-busy=true] button{opacity:.6}
+.zxes-avail-result:empty{display:none}
+.zxes-avail-result{margin-top:16px}
+.zxes-avail-status{margin:0 0 8px}
+.zxes-avail-status.is-ok strong{color:var(--zx-acc)}
+.zxes-avail-total{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;margin:0;padding:12px 0;border-top:1px solid var(--zx-line);border-bottom:1px solid var(--zx-line)}
+.zxes-avail-total .zxes-amount{font-size:clamp(24px,2.6vw,32px)}
+.zxes-avail .zxes-amount{font-family:var(--pf,var(--bf,inherit));font-weight:var(--pw,600);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.zxes-avail-lines{margin-top:10px}
+.zxes-avail-lines summary{cursor:pointer;font-weight:600}
+.zxes-avail-lines ul{list-style:none;margin:8px 0 0;padding:0}
+.zxes-avail-lines li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid var(--zx-line)}
+.zxes-avail[dir=rtl] input[type=date],.zxes-avail[dir=rtl] input[type=number]{direction:ltr;text-align:start;unicode-bidi:plaintext}
+.zxes-avail[dir=rtl]{--bf:"Noto Sans Arabic",Tahoma,"Geeza Pro",Arial,sans-serif;--hf:"Noto Sans Arabic",Tahoma,"Geeza Pro",Arial,sans-serif;line-height:1.65}
+@media (max-width:480px){.zxes-avail form{grid-template-columns:1fr}}
+/* 0.9.6: price table, room types, continue, honeypot, month calendar */
+.zxes-rates{width:100%;border-collapse:collapse;margin-top:8px}
+.zxes-rates th,.zxes-rates td{padding:6px 0;border-bottom:1px solid var(--zx-line);text-align:start;font-weight:400}
+.zxes-rates td:last-child,.zxes-rates tfoot td{text-align:end}
+.zxes-rates thead th{font-size:13px;color:var(--mut,inherit)}
+.zxes-avail-go{display:flex;justify-content:flex-end;margin-top:14px}
+.zxes-hp{position:absolute!important;inset-inline-start:-9999px;width:1px;height:1px;overflow:hidden}
+.zxes-rooms-t{margin:22px 0 10px;font-family:var(--hf,inherit);font-weight:var(--hw,700);font-size:18px}
+.zxes-rooms{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.zxes-room{padding:14px;border:1px solid var(--zx-line);border-radius:var(--rad,12px)}
+.zxes-room h4{margin:0 0 4px;font-size:16px}.zxes-room p{margin:0 0 6px}
+.zxes-room .zxes-avail-go{justify-content:flex-start}
+.zxes-cal{margin-top:16px;max-width:420px}
+.zxes-avail [hidden]{display:none!important}
+.zxes-cal-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.zxes-cal-head h3{margin:0;font-size:16px;text-transform:capitalize}
+.zxes-cal-head button{min-width:44px;min-height:44px;padding:0;background:transparent;color:inherit;border:1px solid var(--zx-line)}
+.zxes-avail[dir=rtl] .zxes-cal-head button{transform:scaleX(-1)}
+.zxes-cal table{width:100%;border-collapse:collapse;table-layout:fixed}
+.zxes-cal th{font-size:12px;font-weight:600;padding:4px 0;color:var(--mut,inherit)}
+.zxes-cal td{padding:2px;text-align:center}
+.zxes-cal td button{width:100%;min-width:0;min-height:40px;padding:0;border-radius:8px;background:transparent;color:inherit;border:1px solid transparent;font-weight:500;font-variant-numeric:tabular-nums}
+.zxes-cal td button.is-open{border-color:var(--zx-line)}
+.zxes-cal td button.is-full{text-decoration:line-through;opacity:.6;background:repeating-linear-gradient(135deg,transparent 0 5px,var(--zx-line) 5px 6px)}
+.zxes-cal td button.is-closed{opacity:.45;background:var(--zx-line)}
+.zxes-cal td button.is-out{opacity:.3;cursor:default}
+.zxes-cal td button.is-range{background:color-mix(in srgb,var(--zx-acc) 14%,transparent)}
+.zxes-cal td button.is-sel{background:var(--zx-acc);color:var(--acc-ink,#fff);border-color:var(--zx-acc)}
+.zxes-cal-legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;margin:8px 0 0}
+.zxes-cal-legend span::before{content:"";display:inline-block;width:10px;height:10px;margin-inline-end:5px;border-radius:3px;border:1px solid var(--zx-line);vertical-align:-1px}
+.zxes-cal-legend .is-full::before{background:repeating-linear-gradient(135deg,transparent 0 3px,var(--mut,#888) 3px 4px)}
+.zxes-cal-legend .is-closed::before{background:var(--zx-line)}
+.zxes-cal-msg:empty{display:none}
+.zxes-cal-msg{margin:6px 0 0;font-size:14px}
+.zxes-avail form>button{grid-column:1/-1;justify-self:start}
+/* Direct booking advantage (C3, 0.9.14): full totals side by side; amounts wrap instead of scrolling sideways. */
+.zxes-direct{margin:12px 0;padding:12px 14px;border:1px solid var(--zx-line,color-mix(in srgb,currentColor 18%,transparent));border-radius:10px;overflow-wrap:anywhere}
+.zxes-direct[hidden]{display:none}
+.zxes-direct p{margin:0 0 6px}
+.zxes-direct-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px}
+.zxes-direct-row.is-other{opacity:.8}
+.zxes-direct-same{font-size:.92em;opacity:.85}
+.zxes-direct-saving{margin:8px 0 0!important}
+/* 1.0.0: stay request without payment (when there is no online checkout) */
+.zxes-avail form.zxes-sreq{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;align-items:end;margin-top:16px;padding-top:16px;border-top:1px solid var(--zx-line)}
+.zxes-sreq h3{grid-column:1/-1;margin:0;font-family:var(--hf,inherit);font-weight:var(--hw,700);font-size:18px}
+.zxes-sreq-row{display:grid;gap:4px;margin:0;font-size:14px;font-weight:600}
+.zxes-sreq-row.is-wide,.zxes-sreq-note{grid-column:1/-1}
+.zxes-sreq textarea{width:100%;padding:8px 10px;border:1px solid var(--zx-line);border-radius:8px;background:var(--field,#fff);color:inherit;font:inherit;font-weight:400;box-sizing:border-box;resize:vertical}
+.zxes-sreq textarea:focus-visible{outline:2px solid var(--zx-acc);outline-offset:2px}
+.zxes-sreq-note{margin:0;font-size:14px;color:var(--mut,inherit)}
+.zxes-sreq button{grid-column:1/-1;justify-self:start}
+.zxes-sreq-ok,.zxes-sreq-err{margin:0 0 14px;padding:10px 12px;border-radius:8px;border:1px solid var(--zx-line);font-weight:600}
+.zxes-sreq-ok{border-color:var(--zx-acc)}
+.zxes-sreq-err{border-color:#9b2c2c;color:#9b2c2c}
+@media (max-width:480px){.zxes-avail form.zxes-sreq{grid-template-columns:1fr}.zxes-sreq button{justify-self:stretch}}

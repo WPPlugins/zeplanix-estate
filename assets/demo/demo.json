@@ -1,0 +1,2978 @@
+{
+  "schemaVersion": 1,
+  "author": "Zeplanix",
+  "locales": [
+    "nl",
+    "en",
+    "fr",
+    "de",
+    "es",
+    "ar",
+    "cs",
+    "hr",
+    "it",
+    "ja",
+    "pl",
+    "pt",
+    "ro",
+    "ru",
+    "sv",
+    "tr",
+    "zh"
+  ],
+  "fictitious": true,
+  "priceUnit": "minor",
+  "properties": [
+    {
+      "id": "villa",
+      "mode": "sale",
+      "kind": "villa",
+      "status": "available",
+      "town": "Sint-Martens-Latem",
+      "postcode": "9830",
+      "country": "BE",
+      "currency": "EUR",
+      "price": 159500000,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "living": 324,
+      "plot": 1820,
+      "year": 2021,
+      "energy": "A",
+      "images": [
+        "villa-1.webp",
+        "villa-2.webp",
+        "villa-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Witte villa op een groen talud",
+          "typeLabel": "Villa",
+          "town": "Sint-Martens-Latem",
+          "description": "De witte volumes volgen de helling en geven de leefruimte vrij zicht op het groen. Brede ramen en lichte houten balken maken de zithoek helder, ook op bewolkte dagen. Het terras sluit aan op de woonkamer en vormt een beschutte plek voor een lange lunch. Boven zijn de slaapvertrekken gegroepeerd rond een rustige overloop.\n\nDe woning in Sint-Martens-Latem dateert uit 2021 en telt 324 m² woonruimte, met 4 slaapkamers en 3 badkamers. Het EPC-label is A. Het perceel meet 1820 m². De vraagprijs is € 1.595.000."
+        },
+        "en": {
+          "title": "White villa on a green slope",
+          "typeLabel": "Villa",
+          "town": "Sint-Martens-Latem",
+          "description": "The white volumes follow the slope and open the living room to views of the surrounding greenery. Wide windows and pale timber beams keep the seating area bright on cloudy days. The terrace opens from the living room and offers a sheltered spot for a long lunch. Upstairs, the bedrooms are grouped around a quiet landing.\n\nBuilt in 2021, the property in Sint-Martens-Latem has 324 m² of living space, with 4 bedrooms and 3 bathrooms. The energy rating is A. The plot measures 1820 m². The asking price is €1,595,000."
+        },
+        "fr": {
+          "title": "Villa blanche sur un coteau verdoyant",
+          "typeLabel": "Villa",
+          "town": "Sint-Martens-Latem",
+          "description": "Les volumes blancs épousent la pente et dégagent la vue sur la végétation depuis le séjour. Les larges fenêtres et les poutres en bois clair rendent le salon lumineux même par temps couvert. La terrasse prolonge le séjour et offre un coin abrité pour déjeuner. À l’étage, les chambres s’organisent autour d’un palier au calme.\n\nConstruit en 2021, le bien à Sint-Martens-Latem offre 324 m² habitables, 4 chambres et 3 salles de bains. La classe indiquée (PEB) est A. Le terrain fait 1820 m². Le prix demandé est de 1 595 000 €."
+        },
+        "de": {
+          "title": "Weiße Villa am grünen Hang",
+          "typeLabel": "Villa",
+          "town": "Sint-Martens-Latem",
+          "description": "Die weißen Baukörper folgen dem Hang und öffnen den Wohnbereich zum Grün. Breite Fenster und helle Holzbalken lassen die Sitzecke auch an bewölkten Tagen freundlich wirken. Vom Wohnzimmer gelangt man auf die geschützte Terrasse, auf der ein großer Esstisch Platz findet. Im Obergeschoss liegen die Schlafzimmer rund um einen ruhigen Flur.\n\nDie Immobilie in Sint-Martens-Latem wurde 2021 gebaut. Sie bietet 324 m² Wohnfläche mit 4 Schlafzimmern und 3 Badezimmern. Die Energieeffizienzklasse lautet A. Das Grundstück misst 1820 m². Der Angebotspreis beträgt 1.595.000 €."
+        },
+        "es": {
+          "title": "Villa blanca en una ladera verde",
+          "typeLabel": "Chalé",
+          "town": "Sint-Martens-Latem",
+          "description": "Los volúmenes blancos siguen la pendiente y abren el salón hacia la vegetación. Los ventanales y las vigas de madera clara iluminan la zona de estar incluso en días nublados. La terraza comunica con el salón y ofrece un rincón resguardado para comer. Arriba, los dormitorios se distribuyen alrededor de un rellano tranquilo.\n\nConstruido en 2021, el inmueble de Sint-Martens-Latem cuenta con 324 m² habitables, 4 dormitorios y 3 baños. Su calificación energética es A. La parcela tiene 1820 m². El precio de venta es de 1.595.000 €."
+        },
+        "ar": {
+          "title": "فيلا بيضاء على منحدر أخضر",
+          "description": "تتبع الكتل البيضاء انحدار الأرض، وتفتح غرفة المعيشة على إطلالات نحو الخضرة المحيطة. تحافظ النوافذ الواسعة والعوارض الخشبية الفاتحة على إشراق ركن الجلوس حتى في الأيام الغائمة. يمتد التراس من غرفة المعيشة ويوفر مكانًا محميًا لغداء طويل. في الطابق العلوي، تتوزع غرف النوم حول بسطة هادئة.\n\nبُني العقار في Sint-Martens-Latem عام 2021، ويضم 324 م² من المساحة السكنية، عدد غرف النوم: 4، وعدد الحمامات: 3. تصنيف الطاقة هو A. تبلغ مساحة الأرض 1820 م². السعر المطلوب هو €1,595,000.",
+          "typeLabel": "فيلا",
+          "town": "Sint-Martens-Latem"
+        },
+        "cs": {
+          "title": "Bílá vila na zeleném svahu",
+          "typeLabel": "Vila",
+          "town": "Sint-Martens-Latem",
+          "description": "Bílé objemy kopírují svah a otevírají obývací pokoj výhledům do okolní zeleně. Široká okna a světlé dřevěné trámy udržují posezení světlé i za zatažených dnů. Terasa navazuje na obývací pokoj a nabízí chráněné místo pro dlouhý oběd. V patře jsou ložnice seskupeny kolem klidné podesty.\n\nNemovitost v Sint-Martens-Latem byla postavena v roce 2021. Nabízí 324 m² obytné plochy, 4 ložnice a 3 koupelny. Energetická třída je A. Pozemek měří 1820 m². Nabídková cena činí 1.595.000 €."
+        },
+        "hr": {
+          "title": "Bijela vila na zelenoj padini",
+          "typeLabel": "Vila",
+          "town": "Sint-Martens-Latem",
+          "description": "Bijeli volumeni prate padinu i otvaraju dnevni boravak prema okolnom zelenilu. Široki prozori i svijetle drvene grede održavaju prostor za sjedenje svijetlim i za oblačnih dana. Terasa se nastavlja na dnevni boravak i pruža zaklonjeno mjesto za dugi ručak. Na katu su spavaće sobe raspoređene oko mirnog odmorišta.\n\nNekretnina u mjestu Sint-Martens-Latem izgrađena je 2021. godine i ima 324 m² stambene površine. Broj spavaćih soba: 4; broj kupaonica: 3. Energetski razred je A. Zemljište ima 1820 m². Tražena cijena iznosi 1.595.000 €."
+        },
+        "it": {
+          "title": "Villa bianca su un pendio verde",
+          "typeLabel": "Villa",
+          "town": "Sint-Martens-Latem",
+          "description": "I volumi bianchi seguono il pendio e aprono il soggiorno alla vista del verde circostante. Le ampie finestre e le travi in legno chiaro mantengono luminosa la zona salotto anche nelle giornate nuvolose. La terrazza si apre dal soggiorno e offre uno spazio riparato per un lungo pranzo. Al piano superiore, le camere sono raccolte attorno a un disimpegno tranquillo.\n\nCostruito nel 2021, l’immobile a Sint-Martens-Latem offre 324 m² abitabili, con 4 camere da letto e 3 bagni. La classe energetica è A. Il terreno misura 1820 m². Il prezzo richiesto è di 1.595.000 €."
+        },
+        "ja": {
+          "title": "緑の斜面に建つ白いヴィラ",
+          "description": "白い建物が斜面に沿って配置され、リビングから周囲の緑を望めます。大きな窓と淡い色の木の梁が、曇りの日もくつろぎの空間を明るく保ちます。リビングにつながるテラスは、ゆっくりとランチを楽しめる、風雨を避けられる場所です。上階の寝室は静かな踊り場の周囲に配置されています。\n\nSint-Martens-Latem にある 2021 年築の物件です。居住面積は 324 m²、寝室 4 室、浴室 3 室を備えています。エネルギー等級は A です。敷地面積は 1820 m² です。売出価格は €1,595,000 です。",
+          "typeLabel": "ヴィラ",
+          "town": "Sint-Martens-Latem"
+        },
+        "pl": {
+          "title": "Biała willa na zielonym zboczu",
+          "typeLabel": "Willa",
+          "town": "Sint-Martens-Latem",
+          "description": "Białe bryły podążają za zboczem i otwierają salon na widok otaczającej zieleni. Szerokie okna i jasne drewniane belki zapewniają światło w części wypoczynkowej także w pochmurne dni. Taras łączy się z salonem i oferuje osłonięte miejsce na długi obiad. Na piętrze sypialnie rozmieszczono wokół spokojnego holu.\n\nNieruchomość w miejscowości Sint-Martens-Latem, wybudowana w 2021 roku, ma 324 m² powierzchni mieszkalnej. Liczba sypialni: 4; liczba łazienek: 3. Klasa energetyczna: A. Działka ma 1820 m². Cena ofertowa wynosi 1 595 000 €. "
+        },
+        "pt": {
+          "title": "Villa branca numa encosta verde",
+          "typeLabel": "Villa",
+          "town": "Sint-Martens-Latem",
+          "description": "Os volumes brancos acompanham a encosta e abrem a sala para a vegetação envolvente. As janelas amplas e as vigas de madeira clara mantêm a zona de estar luminosa nos dias nublados. O terraço abre-se a partir da sala e oferece um local abrigado para um almoço demorado. No piso superior, os quartos distribuem-se em torno de um patamar tranquilo.\n\nConstruído em 2021, o imóvel em Sint-Martens-Latem tem 324 m² de área útil, 4 quartos e 3 casas de banho. A classe energética é A. O terreno mede 1820 m². O preço pedido é de € 1.595.000."
+        },
+        "ro": {
+          "title": "Vilă albă pe un versant verde",
+          "typeLabel": "Vilă",
+          "town": "Sint-Martens-Latem",
+          "description": "Volumele albe urmează panta și deschid livingul către priveliștea vegetației din jur. Ferestrele largi și grinzile din lemn deschis mențin zona de ședere luminoasă în zilele înnorate. Terasa se deschide din living și oferă un loc adăpostit pentru un prânz prelungit. La etaj, dormitoarele sunt grupate în jurul unui palier liniștit.\n\nConstruită în 2021, proprietatea din Sint-Martens-Latem are 324 m² de suprafață utilă, cu 4 dormitoare și 3 băi. Clasa energetică este A. Terenul măsoară 1820 m². Prețul cerut este de 1.595.000 €."
+        },
+        "ru": {
+          "title": "Белая вилла на зелёном склоне",
+          "typeLabel": "Вилла",
+          "town": "Sint-Martens-Latem",
+          "description": "Белые объёмы здания следуют склону и открывают из гостиной вид на окружающую зелень. Широкие окна и светлые деревянные балки сохраняют свет в зоне отдыха даже в пасмурные дни. Терраса соединена с гостиной и предлагает защищённое место для долгого обеда. Наверху спальни расположены вокруг спокойного холла.\n\nОбъект в Sint-Martens-Latem построен в 2021 году и имеет 324 м² жилой площади. Количество спален — 4, ванных комнат — 3. Класс энергоэффективности — A. Площадь участка — 1820 м². Запрашиваемая цена — 1 595 000 €."
+        },
+        "sv": {
+          "title": "Vit villa på en grön sluttning",
+          "typeLabel": "Villa",
+          "town": "Sint-Martens-Latem",
+          "description": "De vita byggnadsvolymerna följer sluttningen och öppnar vardagsrummet mot den omgivande grönskan. Breda fönster och ljusa träbjälkar håller sittgruppen ljus även under molniga dagar. Terrassen nås från vardagsrummet och erbjuder en skyddad plats för en lång lunch. På övervåningen ligger sovrummen runt en lugn hall.\n\nFastigheten i Sint-Martens-Latem byggdes 2021 och har 324 m² boyta, med 4 sovrum och 3 badrum. Energiklassen är A. Tomten är 1820 m². Utgångspriset är 1 595 000 €."
+        },
+        "tr": {
+          "title": "Yeşil yamaçta beyaz villa",
+          "typeLabel": "Villa",
+          "town": "Sint-Martens-Latem",
+          "description": "Beyaz kütleler yamacı izleyerek oturma odasını çevredeki yeşillik manzarasına açar. Geniş pencereler ve açık renkli ahşap kirişler bulutlu günlerde de oturma alanını aydınlık tutar. Oturma odasından çıkılan teras uzun bir öğle yemeği için korunaklı bir yer sunar. Üst katta yatak odaları sakin bir holün çevresinde toplanır.\n\n2021 yılında inşa edilen Sint-Martens-Latem konumundaki mülk, 324 m² yaşam alanına, 4 yatak odasına ve 3 banyoya sahiptir. Enerji sınıfı A. Arsa 1820 m² büyüklüğündedir. İstenen fiyat 1.595.000 €."
+        },
+        "zh": {
+          "title": "绿坡上的白色别墅",
+          "description": "白色建筑体块顺应坡地展开，让客厅朝向周围的绿意。宽大的窗户与浅色木梁，让休息区在阴天也保持明亮。露台与客厅相连，为悠闲的午餐提供一处有遮蔽的空间。楼上的卧室围绕安静的楼梯平台布置。\n\n该房产位于 Sint-Martens-Latem，建于 2021 年，居住面积为 324 m²，设有 4 间卧室和 3 间浴室。能源等级为 A。占地面积为 1820 m²。挂牌价为 €1,595,000。",
+          "typeLabel": "别墅",
+          "town": "Sint-Martens-Latem"
+        }
+      }
+    },
+    {
+      "id": "beton",
+      "mode": "sale",
+      "kind": "villa",
+      "status": "available",
+      "town": "Freiburg im Breisgau",
+      "postcode": "79100",
+      "country": "DE",
+      "currency": "EUR",
+      "price": 139000000,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "living": 278,
+      "plot": 1085,
+      "year": 2020,
+      "energy": "A",
+      "images": [
+        "beton-1.webp",
+        "beton-2.webp",
+        "beton-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Betonvilla met overkragende verdieping",
+          "typeLabel": "Villa",
+          "town": "Freiburg im Breisgau",
+          "description": "De bovenverdieping steekt uit boven de tuin en maakt beneden ruimte voor een beschutte buitenzit. Binnen verzachten warme houttinten het zichtbeton. De haard markeert het midden van de woonkamer, terwijl de glaspartij de blik naar de bomen trekt. De open leefruimte biedt plek voor een royale eettafel en een afzonderlijke leeshoek bij het raam.\n\nDe woning in Freiburg im Breisgau dateert uit 2020 en telt 278 m² woonruimte, met 4 slaapkamers en 2 badkamers. Het energielabel is A. Het perceel meet 1085 m². De vraagprijs is € 1.390.000."
+        },
+        "en": {
+          "title": "Concrete villa with a cantilevered upper floor",
+          "typeLabel": "Villa",
+          "town": "Freiburg im Breisgau",
+          "description": "The upper floor projects over the garden, sheltering an outdoor seating area below. Inside, warm wood tones soften the exposed concrete. A fireplace anchors the living room, while the glazing draws the eye to the trees. The open living area has space for a generous dining table and a separate reading corner by the window.\n\nBuilt in 2020, the property in Freiburg im Breisgau has 278 m² of living space, with 4 bedrooms and 2 bathrooms. The energy rating is A. The plot measures 1085 m². The asking price is €1,390,000."
+        },
+        "fr": {
+          "title": "Villa en béton avec étage en porte-à-faux",
+          "typeLabel": "Villa",
+          "town": "Fribourg-en-Brisgau",
+          "description": "L’étage avance au-dessus du jardin et abrite un coin salon extérieur. À l’intérieur, les tons chauds du bois adoucissent le béton apparent. La cheminée structure le séjour et la baie vitrée guide le regard vers les arbres. La pièce ouverte accueille une grande table ainsi qu’un coin lecture distinct près de la fenêtre.\n\nConstruit en 2020, le bien à Fribourg-en-Brisgau offre 278 m² habitables, 4 chambres et 2 salles de bains. La classe indiquée est A. Le terrain fait 1085 m². Le prix demandé est de 1 390 000 €."
+        },
+        "de": {
+          "title": "Betonvilla mit auskragendem Obergeschoss",
+          "typeLabel": "Villa",
+          "town": "Freiburg im Breisgau",
+          "description": "Das Obergeschoss ragt über den Garten und schützt darunter einen Sitzplatz im Freien. Im Innenraum geben warme Holztöne dem Sichtbeton einen weicheren Ausdruck. Der Kamin bildet den Mittelpunkt des Wohnzimmers, während die Fenster den Blick zu den Bäumen lenken. Der offene Raum bietet Platz für einen großen Esstisch und eine eigene Leseecke am Fenster.\n\nDie Immobilie in Freiburg im Breisgau wurde 2020 gebaut. Sie bietet 278 m² Wohnfläche mit 4 Schlafzimmern und 2 Badezimmern. Die Energieeffizienzklasse lautet A. Das Grundstück misst 1085 m². Der Angebotspreis beträgt 1.390.000 €."
+        },
+        "es": {
+          "title": "Villa de hormigón con planta en voladizo",
+          "typeLabel": "Chalé",
+          "town": "Friburgo de Brisgovia",
+          "description": "La planta superior se proyecta sobre el jardín y protege una zona de estar exterior. Dentro, los tonos cálidos de la madera suavizan el hormigón visto. La chimenea organiza el salón y los ventanales dirigen la mirada hacia los árboles. El espacio abierto admite una mesa amplia y un rincón de lectura junto a la ventana.\n\nConstruido en 2020, el inmueble de Friburgo de Brisgovia cuenta con 278 m² habitables, 4 dormitorios y 2 baños. Su calificación energética es A. La parcela tiene 1085 m². El precio de venta es de 1.390.000 €."
+        },
+        "ar": {
+          "title": "فيلا خرسانية بطابق علوي بارز",
+          "description": "يمتد الطابق العلوي فوق الحديقة، فيحمي منطقة جلوس خارجية تحته. في الداخل، تخفف درجات الخشب الدافئة من صرامة الخرسانة المكشوفة. تتوسط المدفأة غرفة المعيشة، بينما يوجّه الزجاج النظر نحو الأشجار. تتسع مساحة المعيشة المفتوحة لطاولة طعام كبيرة وركن قراءة منفصل قرب النافذة.\n\nبُني العقار في Freiburg im Breisgau عام 2020، ويضم 278 م² من المساحة السكنية، عدد غرف النوم: 4، وعدد الحمامات: 2. تصنيف الطاقة هو A. تبلغ مساحة الأرض 1085 م². السعر المطلوب هو €1,390,000.",
+          "typeLabel": "فيلا",
+          "town": "Freiburg im Breisgau"
+        },
+        "cs": {
+          "title": "Betonová vila s vykonzolovaným patrem",
+          "typeLabel": "Vila",
+          "town": "Freiburg im Breisgau",
+          "description": "Horní podlaží přesahuje nad zahradu a kryje venkovní posezení pod ním. Uvnitř zjemňují teplé odstíny dřeva pohledový beton. Krb tvoří ústřední bod obývacího pokoje, zatímco prosklení vede pohled ke stromům. Otevřený obytný prostor nabízí místo pro velký jídelní stůl i samostatný čtecí kout u okna.\n\nNemovitost v Freiburg im Breisgau byla postavena v roce 2020. Nabízí 278 m² obytné plochy, 4 ložnice a 2 koupelny. Energetická třída je A. Pozemek měří 1085 m². Nabídková cena činí 1.390.000 €."
+        },
+        "hr": {
+          "title": "Betonska vila s konzolnim gornjim katom",
+          "typeLabel": "Vila",
+          "town": "Freiburg im Breisgau",
+          "description": "Gornji kat nadvija se nad vrtom i zaklanja vanjski prostor za sjedenje ispod njega. U unutrašnjosti topli tonovi drva ublažavaju izgled vidljivog betona. Kamin čini središte dnevnog boravka, dok ostakljenje usmjerava pogled prema drveću. Otvoreni dnevni prostor nudi mjesto za velik blagovaonski stol i zaseban kutak za čitanje uz prozor.\n\nNekretnina u mjestu Freiburg im Breisgau izgrađena je 2020. godine i ima 278 m² stambene površine. Broj spavaćih soba: 4; broj kupaonica: 2. Energetski razred je A. Zemljište ima 1085 m². Tražena cijena iznosi 1.390.000 €."
+        },
+        "it": {
+          "title": "Villa in cemento con piano superiore a sbalzo",
+          "typeLabel": "Villa",
+          "town": "Freiburg im Breisgau",
+          "description": "Il piano superiore si protende sul giardino, riparando la zona salotto esterna sottostante. All'interno, i toni caldi del legno addolciscono il cemento a vista. Un camino costituisce il fulcro del soggiorno, mentre le vetrate guidano lo sguardo verso gli alberi. La zona giorno aperta offre spazio per un grande tavolo da pranzo e un angolo lettura separato vicino alla finestra.\n\nCostruito nel 2020, l’immobile a Freiburg im Breisgau offre 278 m² abitabili, con 4 camere da letto e 2 bagni. La classe energetica è A. Il terreno misura 1085 m². Il prezzo richiesto è di 1.390.000 €."
+        },
+        "ja": {
+          "title": "上階が張り出すコンクリートのヴィラ",
+          "description": "上階が庭へと張り出し、その下に屋根のある屋外シーティングエリアをつくっています。室内では温かみのある木の色が打ち放しコンクリートの印象を和らげます。暖炉がリビングの中心となり、ガラス越しに木々へと視線が向かいます。オープンな居住空間には大きなダイニングテーブルを置け、窓辺には独立した読書コーナーもあります。\n\nFreiburg im Breisgau にある 2020 年築の物件です。居住面積は 278 m²、寝室 4 室、浴室 2 室を備えています。エネルギー等級は A です。敷地面積は 1085 m² です。売出価格は €1,390,000 です。",
+          "typeLabel": "ヴィラ",
+          "town": "Freiburg im Breisgau"
+        },
+        "pl": {
+          "title": "Betonowa willa z nadwieszonym piętrem",
+          "typeLabel": "Willa",
+          "town": "Freiburg im Breisgau",
+          "description": "Piętro wysuwa się nad ogród, osłaniając znajdującą się poniżej zewnętrzną strefę wypoczynkową. W środku ciepłe odcienie drewna łagodzą surowy beton. Kominek stanowi centralny punkt salonu, a przeszklenia kierują wzrok ku drzewom. Otwarta część dzienna mieści duży stół jadalniany oraz osobny kącik do czytania przy oknie.\n\nNieruchomość w miejscowości Freiburg im Breisgau, wybudowana w 2020 roku, ma 278 m² powierzchni mieszkalnej. Liczba sypialni: 4; liczba łazienek: 2. Klasa energetyczna: A. Działka ma 1085 m². Cena ofertowa wynosi 1 390 000 €. "
+        },
+        "pt": {
+          "title": "Villa de betão com piso superior em consola",
+          "typeLabel": "Villa",
+          "town": "Freiburg im Breisgau",
+          "description": "O piso superior avança sobre o jardim, abrigando uma zona de estar exterior por baixo. No interior, os tons quentes da madeira suavizam o betão à vista. Uma lareira marca o centro da sala, enquanto os envidraçados orientam o olhar para as árvores. A zona de estar em plano aberto tem espaço para uma mesa de refeições generosa e um recanto de leitura separado junto à janela.\n\nConstruído em 2020, o imóvel em Freiburg im Breisgau tem 278 m² de área útil, 4 quartos e 2 casas de banho. A classe energética é A. O terreno mede 1085 m². O preço pedido é de € 1.390.000."
+        },
+        "ro": {
+          "title": "Vilă din beton cu etaj în consolă",
+          "typeLabel": "Vilă",
+          "town": "Freiburg im Breisgau",
+          "description": "Etajul se proiectează deasupra grădinii, adăpostind dedesubt o zonă de ședere în aer liber. În interior, tonurile calde ale lemnului îmblânzesc betonul aparent. Un șemineu definește centrul livingului, iar suprafețele vitrate îndreaptă privirea către copaci. Spațiul de zi deschis oferă loc pentru o masă generoasă și un colț separat de lectură lângă fereastră.\n\nConstruită în 2020, proprietatea din Freiburg im Breisgau are 278 m² de suprafață utilă, cu 4 dormitoare și 2 băi. Clasa energetică este A. Terenul măsoară 1085 m². Prețul cerut este de 1.390.000 €."
+        },
+        "ru": {
+          "title": "Бетонная вилла с консольным верхним этажом",
+          "typeLabel": "Вилла",
+          "town": "Freiburg im Breisgau",
+          "description": "Верхний этаж выступает над садом, укрывая расположенную внизу зону отдыха на открытом воздухе. Внутри тёплые оттенки дерева смягчают открытый бетон. Камин служит центром гостиной, а остекление направляет взгляд к деревьям. В открытой жилой зоне есть место для большого обеденного стола и отдельного уголка для чтения у окна.\n\nОбъект в Freiburg im Breisgau построен в 2020 году и имеет 278 м² жилой площади. Количество спален — 4, ванных комнат — 2. Класс энергоэффективности — A. Площадь участка — 1085 м². Запрашиваемая цена — 1 390 000 €."
+        },
+        "sv": {
+          "title": "Betongvilla med utskjutande övervåning",
+          "typeLabel": "Villa",
+          "town": "Freiburg im Breisgau",
+          "description": "Övervåningen skjuter ut över trädgården och skyddar en uteplats nedanför. Invändigt mjukar varma trätoner upp den synliga betongen. En eldstad bildar vardagsrummets mittpunkt, medan glaspartierna drar blicken mot träden. Den öppna sällskapsytan rymmer ett stort matbord och en separat läshörna vid fönstret.\n\nFastigheten i Freiburg im Breisgau byggdes 2020 och har 278 m² boyta, med 4 sovrum och 2 badrum. Energiklassen är A. Tomten är 1085 m². Utgångspriset är 1 390 000 €."
+        },
+        "tr": {
+          "title": "Konsollu üst katı olan beton villa",
+          "typeLabel": "Villa",
+          "town": "Freiburg im Breisgau",
+          "description": "Üst kat bahçenin üzerine uzanarak altındaki açık hava oturma alanını korur. İçeride sıcak ahşap tonları brüt betonu yumuşatır. Bir şömine oturma odasının merkezini oluştururken cam yüzeyler bakışı ağaçlara yöneltir. Açık yaşam alanında geniş bir yemek masası ve pencere yanında ayrı bir okuma köşesi için yer vardır.\n\n2020 yılında inşa edilen Freiburg im Breisgau konumundaki mülk, 278 m² yaşam alanına, 4 yatak odasına ve 2 banyoya sahiptir. Enerji sınıfı A. Arsa 1085 m² büyüklüğündedir. İstenen fiyat 1.390.000 €."
+        },
+        "zh": {
+          "title": "带悬挑上层的混凝土别墅",
+          "description": "上层建筑伸向花园，为下方的户外休息区提供遮蔽。室内温暖的木色柔化了裸露混凝土的质感。壁炉成为客厅的视觉中心，玻璃窗则将视线引向树木。开放式起居空间可摆放宽大的餐桌，窗边另设独立阅读角。\n\n该房产位于 Freiburg im Breisgau，建于 2020 年，居住面积为 278 m²，设有 4 间卧室和 2 间浴室。能源等级为 A。占地面积为 1085 m²。挂牌价为 €1,390,000。",
+          "typeLabel": "别墅",
+          "town": "Freiburg im Breisgau"
+        }
+      }
+    },
+    {
+      "id": "curve",
+      "mode": "sale",
+      "kind": "villa",
+      "status": "available",
+      "town": "Mougins",
+      "postcode": "06250",
+      "country": "FR",
+      "currency": "EUR",
+      "price": 178000000,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "living": 302,
+      "plot": 1680,
+      "year": 2022,
+      "energy": "A",
+      "images": [
+        "curve-1.webp",
+        "curve-2.webp",
+        "curve-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Villa met ronde lijnen en terrastuin",
+          "typeLabel": "Villa",
+          "town": "Mougins",
+          "description": "De gevel buigt rond de tuin, waardoor de ramen vanuit verschillende hoeken op het terras uitkijken. In de woonkamer volgen de zitbanken de zachte lijnen van de wanden. Neutrale pleister en natuursteen geven het interieur een rustig karakter. De eetruimte ligt dicht bij de glazen deuren, zodat binnen en buiten op lange zomeravonden vanzelf in elkaar overlopen.\n\nDe woning in Mougins dateert uit 2022 en telt 302 m² woonruimte, met 4 slaapkamers en 3 badkamers. Het energielabel is A. Het perceel meet 1680 m². De vraagprijs is € 1.780.000."
+        },
+        "en": {
+          "title": "Curved villa with a terraced garden",
+          "typeLabel": "Villa",
+          "town": "Mougins",
+          "description": "The façade curves around the garden, giving the windows different views of the terrace. In the living room, the seating follows the soft lines of the walls. Neutral plaster and natural stone keep the interior calm. The dining area sits beside the glazed doors, so meals can move easily outside on long summer evenings.\n\nBuilt in 2022, the property in Mougins has 302 m² of living space, with 4 bedrooms and 3 bathrooms. The energy rating is A. The plot measures 1680 m². The asking price is €1,780,000."
+        },
+        "fr": {
+          "title": "Villa aux lignes courbes et jardin en terrasse",
+          "typeLabel": "Villa",
+          "town": "Mougins",
+          "description": "La façade s’incurve autour du jardin, offrant depuis les fenêtres plusieurs vues sur la terrasse. Dans le séjour, les assises suivent les lignes douces des murs. L’enduit aux tons neutres et la pierre naturelle créent un intérieur paisible. La salle à manger, proche des portes vitrées, permet de passer facilement à table dehors les soirs d’été.\n\nConstruit en 2022, le bien à Mougins offre 302 m² habitables, 4 chambres et 3 salles de bains. La classe indiquée (DPE) est A. Le terrain fait 1680 m². Le prix demandé est de 1 780 000 €."
+        },
+        "de": {
+          "title": "Villa mit geschwungener Fassade und Terrassengarten",
+          "typeLabel": "Villa",
+          "town": "Mougins",
+          "description": "Die Fassade schwingt um den Garten und eröffnet aus den Fenstern verschiedene Blicke auf die Terrasse. Im Wohnzimmer folgt die Sitzgruppe den weichen Wandlinien. Neutraler Putz und Naturstein bringen Ruhe in den Innenraum. Der Essbereich liegt an den Glastüren, sodass man an langen Sommerabenden unkompliziert vom Tisch im Haus nach draußen wechseln kann.\n\nDie Immobilie in Mougins wurde 2022 gebaut. Sie bietet 302 m² Wohnfläche mit 4 Schlafzimmern und 3 Badezimmern. Die Energieeffizienzklasse lautet A. Das Grundstück misst 1680 m². Der Angebotspreis beträgt 1.780.000 €."
+        },
+        "es": {
+          "title": "Villa de líneas curvas con jardín en terrazas",
+          "typeLabel": "Chalé",
+          "town": "Mougins",
+          "description": "La fachada se curva alrededor del jardín y ofrece distintas vistas a la terraza desde las ventanas. En el salón, los asientos siguen las líneas suaves de las paredes. El revoco neutro y la piedra natural aportan serenidad. El comedor queda junto a las puertas acristaladas, lo que facilita pasar al exterior durante las largas tardes de verano.\n\nConstruido en 2022, el inmueble de Mougins cuenta con 302 m² habitables, 4 dormitorios y 3 baños. Su calificación energética es A. La parcela tiene 1680 m². El precio de venta es de 1.780.000 €."
+        },
+        "ar": {
+          "title": "فيلا منحنية مع حديقة متدرجة",
+          "description": "تلتف الواجهة حول الحديقة، لتمنح النوافذ إطلالات مختلفة على التراس. في غرفة المعيشة، يتبع الجلوس خطوط الجدران الناعمة. يضفي الجص المحايد والحجر الطبيعي هدوءًا على الداخل. تقع منطقة الطعام بجانب الأبواب الزجاجية، فيسهل تناول الوجبات في الخارج خلال أمسيات الصيف الطويلة.\n\nبُني العقار في Mougins عام 2022، ويضم 302 م² من المساحة السكنية، عدد غرف النوم: 4، وعدد الحمامات: 3. تصنيف الطاقة هو A. تبلغ مساحة الأرض 1680 م². السعر المطلوب هو €1,780,000.",
+          "typeLabel": "فيلا",
+          "town": "Mougins"
+        },
+        "cs": {
+          "title": "Zaoblená vila s terasovitou zahradou",
+          "typeLabel": "Vila",
+          "town": "Mougins",
+          "description": "Fasáda se stáčí kolem zahrady a nabízí z oken různé pohledy na terasu. V obývacím pokoji kopíruje posezení měkké linie stěn. Neutrální omítka a přírodní kámen dodávají interiéru klid. Jídelna leží vedle prosklených dveří, takže se za dlouhých letních večerů může stolování snadno přesunout ven.\n\nNemovitost v Mougins byla postavena v roce 2022. Nabízí 302 m² obytné plochy, 4 ložnice a 3 koupelny. Energetická třída je A. Pozemek měří 1680 m². Nabídková cena činí 1.780.000 €."
+        },
+        "hr": {
+          "title": "Vila zaobljenih linija s terasastim vrtom",
+          "typeLabel": "Vila",
+          "town": "Mougins",
+          "description": "Pročelje se savija oko vrta i iz prozora pruža različite poglede na terasu. U dnevnom boravku sjedala prate meke linije zidova. Neutralna žbuka i prirodni kamen daju interijeru miran ugođaj. Blagovaonica je smještena uz ostakljena vrata, pa se obroci lako mogu preseliti van tijekom dugih ljetnih večeri.\n\nNekretnina u mjestu Mougins izgrađena je 2022. godine i ima 302 m² stambene površine. Broj spavaćih soba: 4; broj kupaonica: 3. Energetski razred je A. Zemljište ima 1680 m². Tražena cijena iznosi 1.780.000 €."
+        },
+        "it": {
+          "title": "Villa dalle linee curve con giardino terrazzato",
+          "typeLabel": "Villa",
+          "town": "Mougins",
+          "description": "La facciata si curva attorno al giardino, offrendo dalle finestre diverse vedute sulla terrazza. Nel soggiorno, le sedute seguono le linee morbide delle pareti. L'intonaco neutro e la pietra naturale rendono gli interni tranquilli. La zona pranzo è accanto alle porte vetrate, così nelle lunghe serate estive è facile spostare i pasti all'aperto.\n\nCostruito nel 2022, l’immobile a Mougins offre 302 m² abitabili, con 4 camere da letto e 3 bagni. La classe energetica è A. Il terreno misura 1680 m². Il prezzo richiesto è di 1.780.000 €."
+        },
+        "ja": {
+          "title": "段状の庭を囲む曲線のヴィラ",
+          "description": "庭に沿って外壁が緩やかに曲がり、窓ごとに異なるテラスの眺めを楽しめます。リビングの座席配置は壁の柔らかな曲線に沿っています。落ち着いた色のしっくいと天然石が静かな室内をつくります。ダイニングはガラス戸の隣にあり、長い夏の夕べには食事を気軽に屋外へ移せます。\n\nMougins にある 2022 年築の物件です。居住面積は 302 m²、寝室 4 室、浴室 3 室を備えています。エネルギー等級は A です。敷地面積は 1680 m² です。売出価格は €1,780,000 です。",
+          "typeLabel": "ヴィラ",
+          "town": "Mougins"
+        },
+        "pl": {
+          "title": "Willa o zaokrąglonych liniach z tarasowym ogrodem",
+          "typeLabel": "Willa",
+          "town": "Mougins",
+          "description": "Elewacja zakrzywia się wokół ogrodu, zapewniając z okien różne widoki na taras. W salonie siedziska podążają za miękkimi liniami ścian. Neutralny tynk i naturalny kamień nadają wnętrzu spokojny charakter. Jadalnia znajduje się przy szklanych drzwiach, dzięki czemu podczas długich letnich wieczorów łatwo przenieść posiłek na zewnątrz.\n\nNieruchomość w miejscowości Mougins, wybudowana w 2022 roku, ma 302 m² powierzchni mieszkalnej. Liczba sypialni: 4; liczba łazienek: 3. Klasa energetyczna: A. Działka ma 1680 m². Cena ofertowa wynosi 1 780 000 €. "
+        },
+        "pt": {
+          "title": "Villa curva com jardim em terraços",
+          "typeLabel": "Villa",
+          "town": "Mougins",
+          "description": "A fachada curva-se em torno do jardim, dando às janelas diferentes vistas do terraço. Na sala, a disposição dos assentos acompanha as linhas suaves das paredes. O reboco neutro e a pedra natural mantêm o interior sereno. A zona de refeições fica junto às portas envidraçadas, facilitando a passagem das refeições para o exterior nas longas noites de verão.\n\nConstruído em 2022, o imóvel em Mougins tem 302 m² de área útil, 4 quartos e 3 casas de banho. A classe energética é A. O terreno mede 1680 m². O preço pedido é de € 1.780.000."
+        },
+        "ro": {
+          "title": "Vilă curbată cu grădină terasată",
+          "typeLabel": "Vilă",
+          "town": "Mougins",
+          "description": "Fațada se curbează în jurul grădinii, oferind ferestrelor perspective diferite asupra terasei. În living, mobilierul de ședere urmează liniile blânde ale pereților. Tencuiala neutră și piatra naturală păstrează un interior calm. Zona de luat masa se află lângă ușile vitrate, astfel încât mesele se pot muta ușor afară în serile lungi de vară.\n\nConstruită în 2022, proprietatea din Mougins are 302 m² de suprafață utilă, cu 4 dormitoare și 3 băi. Clasa energetică este A. Terenul măsoară 1680 m². Prețul cerut este de 1.780.000 €."
+        },
+        "ru": {
+          "title": "Вилла с округлыми линиями и террасным садом",
+          "typeLabel": "Вилла",
+          "town": "Mougins",
+          "description": "Фасад изгибается вокруг сада, открывая из окон разные виды на террасу. В гостиной места для сидения повторяют мягкие линии стен. Нейтральная штукатурка и натуральный камень создают спокойный интерьер. Обеденная зона находится у стеклянных дверей, поэтому долгими летними вечерами ужин легко перенести на улицу.\n\nОбъект в Mougins построен в 2022 году и имеет 302 м² жилой площади. Количество спален — 4, ванных комнат — 3. Класс энергоэффективности — A. Площадь участка — 1680 м². Запрашиваемая цена — 1 780 000 €."
+        },
+        "sv": {
+          "title": "Villa med rundade former och terrasserad trädgård",
+          "typeLabel": "Villa",
+          "town": "Mougins",
+          "description": "Fasaden böjer sig runt trädgården och ger fönstren olika vyer över terrassen. I vardagsrummet följer sittgruppen väggarnas mjuka linjer. Neutral puts och natursten ger ett lugnt intryck. Matplatsen ligger intill glasdörrarna, så att måltider enkelt kan flyttas ut under långa sommarkvällar.\n\nFastigheten i Mougins byggdes 2022 och har 302 m² boyta, med 4 sovrum och 3 badrum. Energiklassen är A. Tomten är 1680 m². Utgångspriset är 1 780 000 €."
+        },
+        "tr": {
+          "title": "Teraslı bahçesi olan kavisli villa",
+          "typeLabel": "Villa",
+          "town": "Mougins",
+          "description": "Cephe bahçenin çevresinde kıvrılarak pencerelere terasın farklı manzaralarını sunar. Oturma odasında oturma düzeni duvarların yumuşak hatlarını izler. Nötr sıva ve doğal taş iç mekânı sakin tutar. Yemek alanı cam kapıların yanında yer alır; böylece uzun yaz akşamlarında yemekler kolayca dışarı taşınabilir.\n\n2022 yılında inşa edilen Mougins konumundaki mülk, 302 m² yaşam alanına, 4 yatak odasına ve 3 banyoya sahiptir. Enerji sınıfı A. Arsa 1680 m² büyüklüğündedir. İstenen fiyat 1.780.000 €."
+        },
+        "zh": {
+          "title": "带台地花园的弧形别墅",
+          "description": "立面沿花园弯曲，让各扇窗户呈现不同的露台景致。客厅座椅的布置呼应墙面的柔和线条。中性色灰泥与天然石材营造安静的室内氛围。用餐区紧邻玻璃门，在漫长的夏日晚间，方便将用餐移至室外。\n\n该房产位于 Mougins，建于 2022 年，居住面积为 302 m²，设有 4 间卧室和 3 间浴室。能源等级为 A。占地面积为 1680 m²。挂牌价为 €1,780,000。",
+          "typeLabel": "别墅",
+          "town": "Mougins"
+        }
+      }
+    },
+    {
+      "id": "terrace",
+      "mode": "sale",
+      "kind": "house",
+      "status": "available",
+      "town": "Laren",
+      "postcode": "1251",
+      "country": "NL",
+      "currency": "EUR",
+      "price": 119500000,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "living": 236,
+      "plot": 920,
+      "year": 2019,
+      "energy": "A+",
+      "images": [
+        "terrace-1.webp",
+        "terrace-2.webp",
+        "terrace-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Tuinhuis met paviljoenterras",
+          "typeLabel": "Huis",
+          "town": "Laren",
+          "description": "Een pad van brede stapstenen leidt door de tuin naar een terras onder het houten dak. De glazen pui tussen de woonkamer en het terras laat het groen dichtbij komen. Diepe zitbanken maken van het paviljoen een tweede leefruimte. Binnen ligt het eetgedeelte aan dezelfde tuinzijde, met ruimte om bij open deuren uitgebreid te tafelen.\n\nDe woning in Laren dateert uit 2019 en telt 236 m² woonruimte, met 4 slaapkamers en 2 badkamers. Het energielabel is A+. Het perceel meet 920 m². De vraagprijs is € 1.195.000."
+        },
+        "en": {
+          "title": "Garden house with a covered pavilion",
+          "typeLabel": "House",
+          "town": "Laren",
+          "description": "Broad stepping stones cross the garden to a terrace beneath a timber roof. Glazing between the living room and the terrace brings the greenery close. Deep seating gives the pavilion the feel of a second living room. The dining area faces the same garden, with room for long meals when the doors are open.\n\nBuilt in 2019, the property in Laren has 236 m² of living space, with 4 bedrooms and 2 bathrooms. The energy rating is A+. The plot measures 920 m². The asking price is €1,195,000."
+        },
+        "fr": {
+          "title": "Maison de jardin avec terrasse sous pavillon",
+          "typeLabel": "Maison",
+          "town": "Laren",
+          "description": "De larges dalles traversent le jardin jusqu’à la terrasse sous sa toiture en bois. La paroi vitrée entre le séjour et la terrasse rapproche la végétation de la maison. Les assises profondes font du pavillon un second salon. La salle à manger donne sur le même jardin et se prête aux repas prolongés, portes ouvertes.\n\nConstruit en 2019, le bien à Laren offre 236 m² habitables, 4 chambres et 2 salles de bains. La classe indiquée est A+. Le terrain fait 920 m². Le prix demandé est de 1 195 000 €."
+        },
+        "de": {
+          "title": "Gartenhaus mit überdachtem Pavillon",
+          "typeLabel": "Haus",
+          "town": "Laren",
+          "description": "Breite Trittplatten führen durch den Garten auf die Terrasse unter dem Holzdach. Die Glasfront zwischen Wohnraum und Terrasse rückt das Grün nah ans Haus. Tiefe Sitzmöbel machen den Pavillon zu einem zweiten Wohnzimmer. Der Essbereich blickt in denselben Garten und lädt dazu ein, bei geöffneten Türen lange am Tisch zu sitzen.\n\nDie Immobilie in Laren wurde 2019 gebaut. Sie bietet 236 m² Wohnfläche mit 4 Schlafzimmern und 2 Badezimmern. Die Energieeffizienzklasse lautet A+. Das Grundstück misst 920 m². Der Angebotspreis beträgt 1.195.000 €."
+        },
+        "es": {
+          "title": "Casa ajardinada con terraza cubierta",
+          "typeLabel": "Casa",
+          "town": "Laren",
+          "description": "Un camino de losas anchas cruza el jardín hasta la terraza bajo la cubierta de madera. El cerramiento acristalado entre el salón y la terraza acerca la vegetación a la casa. Los asientos profundos convierten el pabellón en otra sala de estar. El comedor da al mismo jardín y permite alargar las comidas con las puertas abiertas.\n\nConstruido en 2019, el inmueble de Laren cuenta con 236 m² habitables, 4 dormitorios y 2 baños. Su calificación energética es A+. La parcela tiene 920 m². El precio de venta es de 1.195.000 €."
+        },
+        "ar": {
+          "title": "منزل بحديقة وجناح خارجي مغطى",
+          "description": "تعبر الحديقة أحجار مشي عريضة وصولًا إلى تراس تحت سقف خشبي. يقرّب الزجاج الفاصل بين غرفة المعيشة والتراس مشهد الخضرة. تمنح المقاعد العميقة الجناح الخارجي طابع غرفة معيشة ثانية. تطل منطقة الطعام على الحديقة نفسها، مع مساحة لوجبات طويلة عند فتح الأبواب.\n\nبُني العقار في Laren عام 2019، ويضم 236 م² من المساحة السكنية، عدد غرف النوم: 4، وعدد الحمامات: 2. تصنيف الطاقة هو A+. تبلغ مساحة الأرض 920 م². السعر المطلوب هو €1,195,000.",
+          "typeLabel": "منزل",
+          "town": "Laren"
+        },
+        "cs": {
+          "title": "Zahradní dům s krytým pavilonem",
+          "typeLabel": "Dům",
+          "town": "Laren",
+          "description": "Široké nášlapné kameny vedou přes zahradu na terasu pod dřevěnou střechou. Prosklení mezi obývacím pokojem a terasou přibližuje zeleň. Hluboké sezení dává pavilonu pocit druhého obývacího pokoje. Jídelna směřuje do stejné zahrady a při otevřených dveřích nabízí prostor pro dlouhé stolování.\n\nNemovitost v Laren byla postavena v roce 2019. Nabízí 236 m² obytné plochy, 4 ložnice a 2 koupelny. Energetická třída je A+. Pozemek měří 920 m². Nabídková cena činí 1.195.000 €."
+        },
+        "hr": {
+          "title": "Vrtna kuća s natkrivenim paviljonom",
+          "typeLabel": "Kuća",
+          "town": "Laren",
+          "description": "Široke kamene ploče vode kroz vrt do terase pod drvenim krovom. Ostakljenje između dnevnog boravka i terase približava zelenilo kući. Duboka sjedala daju paviljonu dojam drugog dnevnog boravka. Blagovaonica gleda na isti vrt i ima mjesta za duge obroke uz otvorena vrata.\n\nNekretnina u mjestu Laren izgrađena je 2019. godine i ima 236 m² stambene površine. Broj spavaćih soba: 4; broj kupaonica: 2. Energetski razred je A+. Zemljište ima 920 m². Tražena cijena iznosi 1.195.000 €."
+        },
+        "it": {
+          "title": "Casa nel verde con padiglione coperto",
+          "typeLabel": "Casa",
+          "town": "Laren",
+          "description": "Ampie pietre di passaggio attraversano il giardino fino a una terrazza sotto un tetto in legno. Le vetrate tra soggiorno e terrazza avvicinano il verde. Le sedute profonde fanno sembrare il padiglione un secondo soggiorno. La zona pranzo affaccia sullo stesso giardino, con spazio per lunghi pasti a porte aperte.\n\nCostruito nel 2019, l’immobile a Laren offre 236 m² abitabili, con 4 camere da letto e 2 bagni. La classe energetica è A+. Il terreno misura 920 m². Il prezzo richiesto è di 1.195.000 €."
+        },
+        "ja": {
+          "title": "屋根付きパビリオンのある庭の家",
+          "description": "幅広い飛び石を渡って庭を進むと、木の屋根の下のテラスに着きます。リビングとテラスの間のガラスが緑を身近に感じさせます。奥行きのある座席により、パビリオンは第二のリビングのような空間になっています。ダイニングも同じ庭に面し、ドアを開ければゆっくり食事を楽しめます。\n\nLaren にある 2019 年築の物件です。居住面積は 236 m²、寝室 4 室、浴室 2 室を備えています。エネルギー等級は A+ です。敷地面積は 920 m² です。売出価格は €1,195,000 です。",
+          "typeLabel": "戸建て",
+          "town": "Laren"
+        },
+        "pl": {
+          "title": "Dom w ogrodzie z zadaszonym pawilonem",
+          "typeLabel": "Dom",
+          "town": "Laren",
+          "description": "Szerokie kamienne płyty prowadzą przez ogród na taras pod drewnianym dachem. Przeszklenie między salonem a tarasem przybliża zieleń. Głębokie siedziska nadają pawilonowi charakter drugiego salonu. Jadalnia wychodzi na ten sam ogród i zapewnia miejsce na długie posiłki przy otwartych drzwiach.\n\nNieruchomość w miejscowości Laren, wybudowana w 2019 roku, ma 236 m² powierzchni mieszkalnej. Liczba sypialni: 4; liczba łazienek: 2. Klasa energetyczna: A+. Działka ma 920 m². Cena ofertowa wynosi 1 195 000 €. "
+        },
+        "pt": {
+          "title": "Casa com jardim e pavilhão coberto",
+          "typeLabel": "Casa",
+          "town": "Laren",
+          "description": "Lajes largas atravessam o jardim até um terraço sob uma cobertura de madeira. O envidraçado entre a sala e o terraço aproxima a vegetação. Os assentos profundos dão ao pavilhão o ambiente de uma segunda sala. A zona de refeições está voltada para o mesmo jardim, com espaço para refeições demoradas quando as portas estão abertas.\n\nConstruído em 2019, o imóvel em Laren tem 236 m² de área útil, 4 quartos e 2 casas de banho. A classe energética é A+. O terreno mede 920 m². O preço pedido é de € 1.195.000."
+        },
+        "ro": {
+          "title": "Casă cu grădină și pavilion acoperit",
+          "typeLabel": "Casă",
+          "town": "Laren",
+          "description": "Dale late traversează grădina până la o terasă sub un acoperiș de lemn. Vitrajul dintre living și terasă aduce vegetația aproape. Scaunele adânci dau pavilionului senzația unui al doilea living. Zona de luat masa privește spre aceeași grădină, cu spațiu pentru mese prelungite când ușile sunt deschise.\n\nConstruită în 2019, proprietatea din Laren are 236 m² de suprafață utilă, cu 4 dormitoare și 2 băi. Clasa energetică este A+. Terenul măsoară 920 m². Prețul cerut este de 1.195.000 €."
+        },
+        "ru": {
+          "title": "Дом с садом и крытым павильоном",
+          "typeLabel": "Дом",
+          "town": "Laren",
+          "description": "Широкие каменные плиты ведут через сад к террасе под деревянной крышей. Остекление между гостиной и террасой приближает зелень к интерьеру. Глубокие сиденья превращают павильон во вторую гостиную. Обеденная зона обращена к тому же саду и позволяет долго сидеть за столом с открытыми дверями.\n\nОбъект в Laren построен в 2019 году и имеет 236 м² жилой площади. Количество спален — 4, ванных комнат — 2. Класс энергоэффективности — A+. Площадь участка — 920 м². Запрашиваемая цена — 1 195 000 €."
+        },
+        "sv": {
+          "title": "Trädgårdshus med täckt paviljong",
+          "typeLabel": "Hus",
+          "town": "Laren",
+          "description": "Breda trampstenar leder genom trädgården till en terrass under ett trätak. Glaspartiet mellan vardagsrummet och terrassen för grönskan nära. Djupa sittmöbler får paviljongen att kännas som ett andra vardagsrum. Matplatsen vetter mot samma trädgård och har plats för långa måltider med öppna dörrar.\n\nFastigheten i Laren byggdes 2019 och har 236 m² boyta, med 4 sovrum och 2 badrum. Energiklassen är A+. Tomten är 920 m². Utgångspriset är 1 195 000 €."
+        },
+        "tr": {
+          "title": "Üstü kapalı bahçe köşkü olan ev",
+          "typeLabel": "Ev",
+          "town": "Laren",
+          "description": "Geniş basamak taşları bahçeyi geçerek ahşap çatı altındaki terasa ulaşır. Oturma odası ile teras arasındaki cam yüzey yeşilliği yakına taşır. Derin oturma grubu köşke ikinci bir oturma odası hissi verir. Yemek alanı da aynı bahçeye bakar ve kapılar açıkken uzun yemekler için yer sunar.\n\n2019 yılında inşa edilen Laren konumundaki mülk, 236 m² yaşam alanına, 4 yatak odasına ve 2 banyoya sahiptir. Enerji sınıfı A+. Arsa 920 m² büyüklüğündedir. İstenen fiyat 1.195.000 €."
+        },
+        "zh": {
+          "title": "带有顶花园亭的住宅",
+          "description": "宽大的踏步石穿过花园，通向木质屋顶下的露台。客厅与露台之间的玻璃让绿意近在眼前。宽深的座椅使花园亭如同第二间客厅。用餐区同样面向花园，打开门后便可从容享受长时间的聚餐。\n\n该房产位于 Laren，建于 2019 年，居住面积为 236 m²，设有 4 间卧室和 2 间浴室。能源等级为 A+。占地面积为 920 m²。挂牌价为 €1,195,000。",
+          "typeLabel": "住宅",
+          "town": "Laren"
+        }
+      }
+    },
+    {
+      "id": "waterline",
+      "mode": "sale",
+      "kind": "villa",
+      "status": "available",
+      "town": "Breukelen",
+      "postcode": "3621",
+      "country": "NL",
+      "currency": "EUR",
+      "price": 189000000,
+      "bedrooms": 5,
+      "bathrooms": 3,
+      "living": 347,
+      "plot": 1460,
+      "year": 2023,
+      "energy": "A++",
+      "images": [
+        "waterline-1.webp",
+        "waterline-2.webp",
+        "waterline-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Villa met dubbelhoge leefruimte",
+          "typeLabel": "Villa",
+          "town": "Breukelen",
+          "description": "De hoge glaspartij naast de trap geeft de woonkamer licht op twee niveaus. Vanaf de zithoek kijk je over het vlakke terras naar het water van het zwembad. Een houten wand en lichte vloeren houden het interieur warm. Boven vormt de open overloop een verbinding tussen de slaapkamers en de hoge leefruimte.\n\nDe woning in Breukelen dateert uit 2023 en telt 347 m² woonruimte, met 5 slaapkamers en 3 badkamers. Het energielabel is A++. Het perceel meet 1460 m². De vraagprijs is € 1.890.000."
+        },
+        "en": {
+          "title": "Villa with a double-height living room",
+          "typeLabel": "Villa",
+          "town": "Breukelen",
+          "description": "The tall glazing beside the stairs lights the living room on two levels. From the seating area, the level terrace leads the eye to the swimming pool. A timber wall and pale floors warm the interior. Upstairs, an open landing connects the bedrooms and overlooks the double-height living space.\n\nBuilt in 2023, the property in Breukelen has 347 m² of living space, with 5 bedrooms and 3 bathrooms. The energy rating is A++. The plot measures 1460 m². The asking price is €1,890,000."
+        },
+        "fr": {
+          "title": "Villa avec séjour en double hauteur",
+          "typeLabel": "Villa",
+          "town": "Breukelen",
+          "description": "La grande baie vitrée près de l’escalier éclaire le séjour sur deux niveaux. Depuis le salon, le regard traverse la terrasse de plain-pied jusqu’à l’eau de la piscine. Un mur en bois et des sols clairs réchauffent l’intérieur. À l’étage, un palier ouvert relie les chambres et surplombe la pièce de vie.\n\nConstruit en 2023, le bien à Breukelen offre 347 m² habitables, 5 chambres et 3 salles de bains. La classe indiquée est A++. Le terrain fait 1460 m². Le prix demandé est de 1 890 000 €."
+        },
+        "de": {
+          "title": "Villa mit zweigeschossigem Wohnraum",
+          "typeLabel": "Villa",
+          "town": "Breukelen",
+          "description": "Die hohe Glasfront neben der Treppe bringt Licht auf beide Ebenen des Wohnzimmers. Von der Sitzecke reicht der Blick über die ebene Terrasse bis zum Pool. Eine Holzwand und helle Böden geben dem Innenraum Wärme. Oben verbindet eine offene Galerie die Schlafzimmer und bietet einen Blick hinunter in den hohen Wohnbereich.\n\nDie Immobilie in Breukelen wurde 2023 gebaut. Sie bietet 347 m² Wohnfläche mit 5 Schlafzimmern und 3 Badezimmern. Die Energieeffizienzklasse lautet A++. Das Grundstück misst 1460 m². Der Angebotspreis beträgt 1.890.000 €."
+        },
+        "es": {
+          "title": "Villa con salón de doble altura",
+          "typeLabel": "Chalé",
+          "town": "Breukelen",
+          "description": "El gran ventanal junto a la escalera ilumina el salón en dos niveles. Desde la zona de estar, la vista cruza la terraza a ras de suelo hasta la piscina. Una pared de madera y los suelos claros aportan calidez. Arriba, un distribuidor abierto comunica los dormitorios y se asoma al salón.\n\nConstruido en 2023, el inmueble de Breukelen cuenta con 347 m² habitables, 5 dormitorios y 3 baños. Su calificación energética es A++. La parcela tiene 1460 m². El precio de venta es de 1.890.000 €."
+        },
+        "ar": {
+          "title": "فيلا بغرفة معيشة مزدوجة الارتفاع",
+          "description": "تضيء الواجهة الزجاجية الطويلة بجانب الدرج غرفة المعيشة على مستويين. من منطقة الجلوس، يقود التراس المستوي النظر إلى المسبح. يضفي جدار خشبي وأرضيات فاتحة دفئًا على الداخل. في الأعلى، تصل بسطة مفتوحة بين غرف النوم وتطل على مساحة المعيشة مزدوجة الارتفاع.\n\nبُني العقار في Breukelen عام 2023، ويضم 347 م² من المساحة السكنية، عدد غرف النوم: 5، وعدد الحمامات: 3. تصنيف الطاقة هو A++. تبلغ مساحة الأرض 1460 م². السعر المطلوب هو €1,890,000.",
+          "typeLabel": "فيلا",
+          "town": "Breukelen"
+        },
+        "cs": {
+          "title": "Vila s obývacím pokojem přes dvě podlaží",
+          "typeLabel": "Vila",
+          "town": "Breukelen",
+          "description": "Vysoké prosklení vedle schodiště osvětluje obývací pokoj ve dvou úrovních. Rovná terasa vede pohled od posezení k bazénu. Dřevěná stěna a světlé podlahy dodávají interiéru teplo. Otevřená podesta v patře propojuje ložnice a shlíží do obytného prostoru s dvojnásobnou výškou.\n\nNemovitost v Breukelen byla postavena v roce 2023. Nabízí 347 m² obytné plochy, 5 ložnic a 3 koupelny. Energetická třída je A++. Pozemek měří 1460 m². Nabídková cena činí 1.890.000 €."
+        },
+        "hr": {
+          "title": "Vila s dvostrukom visinom dnevnog boravka",
+          "typeLabel": "Vila",
+          "town": "Breukelen",
+          "description": "Visoko ostakljenje uz stubište osvjetljava dnevni boravak na dvije razine. Iz prostora za sjedenje ravna terasa usmjerava pogled prema bazenu. Drveni zid i svijetli podovi daju toplinu interijeru. Na katu otvoreno odmorište povezuje spavaće sobe i gleda na visoki dnevni prostor.\n\nNekretnina u mjestu Breukelen izgrađena je 2023. godine i ima 347 m² stambene površine. Broj spavaćih soba: 5; broj kupaonica: 3. Energetski razred je A++. Zemljište ima 1460 m². Tražena cijena iznosi 1.890.000 €."
+        },
+        "it": {
+          "title": "Villa con soggiorno a doppia altezza",
+          "typeLabel": "Villa",
+          "town": "Breukelen",
+          "description": "L'alta vetrata accanto alle scale illumina il soggiorno su due livelli. Dalla zona salotto, la terrazza a livello guida lo sguardo verso la piscina. Una parete in legno e i pavimenti chiari danno calore agli interni. Al piano superiore, un disimpegno aperto collega le camere e affaccia sullo spazio giorno a doppia altezza.\n\nCostruito nel 2023, l’immobile a Breukelen offre 347 m² abitabili, con 5 camere da letto e 3 bagni. La classe energetica è A++. Il terreno misura 1460 m². Il prezzo richiesto è di 1.890.000 €."
+        },
+        "ja": {
+          "title": "吹き抜けのリビングがあるヴィラ",
+          "description": "階段横の背の高いガラス窓が、2 層にわたるリビングを照らします。座席からは平らなテラスの先にプールが見えます。木の壁と淡い床が室内に温かみを添えています。上階の開放的な踊り場は寝室をつなぎ、吹き抜けのリビングを見下ろします。\n\nBreukelen にある 2023 年築の物件です。居住面積は 347 m²、寝室 5 室、浴室 3 室を備えています。エネルギー等級は A++ です。敷地面積は 1460 m² です。売出価格は €1,890,000 です。",
+          "typeLabel": "ヴィラ",
+          "town": "Breukelen"
+        },
+        "pl": {
+          "title": "Willa z salonem o podwójnej wysokości",
+          "typeLabel": "Willa",
+          "town": "Breukelen",
+          "description": "Wysokie przeszklenie przy schodach doświetla salon na dwóch poziomach. Z części wypoczynkowej wzrok biegnie przez równy taras ku basenowi. Drewniana ściana i jasne podłogi ocieplają wnętrze. Na piętrze otwarty hol łączy sypialnie i wychodzi na wysoką przestrzeń dzienną.\n\nNieruchomość w miejscowości Breukelen, wybudowana w 2023 roku, ma 347 m² powierzchni mieszkalnej. Liczba sypialni: 5; liczba łazienek: 3. Klasa energetyczna: A++. Działka ma 1460 m². Cena ofertowa wynosi 1 890 000 €. "
+        },
+        "pt": {
+          "title": "Villa com sala de pé-direito duplo",
+          "typeLabel": "Villa",
+          "town": "Breukelen",
+          "description": "O envidraçado alto junto às escadas ilumina a sala em dois níveis. A partir da zona de estar, o terraço nivelado conduz o olhar até à piscina. Uma parede de madeira e pavimentos claros aquecem o interior. No piso superior, um patamar aberto liga os quartos e tem vista para a sala de pé-direito duplo.\n\nConstruído em 2023, o imóvel em Breukelen tem 347 m² de área útil, 5 quartos e 3 casas de banho. A classe energética é A++. O terreno mede 1460 m². O preço pedido é de € 1.890.000."
+        },
+        "ro": {
+          "title": "Vilă cu living pe două niveluri",
+          "typeLabel": "Vilă",
+          "town": "Breukelen",
+          "description": "Vitrajul înalt de lângă scări luminează livingul pe două niveluri. Din zona de ședere, terasa la același nivel conduce privirea către piscină. Un perete de lemn și pardoselile deschise încălzesc interiorul. La etaj, un palier deschis leagă dormitoarele și privește spre spațiul de zi cu înălțime dublă.\n\nConstruită în 2023, proprietatea din Breukelen are 347 m² de suprafață utilă, cu 5 dormitoare și 3 băi. Clasa energetică este A++. Terenul măsoară 1460 m². Prețul cerut este de 1.890.000 €."
+        },
+        "ru": {
+          "title": "Вилла с двусветной гостиной",
+          "typeLabel": "Вилла",
+          "town": "Breukelen",
+          "description": "Высокое остекление рядом с лестницей освещает гостиную на двух уровнях. Из зоны отдыха взгляд проходит по ровной террасе к бассейну. Деревянная стена и светлые полы придают интерьеру тепло. Наверху открытый холл соединяет спальни и выходит к двусветному жилому пространству.\n\nОбъект в Breukelen построен в 2023 году и имеет 347 м² жилой площади. Количество спален — 5, ванных комнат — 3. Класс энергоэффективности — A++. Площадь участка — 1460 м². Запрашиваемая цена — 1 890 000 €."
+        },
+        "sv": {
+          "title": "Villa med dubbel takhöjd i vardagsrummet",
+          "typeLabel": "Villa",
+          "town": "Breukelen",
+          "description": "Det höga glaspartiet vid trappan ger ljus åt vardagsrummets två nivåer. Från sittgruppen leder den plana terrassen blicken mot poolen. En trävägg och ljusa golv ger interiören värme. På övervåningen förbinder en öppen hall sovrummen och ger utsikt över den höga sällskapsytan.\n\nFastigheten i Breukelen byggdes 2023 och har 347 m² boyta, med 5 sovrum och 3 badrum. Energiklassen är A++. Tomten är 1460 m². Utgångspriset är 1 890 000 €."
+        },
+        "tr": {
+          "title": "İki kat yüksekliğinde oturma odası olan villa",
+          "typeLabel": "Villa",
+          "town": "Breukelen",
+          "description": "Merdivenlerin yanındaki yüksek cam yüzey oturma odasını iki seviyede aydınlatır. Oturma alanından bakıldığında aynı seviyedeki teras gözü havuza yönlendirir. Ahşap bir duvar ve açık renkli zeminler iç mekâna sıcaklık katar. Üst katta açık bir hol yatak odalarını birbirine bağlar ve iki kat yüksekliğindeki yaşam alanına bakar.\n\n2023 yılında inşa edilen Breukelen konumundaki mülk, 347 m² yaşam alanına, 5 yatak odasına ve 3 banyoya sahiptir. Enerji sınıfı A++. Arsa 1460 m² büyüklüğündedir. İstenen fiyat 1.890.000 €."
+        },
+        "zh": {
+          "title": "带挑高客厅的别墅",
+          "description": "楼梯旁高大的玻璃窗照亮两层通高的客厅。从休息区望去，平整的露台将视线引向泳池。木质墙面和浅色地板为室内增添暖意。楼上开放的楼梯平台连接各间卧室，并俯瞰挑高起居空间。\n\n该房产位于 Breukelen，建于 2023 年，居住面积为 347 m²，设有 5 间卧室和 3 间浴室。能源等级为 A++。占地面积为 1460 m²。挂牌价为 €1,890,000。",
+          "typeLabel": "别墅",
+          "town": "Breukelen"
+        }
+      }
+    },
+    {
+      "id": "pool",
+      "mode": "sale",
+      "kind": "villa",
+      "status": "available",
+      "town": "Aix-en-Provence",
+      "postcode": "13100",
+      "country": "FR",
+      "currency": "EUR",
+      "price": 148000000,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "living": 266,
+      "plot": 1390,
+      "year": 2020,
+      "energy": "B",
+      "images": [
+        "pool-1.webp",
+        "pool-2.webp",
+        "pool-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Villa met balkenplafond en zwembad",
+          "typeLabel": "Villa",
+          "town": "Aix-en-Provence",
+          "description": "Achter de strakke voorgevel ligt een woonkamer met houten balken en zachte, kalkkleurige wanden. De boog naar het eetgedeelte geeft beide ruimtes een eigen karakter. Vanuit het huis stap je naar het zwembad en de open zonneterrassen. Aan het eind van de dag biedt het overdekte deel een plek om buiten te zitten wanneer de zon nog fel is.\n\nDe woning in Aix-en-Provence dateert uit 2020 en telt 266 m² woonruimte, met 4 slaapkamers en 3 badkamers. Het energielabel is B. Het perceel meet 1390 m². De vraagprijs is € 1.480.000."
+        },
+        "en": {
+          "title": "Villa with exposed beams and a pool",
+          "typeLabel": "Villa",
+          "town": "Aix-en-Provence",
+          "description": "Behind the clean-lined façade is a living room with timber beams and soft, lime-toned walls. An arch to the dining area gives both rooms their own character. Outside, the pool sits between open sun terraces. Later in the day, the covered section gives you a place to sit outdoors while the sun is still strong.\n\nBuilt in 2020, the property in Aix-en-Provence has 266 m² of living space, with 4 bedrooms and 3 bathrooms. The energy rating is B. The plot measures 1390 m². The asking price is €1,480,000."
+        },
+        "fr": {
+          "title": "Villa avec poutres apparentes et piscine",
+          "typeLabel": "Villa",
+          "town": "Aix-en-Provence",
+          "description": "Derrière la façade aux lignes nettes se trouve un salon aux poutres en bois et aux murs couleur de chaux. Une arche marque le passage vers la salle à manger. À l’extérieur, la piscine est bordée de terrasses ensoleillées. En fin de journée, la partie couverte offre un coin où rester dehors à l’abri du soleil.\n\nConstruit en 2020, le bien à Aix-en-Provence offre 266 m² habitables, 4 chambres et 3 salles de bains. La classe indiquée (DPE) est B. Le terrain fait 1390 m². Le prix demandé est de 1 480 000 €."
+        },
+        "de": {
+          "title": "Villa mit Holzbalken und Pool",
+          "typeLabel": "Villa",
+          "town": "Aix-en-Provence",
+          "description": "Hinter der geradlinigen Fassade liegt ein Wohnzimmer mit Holzbalken und sanft kalkfarbenen Wänden. Ein Bogen zum Essbereich verleiht beiden Räumen ihren eigenen Charakter. Draußen liegt der Pool zwischen offenen Sonnenterrassen. Am späten Nachmittag bietet der überdachte Bereich einen Sitzplatz im Freien, wenn die Sonne noch kräftig scheint. Dort ist Platz für einen Esstisch.\n\nDie Immobilie in Aix-en-Provence wurde 2020 gebaut. Sie bietet 266 m² Wohnfläche mit 4 Schlafzimmern und 3 Badezimmern. Die Energieeffizienzklasse lautet B. Das Grundstück misst 1390 m². Der Angebotspreis beträgt 1.480.000 €."
+        },
+        "es": {
+          "title": "Villa con vigas vistas y piscina",
+          "typeLabel": "Chalé",
+          "town": "Aix-en-Provence",
+          "description": "Tras la fachada de líneas limpias se abre un salón con vigas de madera y paredes en tonos de cal. Un arco marca el paso al comedor y distingue ambos ambientes. Fuera, la piscina queda entre terrazas soleadas. Al final de la tarde, la zona cubierta permite sentarse al aire libre a resguardo del sol.\n\nConstruido en 2020, el inmueble de Aix-en-Provence cuenta con 266 m² habitables, 4 dormitorios y 3 baños. Su calificación energética es B. La parcela tiene 1390 m². El precio de venta es de 1.480.000 €."
+        },
+        "ar": {
+          "title": "فيلا بعوارض مكشوفة ومسبح",
+          "description": "خلف الواجهة ذات الخطوط الواضحة، تقع غرفة معيشة بعوارض خشبية وجدران هادئة بألوان الجير. يمنح القوس المؤدي إلى منطقة الطعام كل مساحة شخصيتها الخاصة. في الخارج، يقع المسبح بين تراسات مشمسة مفتوحة. وفي وقت لاحق من النهار، يوفر الجزء المغطى مكانًا للجلوس في الهواء الطلق بينما لا تزال الشمس قوية.\n\nبُني العقار في Aix-en-Provence عام 2020، ويضم 266 م² من المساحة السكنية، عدد غرف النوم: 4، وعدد الحمامات: 3. تصنيف الطاقة هو B. تبلغ مساحة الأرض 1390 م². السعر المطلوب هو €1,480,000.",
+          "typeLabel": "فيلا",
+          "town": "Aix-en-Provence"
+        },
+        "cs": {
+          "title": "Vila s přiznanými trámy a bazénem",
+          "typeLabel": "Vila",
+          "town": "Aix-en-Provence",
+          "description": "Za fasádou s čistými liniemi se nachází obývací pokoj s dřevěnými trámy a jemně vápenně tónovanými stěnami. Oblouk do jídelny dodává oběma místnostem vlastní charakter. Venku leží bazén mezi otevřenými slunnými terasami. Později během dne nabízí krytá část místo pro venkovní posezení, i když je slunce stále silné.\n\nNemovitost v Aix-en-Provence byla postavena v roce 2020. Nabízí 266 m² obytné plochy, 4 ložnice a 3 koupelny. Energetická třída je B. Pozemek měří 1390 m². Nabídková cena činí 1.480.000 €."
+        },
+        "hr": {
+          "title": "Vila s vidljivim gredama i bazenom",
+          "typeLabel": "Vila",
+          "town": "Aix-en-Provence",
+          "description": "Iza pročelja čistih linija nalazi se dnevni boravak s drvenim gredama i zidovima u blagim vapnenim tonovima. Luk prema blagovaonici daje objema prostorijama vlastit karakter. Vani je bazen smješten između otvorenih sunčanih terasa. Kasnije tijekom dana natkriveni dio pruža mjesto za boravak vani dok je sunce još jako.\n\nNekretnina u mjestu Aix-en-Provence izgrađena je 2020. godine i ima 266 m² stambene površine. Broj spavaćih soba: 4; broj kupaonica: 3. Energetski razred je B. Zemljište ima 1390 m². Tražena cijena iznosi 1.480.000 €."
+        },
+        "it": {
+          "title": "Villa con travi a vista e piscina",
+          "typeLabel": "Villa",
+          "town": "Aix-en-Provence",
+          "description": "Dietro la facciata dalle linee pulite si trova un soggiorno con travi in legno e pareti dai delicati toni calce. Un arco verso la zona pranzo conferisce a entrambi gli ambienti un carattere proprio. All'esterno, la piscina si trova tra terrazze aperte al sole. Più tardi nella giornata, la parte coperta offre un posto per stare fuori quando il sole è ancora forte.\n\nCostruito nel 2020, l’immobile a Aix-en-Provence offre 266 m² abitabili, con 4 camere da letto e 3 bagni. La classe energetica è B. Il terreno misura 1390 m². Il prezzo richiesto è di 1.480.000 €."
+        },
+        "ja": {
+          "title": "梁を現したプール付きヴィラ",
+          "description": "すっきりとした外観の奥には、木の梁と柔らかな石灰色の壁のリビングがあります。ダイニングへ続くアーチが、それぞれの空間に個性を与えます。屋外のプールは開けた日当たりの良いテラスの間にあります。日が傾き始めても日差しが強い時間には、屋根のある場所で屋外に座って過ごせます。\n\nAix-en-Provence にある 2020 年築の物件です。居住面積は 266 m²、寝室 4 室、浴室 3 室を備えています。エネルギー等級は B です。敷地面積は 1390 m² です。売出価格は €1,480,000 です。",
+          "typeLabel": "ヴィラ",
+          "town": "Aix-en-Provence"
+        },
+        "pl": {
+          "title": "Willa z odsłoniętymi belkami i basenem",
+          "typeLabel": "Willa",
+          "town": "Aix-en-Provence",
+          "description": "Za elewacją o prostych liniach znajduje się salon z drewnianymi belkami i ścianami w łagodnych wapiennych tonach. Łuk prowadzący do jadalni nadaje obu pomieszczeniom własny charakter. Na zewnątrz basen leży między otwartymi słonecznymi tarasami. W późniejszej części dnia zadaszony fragment zapewnia miejsce na świeżym powietrzu, gdy słońce nadal mocno świeci.\n\nNieruchomość w miejscowości Aix-en-Provence, wybudowana w 2020 roku, ma 266 m² powierzchni mieszkalnej. Liczba sypialni: 4; liczba łazienek: 3. Klasa energetyczna: B. Działka ma 1390 m². Cena ofertowa wynosi 1 480 000 €. "
+        },
+        "pt": {
+          "title": "Villa com vigas à vista e piscina",
+          "typeLabel": "Villa",
+          "town": "Aix-en-Provence",
+          "description": "Por detrás da fachada de linhas simples fica uma sala com vigas de madeira e paredes suaves em tons de cal. Um arco para a zona de refeições dá a cada divisão um caráter próprio. No exterior, a piscina fica entre terraços abertos ao sol. Mais tarde, a zona coberta oferece um lugar para estar ao ar livre enquanto o sol continua forte.\n\nConstruído em 2020, o imóvel em Aix-en-Provence tem 266 m² de área útil, 4 quartos e 3 casas de banho. A classe energética é B. O terreno mede 1390 m². O preço pedido é de € 1.480.000."
+        },
+        "ro": {
+          "title": "Vilă cu grinzi aparente și piscină",
+          "typeLabel": "Vilă",
+          "town": "Aix-en-Provence",
+          "description": "În spatele fațadei cu linii simple se află un living cu grinzi de lemn și pereți în tonuri blânde de var. O arcadă spre zona de luat masa conferă fiecărei încăperi propriul caracter. Afară, piscina se află între terase deschise la soare. Mai târziu în cursul zilei, partea acoperită oferă un loc de ședere afară când soarele este încă puternic.\n\nConstruită în 2020, proprietatea din Aix-en-Provence are 266 m² de suprafață utilă, cu 4 dormitoare și 3 băi. Clasa energetică este B. Terenul măsoară 1390 m². Prețul cerut este de 1.480.000 €."
+        },
+        "ru": {
+          "title": "Вилла с открытыми балками и бассейном",
+          "typeLabel": "Вилла",
+          "town": "Aix-en-Provence",
+          "description": "За лаконичным фасадом находится гостиная с деревянными балками и стенами мягких известковых оттенков. Арка в обеденную зону придаёт обеим комнатам собственный характер. Снаружи бассейн расположен между открытыми солнечными террасами. Во второй половине дня крытая часть позволяет оставаться на улице, пока солнце ещё сильное.\n\nОбъект в Aix-en-Provence построен в 2020 году и имеет 266 м² жилой площади. Количество спален — 4, ванных комнат — 3. Класс энергоэффективности — B. Площадь участка — 1390 м². Запрашиваемая цена — 1 480 000 €."
+        },
+        "sv": {
+          "title": "Villa med synliga bjälkar och pool",
+          "typeLabel": "Villa",
+          "town": "Aix-en-Provence",
+          "description": "Bakom den strama fasaden finns ett vardagsrum med träbjälkar och väggar i mjuka kalktoner. En bågöppning mot matplatsen ger båda rummen egen karaktär. Utomhus ligger poolen mellan öppna solterrasser. Senare på dagen ger den täckta delen en plats att sitta ute medan solen fortfarande är stark.\n\nFastigheten i Aix-en-Provence byggdes 2020 och har 266 m² boyta, med 4 sovrum och 3 badrum. Energiklassen är B. Tomten är 1390 m². Utgångspriset är 1 480 000 €."
+        },
+        "tr": {
+          "title": "Açık kirişleri ve havuzu olan villa",
+          "typeLabel": "Villa",
+          "town": "Aix-en-Provence",
+          "description": "Sade çizgili cephenin arkasında ahşap kirişleri ve yumuşak kireç tonlu duvarları olan bir oturma odası bulunur. Yemek alanına açılan kemer iki odaya da ayrı bir karakter verir. Dışarıda havuz, açık güneşlenme teraslarının arasında yer alır. Günün ilerleyen saatlerinde üstü kapalı bölüm, güneş hâlâ güçlüyken açık havada oturacak bir yer sunar.\n\n2020 yılında inşa edilen Aix-en-Provence konumundaki mülk, 266 m² yaşam alanına, 4 yatak odasına ve 3 banyoya sahiptir. Enerji sınıfı B. Arsa 1390 m² büyüklüğündedir. İstenen fiyat 1.480.000 €."
+        },
+        "zh": {
+          "title": "带外露木梁和泳池的别墅",
+          "description": "线条简洁的立面后，是设有木梁与柔和石灰色墙面的客厅。通往用餐区的拱门让两个空间各有特色。室外泳池位于开阔的日光露台之间。稍晚时分，阳光仍然强烈，有顶区域可供人在户外休息。\n\n该房产位于 Aix-en-Provence，建于 2020 年，居住面积为 266 m²，设有 4 间卧室和 3 间浴室。能源等级为 B。占地面积为 1390 m²。挂牌价为 €1,480,000。",
+          "typeLabel": "别墅",
+          "town": "Aix-en-Provence"
+        }
+      }
+    },
+    {
+      "id": "glas",
+      "mode": "sale",
+      "kind": "villa",
+      "status": "available",
+      "town": "Ukkel",
+      "postcode": "1180",
+      "country": "BE",
+      "currency": "EUR",
+      "price": 164500000,
+      "bedrooms": 5,
+      "bathrooms": 3,
+      "living": 312,
+      "plot": 1210,
+      "year": 2022,
+      "energy": "A",
+      "images": [
+        "glas-1.webp",
+        "glas-2.webp",
+        "glas-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Lichte villa met glazen tuinzijde",
+          "typeLabel": "Villa",
+          "town": "Ukkel",
+          "description": "Grote glasvlakken verbinden de woonkamer met het terras aan het zwembad. De lichte afwerking houdt het interieur rustig en laat ruimte voor planten en persoonlijke meubels. Een brede doorgang verbindt de zithoek met het eetgedeelte. De tuinzijde is de open kant van het huis, terwijl de slaapverdieping een meer besloten sfeer heeft.\n\nDe woning in Ukkel dateert uit 2022 en telt 312 m² woonruimte, met 5 slaapkamers en 3 badkamers. Het EPC-label is A. Het perceel meet 1210 m². De vraagprijs is € 1.645.000."
+        },
+        "en": {
+          "title": "Light-filled villa with a glazed garden frontage",
+          "typeLabel": "Villa",
+          "town": "Uccle",
+          "description": "Large panes connect the living room to the pool terrace. Pale finishes keep the interior calm and leave room for plants and furniture with character. A wide opening links the seating and dining areas. The garden frontage is the open side of the house, while the bedroom floor has a more private feel.\n\nBuilt in 2022, the property in Uccle has 312 m² of living space, with 5 bedrooms and 3 bathrooms. The energy rating is A. The plot measures 1210 m². The asking price is €1,645,000."
+        },
+        "fr": {
+          "title": "Villa lumineuse avec façade vitrée sur jardin",
+          "typeLabel": "Villa",
+          "town": "Uccle",
+          "description": "De grandes baies relient le salon à la terrasse de la piscine. Les finitions claires apaisent l’intérieur et laissent leur place aux plantes et au mobilier. Un large passage relie le salon à la salle à manger. La maison s’ouvre généreusement côté jardin, tandis que l’étage des chambres offre une ambiance plus intime.\n\nConstruit en 2022, le bien à Uccle offre 312 m² habitables, 5 chambres et 3 salles de bains. La classe indiquée (PEB) est A. Le terrain fait 1210 m². Le prix demandé est de 1 645 000 €."
+        },
+        "de": {
+          "title": "Helle Villa mit verglaster Gartenseite",
+          "typeLabel": "Villa",
+          "town": "Uccle",
+          "description": "Große Glasflächen verbinden das Wohnzimmer mit der Terrasse am Pool. Die helle Ausstattung bringt Ruhe in den Innenraum und lässt Platz für Pflanzen und individuelle Möbel. Ein breiter Durchgang führt von der Sitzecke zum Essbereich. Zum Garten hin öffnet sich das Haus, während das Schlafgeschoss einen geschützteren Charakter hat.\n\nDie Immobilie in Uccle wurde 2022 gebaut. Sie bietet 312 m² Wohnfläche mit 5 Schlafzimmern und 3 Badezimmern. Die Energieeffizienzklasse lautet A. Das Grundstück misst 1210 m². Der Angebotspreis beträgt 1.645.000 €."
+        },
+        "es": {
+          "title": "Villa luminosa con fachada acristalada al jardín",
+          "typeLabel": "Chalé",
+          "town": "Uccle",
+          "description": "Los grandes ventanales conectan el salón con la terraza de la piscina. Los acabados claros dan calma al interior y dejan espacio para plantas y muebles con carácter. Un paso amplio comunica la zona de estar con el comedor. La casa se abre hacia el jardín, mientras que la planta de dormitorios ofrece mayor intimidad.\n\nConstruido en 2022, el inmueble de Uccle cuenta con 312 m² habitables, 5 dormitorios y 3 baños. Su calificación energética es A. La parcela tiene 1210 m². El precio de venta es de 1.645.000 €."
+        },
+        "ar": {
+          "title": "فيلا مضيئة بواجهة زجاجية نحو الحديقة",
+          "description": "تصل ألواح زجاجية كبيرة غرفة المعيشة بتراس المسبح. تحافظ التشطيبات الفاتحة على هدوء الداخل وتترك مجالًا للنباتات والأثاث ذي الطابع المميز. تصل فتحة واسعة بين منطقتي الجلوس والطعام. تمثل الواجهة المطلة على الحديقة الجانب المفتوح من المنزل، بينما يتمتع طابق غرف النوم بمزيد من الخصوصية.\n\nبُني العقار في Ukkel عام 2022، ويضم 312 م² من المساحة السكنية، عدد غرف النوم: 5، وعدد الحمامات: 3. تصنيف الطاقة هو A. تبلغ مساحة الأرض 1210 م². السعر المطلوب هو €1,645,000.",
+          "typeLabel": "فيلا",
+          "town": "Uccle"
+        },
+        "cs": {
+          "title": "Světlá vila s prosklenou zahradní fasádou",
+          "typeLabel": "Vila",
+          "town": "Ukkel",
+          "description": "Velké skleněné tabule propojují obývací pokoj s terasou u bazénu. Světlé povrchy zachovávají klidný interiér a ponechávají prostor rostlinám a osobitému nábytku. Široký otvor propojuje posezení s jídelnou. Zahradní fasáda je otevřenou stranou domu, zatímco ložnicové patro působí soukroměji.\n\nNemovitost v Ukkel byla postavena v roce 2022. Nabízí 312 m² obytné plochy, 5 ložnic a 3 koupelny. Energetická třída je A. Pozemek měří 1210 m². Nabídková cena činí 1.645.000 €."
+        },
+        "hr": {
+          "title": "Svijetla vila s ostakljenim pročeljem prema vrtu",
+          "typeLabel": "Vila",
+          "town": "Uccle",
+          "description": "Velike staklene plohe povezuju dnevni boravak s terasom uz bazen. Svijetle završne obrade daju interijeru mir i ostavljaju prostor za biljke i namještaj s karakterom. Široki otvor povezuje prostor za sjedenje i blagovaonicu. Pročelje prema vrtu otvorena je strana kuće, dok kat sa spavaćim sobama djeluje privatnije.\n\nNekretnina u mjestu Uccle izgrađena je 2022. godine i ima 312 m² stambene površine. Broj spavaćih soba: 5; broj kupaonica: 3. Energetski razred je A. Zemljište ima 1210 m². Tražena cijena iznosi 1.645.000 €."
+        },
+        "it": {
+          "title": "Villa luminosa con facciata vetrata sul giardino",
+          "typeLabel": "Villa",
+          "town": "Uccle",
+          "description": "Grandi vetrate collegano il soggiorno alla terrazza della piscina. Le finiture chiare rendono gli interni tranquilli e lasciano spazio a piante e mobili di carattere. Un'ampia apertura collega salotto e zona pranzo. La facciata sul giardino è il lato aperto della casa, mentre il piano delle camere risulta più riservato.\n\nCostruito nel 2022, l’immobile a Uccle offre 312 m² abitabili, con 5 camere da letto e 3 bagni. La classe energetica è A. Il terreno misura 1210 m². Il prezzo richiesto è di 1.645.000 €."
+        },
+        "ja": {
+          "title": "庭側にガラス張りの外壁を持つ明るいヴィラ",
+          "description": "大きなガラス窓がリビングとプールテラスをつなぎます。淡い仕上げが室内を落ち着かせ、植物や個性的な家具を置く余地を残しています。広い開口部でくつろぎの空間とダイニングがつながります。庭側は開放的で、寝室のある階はよりプライベートな印象です。\n\nUkkel にある 2022 年築の物件です。居住面積は 312 m²、寝室 5 室、浴室 3 室を備えています。エネルギー等級は A です。敷地面積は 1210 m² です。売出価格は €1,645,000 です。",
+          "typeLabel": "ヴィラ",
+          "town": "Uccle"
+        },
+        "pl": {
+          "title": "Jasna willa z przeszkloną elewacją od strony ogrodu",
+          "typeLabel": "Willa",
+          "town": "Uccle",
+          "description": "Duże tafle szkła łączą salon z tarasem przy basenie. Jasne wykończenie uspokaja wnętrze i zostawia miejsce na rośliny oraz meble z charakterem. Szerokie przejście łączy strefę wypoczynkową i jadalnię. Elewacja ogrodowa stanowi otwartą stronę domu, a piętro z sypialniami ma bardziej prywatny charakter.\n\nNieruchomość w miejscowości Uccle, wybudowana w 2022 roku, ma 312 m² powierzchni mieszkalnej. Liczba sypialni: 5; liczba łazienek: 3. Klasa energetyczna: A. Działka ma 1210 m². Cena ofertowa wynosi 1 645 000 €. "
+        },
+        "pt": {
+          "title": "Villa luminosa com fachada envidraçada para o jardim",
+          "typeLabel": "Villa",
+          "town": "Ukkel",
+          "description": "Grandes vidraças ligam a sala ao terraço da piscina. Os acabamentos claros mantêm o interior sereno e deixam espaço para plantas e mobiliário com caráter. Uma abertura ampla liga as zonas de estar e de refeições. A fachada para o jardim é o lado aberto da casa, enquanto o piso dos quartos oferece maior privacidade.\n\nConstruído em 2022, o imóvel em Ukkel tem 312 m² de área útil, 5 quartos e 3 casas de banho. A classe energética é A. O terreno mede 1210 m². O preço pedido é de € 1.645.000."
+        },
+        "ro": {
+          "title": "Vilă luminoasă cu fațadă vitrată spre grădină",
+          "typeLabel": "Vilă",
+          "town": "Ukkel",
+          "description": "Geamurile mari leagă livingul de terasa piscinei. Finisajele deschise mențin interiorul calm și lasă loc plantelor și mobilierului cu personalitate. O deschidere largă unește zonele de ședere și de luat masa. Fațada spre grădină reprezintă latura deschisă a casei, în timp ce etajul dormitoarelor oferă mai multă intimitate.\n\nConstruită în 2022, proprietatea din Ukkel are 312 m² de suprafață utilă, cu 5 dormitoare și 3 băi. Clasa energetică este A. Terenul măsoară 1210 m². Prețul cerut este de 1.645.000 €."
+        },
+        "ru": {
+          "title": "Светлая вилла с остеклённым фасадом в сад",
+          "typeLabel": "Вилла",
+          "town": "Uccle",
+          "description": "Большие стеклянные панели соединяют гостиную с террасой у бассейна. Светлая отделка создаёт спокойный интерьер и оставляет место для растений и выразительной мебели. Широкий проём соединяет зону отдыха и столовую. Садовый фасад — открытая сторона дома, а этаж со спальнями ощущается более приватным.\n\nОбъект в Uccle построен в 2022 году и имеет 312 м² жилой площади. Количество спален — 5, ванных комнат — 3. Класс энергоэффективности — A. Площадь участка — 1210 м². Запрашиваемая цена — 1 645 000 €."
+        },
+        "sv": {
+          "title": "Ljus villa med glasfasad mot trädgården",
+          "typeLabel": "Villa",
+          "town": "Uccle",
+          "description": "Stora glaspartier förenar vardagsrummet med poolterrassen. Ljusa ytskikt ger ett lugnt intryck och lämnar utrymme för växter och möbler med karaktär. En bred öppning förbinder sittgruppen och matplatsen. Trädgårdsfasaden är husets öppna sida, medan sovrumsvåningen känns mer privat.\n\nFastigheten i Uccle byggdes 2022 och har 312 m² boyta, med 5 sovrum och 3 badrum. Energiklassen är A. Tomten är 1210 m². Utgångspriset är 1 645 000 €."
+        },
+        "tr": {
+          "title": "Bahçe cephesi camlı, aydınlık villa",
+          "typeLabel": "Villa",
+          "town": "Ukkel",
+          "description": "Büyük cam paneller oturma odasını havuz terasına bağlar. Açık renkli yüzeyler iç mekânı sakin tutar, bitkilere ve karakterli mobilyalara yer bırakır. Geniş bir açıklık oturma ve yemek alanlarını birleştirir. Bahçe cephesi evin açık tarafıyken yatak odalarının bulunduğu kat daha mahrem bir his verir.\n\n2022 yılında inşa edilen Ukkel konumundaki mülk, 312 m² yaşam alanına, 5 yatak odasına ve 3 banyoya sahiptir. Enerji sınıfı A. Arsa 1210 m² büyüklüğündedir. İstenen fiyat 1.645.000 €."
+        },
+        "zh": {
+          "title": "花园侧采用玻璃立面的明亮别墅",
+          "description": "大幅玻璃将客厅与泳池露台相连。浅色饰面令室内保持宁静，也为绿植与个性家具留出空间。宽大的开口连接休息区与用餐区。朝花园的立面是住宅开放的一侧，而卧室所在楼层则更为私密。\n\n该房产位于 Ukkel，建于 2022 年，居住面积为 312 m²，设有 5 间卧室和 3 间浴室。能源等级为 A。占地面积为 1210 m²。挂牌价为 €1,645,000。",
+          "typeLabel": "别墅",
+          "town": "Uccle"
+        }
+      }
+    },
+    {
+      "id": "veranda",
+      "mode": "sale",
+      "kind": "house",
+      "status": "available",
+      "town": "Konstanz",
+      "postcode": "78464",
+      "country": "DE",
+      "currency": "EUR",
+      "price": 129500000,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "living": 254,
+      "plot": 1125,
+      "year": 2017,
+      "energy": "B",
+      "images": [
+        "veranda-1.webp",
+        "veranda-2.webp",
+        "veranda-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Woonhuis met veranda en zwembad",
+          "typeLabel": "Huis",
+          "town": "Konstanz",
+          "description": "De overdekte veranda loopt langs de gevel en geeft de zithoek een plek in de schaduw. Binnen zorgen brede ramen, lichte muren en hout voor een ontspannen sfeer. Het zwembad ligt dicht bij het terras, zodat de tuin op warme dagen deel wordt van de leefruimte. De woonkamer heeft genoeg plaats voor een grote bank en een aparte leesstoel.\n\nDe woning in Konstanz dateert uit 2017 en telt 254 m² woonruimte, met 4 slaapkamers en 2 badkamers. Het energielabel is B. Het perceel meet 1125 m². De vraagprijs is € 1.295.000."
+        },
+        "en": {
+          "title": "House with a veranda and pool",
+          "typeLabel": "House",
+          "town": "Konstanz",
+          "description": "A covered veranda runs along the front of the house and gives the outdoor seating area shade. Wide windows, pale walls and wood make the interior feel relaxed. The pool is close to the terrace, bringing the garden into daily life on warm days. The living room has space for a large sofa and a separate reading chair.\n\nBuilt in 2017, the property in Konstanz has 254 m² of living space, with 4 bedrooms and 2 bathrooms. The energy rating is B. The plot measures 1125 m². The asking price is €1,295,000."
+        },
+        "fr": {
+          "title": "Maison avec véranda couverte et piscine",
+          "typeLabel": "Maison",
+          "town": "Constance",
+          "description": "Une galerie couverte longe la façade et garde le salon extérieur à l’ombre. À l’intérieur, les grandes fenêtres, les murs clairs et le bois créent une atmosphère détendue. La piscine se trouve près de la terrasse, ce qui invite à profiter du jardin aux beaux jours. Le séjour peut accueillir un grand canapé et un fauteuil de lecture.\n\nConstruit en 2017, le bien à Constance offre 254 m² habitables, 4 chambres et 2 salles de bains. La classe indiquée est B. Le terrain fait 1125 m². Le prix demandé est de 1 295 000 €."
+        },
+        "de": {
+          "title": "Wohnhaus mit Veranda und Pool",
+          "typeLabel": "Haus",
+          "town": "Konstanz",
+          "description": "Die überdachte Veranda zieht sich an der Fassade entlang und beschattet den Sitzplatz im Freien. Breite Fenster, helle Wände und Holz sorgen innen für eine entspannte Atmosphäre. Der Pool liegt nahe an der Terrasse, sodass der Garten an warmen Tagen Teil des Wohnraums wird. Im Wohnzimmer ist Platz für ein großes Sofa und einen Lesesessel.\n\nDie Immobilie in Konstanz wurde 2017 gebaut. Sie bietet 254 m² Wohnfläche mit 4 Schlafzimmern und 2 Badezimmern. Die Energieeffizienzklasse lautet B. Das Grundstück misst 1125 m². Der Angebotspreis beträgt 1.295.000 €."
+        },
+        "es": {
+          "title": "Casa con porche y piscina",
+          "typeLabel": "Casa",
+          "town": "Constanza",
+          "description": "El porche cubierto recorre la fachada y da sombra a la zona de estar exterior. Los ventanales, las paredes claras y la madera crean un ambiente distendido dentro de la casa. La piscina está cerca de la terraza, de modo que el jardín se integra en la vida diaria cuando hace calor. En el salón caben un sofá amplio y un sillón de lectura.\n\nConstruido en 2017, el inmueble de Constanza cuenta con 254 m² habitables, 4 dormitorios y 2 baños. Su calificación energética es B. La parcela tiene 1125 m². El precio de venta es de 1.295.000 €."
+        },
+        "ar": {
+          "title": "منزل بشرفة مسقوفة ومسبح",
+          "description": "تمتد شرفة مسقوفة على طول واجهة المنزل، فتظلل منطقة الجلوس الخارجية. تمنح النوافذ الواسعة والجدران الفاتحة والخشب الداخل إحساسًا بالاسترخاء. يقع المسبح قريبًا من التراس، ليجعل الحديقة جزءًا من الحياة اليومية في الأيام الدافئة. تتسع غرفة المعيشة لأريكة كبيرة وكرسي قراءة منفصل.\n\nبُني العقار في Konstanz عام 2017، ويضم 254 م² من المساحة السكنية، عدد غرف النوم: 4، وعدد الحمامات: 2. تصنيف الطاقة هو B. تبلغ مساحة الأرض 1125 م². السعر المطلوب هو €1,295,000.",
+          "typeLabel": "منزل",
+          "town": "Konstanz"
+        },
+        "cs": {
+          "title": "Dům s verandou a bazénem",
+          "typeLabel": "Dům",
+          "town": "Konstanz",
+          "description": "Krytá veranda vede podél průčelí domu a stíní venkovní posezení. Široká okna, světlé stěny a dřevo dodávají interiéru uvolněnou atmosféru. Bazén leží blízko terasy a za teplých dnů zapojuje zahradu do každodenního života. Obývací pokoj nabízí místo pro velkou pohovku i samostatné čtecí křeslo.\n\nNemovitost v Konstanz byla postavena v roce 2017. Nabízí 254 m² obytné plochy, 4 ložnice a 2 koupelny. Energetická třída je B. Pozemek měří 1125 m². Nabídková cena činí 1.295.000 €."
+        },
+        "hr": {
+          "title": "Kuća s verandom i bazenom",
+          "typeLabel": "Kuća",
+          "town": "Konstanz",
+          "description": "Natkrivena veranda proteže se duž prednje strane kuće i pruža hlad vanjskom prostoru za sjedenje. Široki prozori, svijetli zidovi i drvo daju interijeru opušten ugođaj. Bazen je blizu terase i uključuje vrt u svakodnevni život tijekom toplih dana. U dnevnom boravku ima mjesta za velik kauč i zasebnu fotelju za čitanje.\n\nNekretnina u mjestu Konstanz izgrađena je 2017. godine i ima 254 m² stambene površine. Broj spavaćih soba: 4; broj kupaonica: 2. Energetski razred je B. Zemljište ima 1125 m². Tražena cijena iznosi 1.295.000 €."
+        },
+        "it": {
+          "title": "Casa con veranda e piscina",
+          "typeLabel": "Casa",
+          "town": "Konstanz",
+          "description": "Una veranda coperta corre lungo la facciata e ombreggia la zona salotto all'aperto. Ampie finestre, pareti chiare e legno creano interni rilassati. La piscina è vicina alla terrazza e porta il giardino nella vita quotidiana durante le giornate calde. Nel soggiorno c'è spazio per un grande divano e una poltrona da lettura separata.\n\nCostruito nel 2017, l’immobile a Konstanz offre 254 m² abitabili, con 4 camere da letto e 2 bagni. La classe energetica è B. Il terreno misura 1125 m². Il prezzo richiesto è di 1.295.000 €."
+        },
+        "ja": {
+          "title": "ベランダとプールのある家",
+          "description": "屋根付きベランダが家の正面に沿って延び、屋外の座席に日陰をつくります。大きな窓、淡い壁、木材が、くつろいだ室内を演出します。プールはテラスに近く、暖かい日には庭が日々の暮らしに溶け込みます。リビングには大きなソファと独立した読書用の椅子を置けます。\n\nKonstanz にある 2017 年築の物件です。居住面積は 254 m²、寝室 4 室、浴室 2 室を備えています。エネルギー等級は B です。敷地面積は 1125 m² です。売出価格は €1,295,000 です。",
+          "typeLabel": "戸建て",
+          "town": "Konstanz"
+        },
+        "pl": {
+          "title": "Dom z werandą i basenem",
+          "typeLabel": "Dom",
+          "town": "Konstanz",
+          "description": "Zadaszona weranda biegnie wzdłuż frontu domu i zacienia zewnętrzną część wypoczynkową. Szerokie okna, jasne ściany i drewno tworzą swobodny nastrój we wnętrzu. Basen leży blisko tarasu, włączając ogród do codziennego życia w ciepłe dni. W salonie jest miejsce na dużą sofę i osobny fotel do czytania.\n\nNieruchomość w miejscowości Konstanz, wybudowana w 2017 roku, ma 254 m² powierzchni mieszkalnej. Liczba sypialni: 4; liczba łazienek: 2. Klasa energetyczna: B. Działka ma 1125 m². Cena ofertowa wynosi 1 295 000 €. "
+        },
+        "pt": {
+          "title": "Casa com varanda coberta e piscina",
+          "typeLabel": "Casa",
+          "town": "Konstanz",
+          "description": "Uma varanda coberta percorre a frente da casa e dá sombra à zona de estar exterior. As janelas amplas, as paredes claras e a madeira criam um interior descontraído. A piscina fica perto do terraço, integrando o jardim no quotidiano nos dias quentes. A sala tem espaço para um sofá grande e uma poltrona de leitura separada.\n\nConstruído em 2017, o imóvel em Konstanz tem 254 m² de área útil, 4 quartos e 2 casas de banho. A classe energética é B. O terreno mede 1125 m². O preço pedido é de € 1.295.000."
+        },
+        "ro": {
+          "title": "Casă cu verandă și piscină",
+          "typeLabel": "Casă",
+          "town": "Konstanz",
+          "description": "O verandă acoperită se întinde de-a lungul fațadei și umbrește zona de ședere în aer liber. Ferestrele largi, pereții deschiși și lemnul creează un interior relaxat. Piscina este aproape de terasă, aducând grădina în viața de zi cu zi în zilele calde. Livingul oferă spațiu pentru o canapea mare și un fotoliu separat de lectură.\n\nConstruită în 2017, proprietatea din Konstanz are 254 m² de suprafață utilă, cu 4 dormitoare și 2 băi. Clasa energetică este B. Terenul măsoară 1125 m². Prețul cerut este de 1.295.000 €."
+        },
+        "ru": {
+          "title": "Дом с верандой и бассейном",
+          "typeLabel": "Дом",
+          "town": "Konstanz",
+          "description": "Крытая веранда проходит вдоль фасада дома и затеняет зону отдыха на открытом воздухе. Широкие окна, светлые стены и дерево создают непринуждённый интерьер. Бассейн находится рядом с террасой, делая сад частью повседневной жизни в тёплые дни. В гостиной есть место для большого дивана и отдельного кресла для чтения.\n\nОбъект в Konstanz построен в 2017 году и имеет 254 м² жилой площади. Количество спален — 4, ванных комнат — 2. Класс энергоэффективности — B. Площадь участка — 1125 м². Запрашиваемая цена — 1 295 000 €."
+        },
+        "sv": {
+          "title": "Hus med veranda och pool",
+          "typeLabel": "Hus",
+          "town": "Konstanz",
+          "description": "En täckt veranda löper längs husets framsida och ger skugga åt sittplatsen utomhus. Breda fönster, ljusa väggar och trä skapar en avslappnad känsla inomhus. Poolen ligger nära terrassen och för in trädgården i vardagen under varma dagar. Vardagsrummet har plats för en stor soffa och en separat läsfåtölj.\n\nFastigheten i Konstanz byggdes 2017 och har 254 m² boyta, med 4 sovrum och 2 badrum. Energiklassen är B. Tomten är 1125 m². Utgångspriset är 1 295 000 €."
+        },
+        "tr": {
+          "title": "Verandalı ve havuzlu ev",
+          "typeLabel": "Ev",
+          "town": "Konstanz",
+          "description": "Üstü kapalı veranda evin ön cephesi boyunca uzanır ve açık hava oturma alanını gölgeler. Geniş pencereler, açık renkli duvarlar ve ahşap iç mekâna rahat bir his verir. Havuz terasa yakındır ve sıcak günlerde bahçeyi günlük yaşama katar. Oturma odasında büyük bir kanepe ve ayrı bir okuma koltuğu için yer vardır.\n\n2017 yılında inşa edilen Konstanz konumundaki mülk, 254 m² yaşam alanına, 4 yatak odasına ve 2 banyoya sahiptir. Enerji sınıfı B. Arsa 1125 m² büyüklüğündedir. İstenen fiyat 1.295.000 €."
+        },
+        "zh": {
+          "title": "带游廊和泳池的住宅",
+          "description": "有顶游廊沿住宅正面延伸，为户外休息区遮阳。宽大的窗户、浅色墙面与木材让室内氛围轻松舒适。泳池靠近露台，在温暖的日子里将花园融入日常生活。客厅可摆放一张大沙发和一把独立阅读椅。\n\n该房产位于 Konstanz，建于 2017 年，居住面积为 254 m²，设有 4 间卧室和 2 间浴室。能源等级为 B。占地面积为 1125 m²。挂牌价为 €1,295,000。",
+          "typeLabel": "住宅",
+          "town": "Konstanz"
+        }
+      }
+    },
+    {
+      "id": "huur",
+      "mode": "rent",
+      "kind": "house",
+      "status": "available",
+      "town": "Amersfoort",
+      "postcode": "3811",
+      "country": "NL",
+      "currency": "EUR",
+      "price": 165000,
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "living": 114,
+      "plot": 136,
+      "year": 1986,
+      "energy": "B",
+      "images": [
+        "huur-1.webp",
+        "huur-2.webp",
+        "huur-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Bakstenen rijwoning met voortuin",
+          "typeLabel": "Huis",
+          "town": "Amersfoort",
+          "description": "Achter de bakstenen gevel ligt een eenvoudige, lichte woonkamer. Het brede voorraam kijkt uit op de voortuin en laat ruimte voor een bank aan de lange wand. De eetplek ligt aan de tuinzijde, zodat er vooraan een rustige zithoek overblijft. Boven bieden de slaapkamers plek voor slapen, thuiswerken of logees, afhankelijk van hoe je de woning wilt gebruiken.\n\nDe woning in Amersfoort dateert uit 1986 en telt 114 m² woonruimte, met 3 slaapkamers en 1 badkamer. Het energielabel is B. Het perceel meet 136 m². De huur bedraagt € 1.650 per maand."
+        },
+        "en": {
+          "title": "Brick terraced house with a front garden",
+          "typeLabel": "House",
+          "town": "Amersfoort",
+          "description": "Behind the brick façade is a bright, straightforward living room. The wide front window overlooks the front garden and leaves room for a sofa along the long wall. The dining area faces the rear garden, leaving a quiet seating area at the front. Upstairs, the bedrooms can be used for sleeping, working from home or having guests to stay.\n\nBuilt in 1986, the property in Amersfoort has 114 m² of living space, with 3 bedrooms and 1 bathroom. The energy rating is B. The plot measures 136 m². The rent is €1,650 per month."
+        },
+        "fr": {
+          "title": "Maison mitoyenne en brique avec jardinet",
+          "typeLabel": "Maison",
+          "town": "Amersfoort",
+          "description": "Derrière la façade en brique se trouve un séjour simple et lumineux. La grande fenêtre donne sur le jardinet et laisse de la place pour un canapé le long du mur. Le coin repas donne sur le jardin arrière, ce qui libère un salon tranquille côté rue. À l’étage, les chambres peuvent accueillir un bureau ou des invités.\n\nConstruit en 1986, le bien à Amersfoort offre 114 m² habitables, 3 chambres et 1 salle de bains. La classe indiquée est B. Le terrain fait 136 m². Le loyer est de 1 650 € par mois."
+        },
+        "de": {
+          "title": "Backsteinreihenhaus mit Vorgarten",
+          "typeLabel": "Haus",
+          "town": "Amersfoort",
+          "description": "Hinter der Backsteinfassade liegt ein helles, klar geschnittenes Wohnzimmer. Das breite Fenster blickt in den Vorgarten und lässt Platz für ein Sofa an der langen Wand. Der Essplatz liegt zum hinteren Garten, sodass vorn eine ruhige Sitzecke bleibt. Die Zimmer im Obergeschoss lassen sich zum Schlafen, Arbeiten oder für Gäste einrichten.\n\nDie Immobilie in Amersfoort wurde 1986 gebaut. Sie bietet 114 m² Wohnfläche mit 3 Schlafzimmern und 1 Badezimmer. Die Energieeffizienzklasse lautet B. Das Grundstück misst 136 m². Die Miete beträgt 1.650 € pro Monat."
+        },
+        "es": {
+          "title": "Casa adosada de ladrillo con jardín delantero",
+          "typeLabel": "Casa",
+          "town": "Amersfoort",
+          "description": "Tras la fachada de ladrillo hay un salón luminoso y sencillo. El ventanal delantero mira al jardín y deja espacio para un sofá junto a la pared larga. El comedor da al jardín trasero y libera una zona tranquila en la parte delantera. Los dormitorios de arriba permiten dormir, trabajar desde casa o recibir visitas.\n\nConstruido en 1986, el inmueble de Amersfoort cuenta con 114 m² habitables, 3 dormitorios y 1 baño. Su calificación energética es B. La parcela tiene 136 m². El alquiler es de 1.650 € al mes."
+        },
+        "ar": {
+          "title": "منزل متلاصق من الطوب بحديقة أمامية",
+          "description": "خلف الواجهة المبنية بالطوب، تقع غرفة معيشة مشرقة وبسيطة التكوين. تطل النافذة الأمامية الواسعة على الحديقة الأمامية، وتترك مكانًا لأريكة بمحاذاة الجدار الطويل. تتجه منطقة الطعام إلى الحديقة الخلفية، ما يترك ركن جلوس هادئًا في الأمام. في الأعلى، يمكن استخدام غرف النوم للنوم أو العمل من المنزل أو استضافة الضيوف.\n\nبُني العقار في Amersfoort عام 1986، ويضم 114 م² من المساحة السكنية، عدد غرف النوم: 3، وعدد الحمامات: 1. تصنيف الطاقة هو B. تبلغ مساحة الأرض 136 م². الإيجار هو €1,650 شهريًا.",
+          "typeLabel": "منزل",
+          "town": "Amersfoort"
+        },
+        "cs": {
+          "title": "Cihlový řadový dům s předzahrádkou",
+          "typeLabel": "Dům",
+          "town": "Amersfoort",
+          "description": "Za cihlovou fasádou se nachází světlý, jednoduše řešený obývací pokoj. Široké přední okno hledí do předzahrádky a u dlouhé stěny zbývá místo pro pohovku. Jídelna směřuje do zadní zahrady a vpředu tak zůstává klidné posezení. Ložnice v patře mohou sloužit ke spaní, práci z domova nebo ubytování hostů.\n\nNemovitost v Amersfoort byla postavena v roce 1986. Nabízí 114 m² obytné plochy, 3 ložnice a 1 koupelnu. Energetická třída je B. Pozemek měří 136 m². Nájemné činí 1.650 € za měsíc."
+        },
+        "hr": {
+          "title": "Kuća u nizu od opeke s prednjim vrtom",
+          "typeLabel": "Kuća",
+          "town": "Amersfoort",
+          "description": "Iza pročelja od opeke nalazi se svijetao dnevni boravak jednostavne organizacije. Široki prednji prozor gleda na prednji vrt i ostavlja prostor za kauč uz dugi zid. Blagovaonica je okrenuta stražnjem vrtu, pa sprijeda ostaje miran prostor za sjedenje. Na katu se spavaće sobe mogu koristiti za spavanje, rad od kuće ili smještaj gostiju.\n\nNekretnina u mjestu Amersfoort izgrađena je 1986. godine i ima 114 m² stambene površine. Broj spavaćih soba: 3; broj kupaonica: 1. Energetski razred je B. Zemljište ima 136 m². Najamnina iznosi 1.650 € mjesečno."
+        },
+        "it": {
+          "title": "Casa a schiera in mattoni con giardino anteriore",
+          "typeLabel": "Casa",
+          "town": "Amersfoort",
+          "description": "Dietro la facciata in mattoni si trova un soggiorno luminoso e semplice. L'ampia finestra anteriore affaccia sul giardino e lascia spazio per un divano lungo la parete più lunga. La zona pranzo guarda il giardino sul retro, mantenendo un salotto tranquillo nella parte anteriore. Al piano superiore, le camere possono essere usate per dormire, lavorare da casa o ospitare qualcuno.\n\nCostruito nel 1986, l’immobile a Amersfoort offre 114 m² abitabili, con 3 camere da letto e 1 bagno. La classe energetica è B. Il terreno misura 136 m². Il canone è di 1.650 € al mese."
+        },
+        "ja": {
+          "title": "前庭のあるれんが造りの連棟住宅",
+          "description": "れんがの外壁の奥には、明るく素直な間取りのリビングがあります。幅広い正面の窓から前庭を望め、長い壁に沿ってソファを置けます。ダイニングは裏庭に面し、手前に静かな座席の空間を残しています。上階の寝室は、就寝、在宅勤務、来客の宿泊に使えます。\n\nAmersfoort にある 1986 年築の物件です。居住面積は 114 m²、寝室 3 室、浴室 1 室を備えています。エネルギー等級は B です。敷地面積は 136 m² です。家賃は月額 €1,650 です。",
+          "typeLabel": "戸建て",
+          "town": "Amersfoort"
+        },
+        "pl": {
+          "title": "Ceglany dom szeregowy z przedogródkiem",
+          "typeLabel": "Dom",
+          "town": "Amersfoort",
+          "description": "Za ceglaną elewacją znajduje się jasny salon o prostym układzie. Szerokie frontowe okno wychodzi na przedogródek i pozostawia miejsce na sofę wzdłuż długiej ściany. Jadalnia zwrócona jest ku tylnemu ogrodowi, dzięki czemu z przodu pozostaje spokojna strefa wypoczynku. Sypialnie na piętrze mogą służyć do spania, pracy z domu lub przyjmowania gości na noc.\n\nNieruchomość w miejscowości Amersfoort, wybudowana w 1986 roku, ma 114 m² powierzchni mieszkalnej. Liczba sypialni: 3; liczba łazienek: 1. Klasa energetyczna: B. Działka ma 136 m². Czynsz wynosi 1 650 € miesięcznie."
+        },
+        "pt": {
+          "title": "Casa em banda de tijolo com jardim frontal",
+          "typeLabel": "Casa",
+          "town": "Amersfoort",
+          "description": "Por detrás da fachada de tijolo fica uma sala luminosa e de linhas simples. A janela frontal ampla dá para o jardim da frente e deixa espaço para um sofá ao longo da parede comprida. A zona de refeições está voltada para o jardim traseiro, deixando uma zona de estar tranquila à frente. No piso superior, os quartos podem servir para dormir, trabalhar em casa ou receber hóspedes.\n\nConstruído em 1986, o imóvel em Amersfoort tem 114 m² de área útil, 3 quartos e 1 casa de banho. A classe energética é B. O terreno mede 136 m². A renda é de € 1.650 por mês."
+        },
+        "ro": {
+          "title": "Casă înșiruită din cărămidă, cu grădină în față",
+          "typeLabel": "Casă",
+          "town": "Amersfoort",
+          "description": "În spatele fațadei de cărămidă se află un living luminos, cu o amenajare simplă. Fereastra largă din față privește spre grădină și lasă loc pentru o canapea de-a lungul peretelui lung. Zona de luat masa este orientată către grădina din spate, lăsând în față un spațiu liniștit de ședere. La etaj, dormitoarele pot fi folosite pentru somn, lucru de acasă sau găzduirea oaspeților.\n\nConstruită în 1986, proprietatea din Amersfoort are 114 m² de suprafață utilă, cu 3 dormitoare și 1 baie. Clasa energetică este B. Terenul măsoară 136 m². Chiria este de 1.650 € pe lună."
+        },
+        "ru": {
+          "title": "Кирпичный рядный дом с палисадником",
+          "typeLabel": "Дом",
+          "town": "Amersfoort",
+          "description": "За кирпичным фасадом находится светлая гостиная с простой планировкой. Широкое переднее окно выходит в палисадник и оставляет место для дивана вдоль длинной стены. Обеденная зона обращена к заднему саду, сохраняя тихую зону отдыха в передней части. Наверху спальни можно использовать для сна, работы из дома или размещения гостей.\n\nОбъект в Amersfoort построен в 1986 году и имеет 114 м² жилой площади. Количество спален — 3, ванных комнат — 1. Класс энергоэффективности — B. Площадь участка — 136 м². Арендная плата — 1 650 € в месяц."
+        },
+        "sv": {
+          "title": "Tegelradhus med förträdgård",
+          "typeLabel": "Hus",
+          "town": "Amersfoort",
+          "description": "Bakom tegelfasaden finns ett ljust vardagsrum med enkel planlösning. Det breda främre fönstret vetter mot förträdgården och lämnar plats för en soffa längs långväggen. Matplatsen vetter mot den bakre trädgården, så att en lugn sittplats finns kvar framtill. På övervåningen kan sovrummen användas för sömn, hemarbete eller övernattande gäster.\n\nFastigheten i Amersfoort byggdes 1986 och har 114 m² boyta, med 3 sovrum och 1 badrum. Energiklassen är B. Tomten är 136 m². Hyran är 1 650 € per månad."
+        },
+        "tr": {
+          "title": "Ön bahçeli tuğla sıra ev",
+          "typeLabel": "Ev",
+          "town": "Amersfoort",
+          "description": "Tuğla cephenin arkasında aydınlık ve sade bir oturma odası yer alır. Geniş ön pencere ön bahçeye bakar; uzun duvar boyunca bir kanepe için yer kalır. Yemek alanı arka bahçeye yönelirken önde sakin bir oturma alanı bırakır. Üst kattaki yatak odaları uyumak, evden çalışmak veya misafir ağırlamak için kullanılabilir.\n\n1986 yılında inşa edilen Amersfoort konumundaki mülk, 114 m² yaşam alanına, 3 yatak odasına ve 1 banyoya sahiptir. Enerji sınıfı B. Arsa 136 m² büyüklüğündedir. Kira aylık 1.650 €."
+        },
+        "zh": {
+          "title": "带前花园的砖砌联排住宅",
+          "description": "砖砌立面后，是一间明亮、布局简洁的客厅。宽大的前窗面向前花园，长墙旁留有摆放沙发的空间。用餐区朝向后花园，使前方保留一处安静的休息区。楼上卧室可用于休息、居家办公或接待留宿宾客。\n\n该房产位于 Amersfoort，建于 1986 年，居住面积为 114 m²，设有 3 间卧室和 1 间浴室。能源等级为 B。占地面积为 136 m²。月租为 €1,650。",
+          "typeLabel": "住宅",
+          "town": "Amersfoort"
+        }
+      }
+    },
+    {
+      "id": "rent2",
+      "mode": "rent",
+      "kind": "apartment",
+      "status": "available",
+      "town": "Leipzig",
+      "postcode": "04105",
+      "country": "DE",
+      "currency": "EUR",
+      "price": 149000,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "living": 92,
+      "plot": 0,
+      "year": 2018,
+      "energy": "A",
+      "images": [
+        "rent2-1.webp",
+        "rent2-2.webp",
+        "rent2-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Appartement met balkon tussen de bomen",
+          "typeLabel": "Appartement",
+          "town": "Leipzig",
+          "description": "De glazen deuren trekken het daglicht door de woonkamer en geven toegang tot een balkon. In de zomer verzachten de bladeren het zicht op de straat. De brede kamer biedt ruimte voor een zithoek en een eettafel. De tweede slaapkamer kan ook dienstdoen als werkplek met een deur die je aan het eind van de werkdag kunt sluiten.\n\nDe woning in Leipzig dateert uit 2018 en telt 92 m² woonruimte, met 2 slaapkamers en 1 badkamer. Het energielabel is A. Bij het appartement hoort geen afzonderlijk perceel. De huur bedraagt € 1.490 per maand."
+        },
+        "en": {
+          "title": "Apartment with a balcony among the trees",
+          "typeLabel": "Apartment",
+          "town": "Leipzig",
+          "description": "Glazed doors bring daylight into the living room and open onto a balcony. In summer, leaves soften the view of the street. The wide room has space for both a sofa and a dining table. The second bedroom could also serve as a home office with a door you can close at the end of the day.\n\nBuilt in 2018, the property in Leipzig has 92 m² of living space, with 2 bedrooms and 1 bathroom. The energy rating is A. The apartment has no separate plot of its own. The rent is €1,490 per month."
+        },
+        "fr": {
+          "title": "Appartement avec balcon dans les arbres",
+          "typeLabel": "Appartement",
+          "town": "Leipzig",
+          "description": "Les portes vitrées font entrer la lumière dans le séjour et donnent sur un balcon. En été, le feuillage adoucit la vue sur la rue. La pièce principale est assez large pour recevoir un canapé et une table. La deuxième chambre peut servir de bureau, avec une porte à fermer une fois la journée de travail terminée.\n\nConstruit en 2018, le bien à Leipzig offre 92 m² habitables, 2 chambres et 1 salle de bains. La classe indiquée est A. L’appartement ne dispose pas de terrain privatif. Le loyer est de 1 490 € par mois."
+        },
+        "de": {
+          "title": "Wohnung mit Balkon zwischen Bäumen",
+          "typeLabel": "Wohnung",
+          "town": "Leipzig",
+          "description": "Die Glastüren lassen Tageslicht ins Wohnzimmer und führen auf den Balkon. Im Sommer schirmt das Laub den Blick zur Straße ab. Der breite Raum bietet Platz für ein Sofa und einen Esstisch. Das zweite Schlafzimmer eignet sich auch als Arbeitszimmer, dessen Tür man am Ende des Arbeitstags einfach schließen kann.\n\nDie Immobilie in Leipzig wurde 2018 gebaut. Sie bietet 92 m² Wohnfläche mit 2 Schlafzimmern und 1 Badezimmer. Die Energieeffizienzklasse lautet A. Zur Wohnung gehört kein eigenes Grundstück. Die Miete beträgt 1.490 € pro Monat."
+        },
+        "es": {
+          "title": "Piso con balcón entre los árboles",
+          "typeLabel": "Piso",
+          "town": "Leipzig",
+          "description": "Las puertas acristaladas iluminan el salón y dan acceso a un balcón. En verano, las hojas suavizan la vista hacia la calle. La estancia es lo bastante ancha para un sofá y una mesa de comedor. El segundo dormitorio también puede servir de despacho, con una puerta que puedes cerrar al acabar la jornada.\n\nConstruido en 2018, el inmueble de Leipzig cuenta con 92 m² habitables, 2 dormitorios y 1 baño. Su calificación energética es A. El piso no dispone de parcela propia. El alquiler es de 1.490 € al mes."
+        },
+        "ar": {
+          "title": "شقة بشرفة بين الأشجار",
+          "description": "تُدخل الأبواب الزجاجية ضوء النهار إلى غرفة المعيشة وتفتح على شرفة. في الصيف، تخفف الأوراق من إطلالة الشارع. تتسع الغرفة العريضة لأريكة وطاولة طعام معًا. ويمكن أن تكون غرفة النوم الثانية مكتبًا منزليًا بباب يُغلق عند نهاية يوم العمل.\n\nبُني العقار في Leipzig عام 2018، ويضم 92 م² من المساحة السكنية، عدد غرف النوم: 2، وعدد الحمامات: 1. تصنيف الطاقة هو A. ليس للشقة قطعة أرض مستقلة خاصة بها. الإيجار هو €1,490 شهريًا.",
+          "typeLabel": "شقة",
+          "town": "Leipzig"
+        },
+        "cs": {
+          "title": "Byt s balkonem mezi stromy",
+          "typeLabel": "Byt",
+          "town": "Leipzig",
+          "description": "Prosklené dveře přivádějí do obývacího pokoje denní světlo a otevírají se na balkon. V létě listy zjemňují výhled na ulici. Široká místnost nabízí prostor pro pohovku i jídelní stůl. Druhá ložnice může sloužit také jako domácí pracovna s dveřmi, které na konci dne zavřete.\n\nNemovitost v Leipzig byla postavena v roce 2018. Nabízí 92 m² obytné plochy, 2 ložnice a 1 koupelnu. Energetická třída je A. Byt nemá vlastní samostatný pozemek. Nájemné činí 1.490 € za měsíc."
+        },
+        "hr": {
+          "title": "Stan s balkonom među drvećem",
+          "typeLabel": "Stan",
+          "town": "Leipzig",
+          "description": "Ostakljena vrata propuštaju dnevno svjetlo u dnevni boravak i otvaraju se na balkon. Ljeti lišće ublažava pogled na ulicu. Prostrana soba nudi mjesto i za kauč i za blagovaonski stol. Druga spavaća soba može poslužiti i kao kućni ured s vratima koja se mogu zatvoriti na kraju radnog dana.\n\nNekretnina u mjestu Leipzig izgrađena je 2018. godine i ima 92 m² stambene površine. Broj spavaćih soba: 2; broj kupaonica: 1. Energetski razred je A. Stan nema zasebno vlastito zemljište. Najamnina iznosi 1.490 € mjesečno."
+        },
+        "it": {
+          "title": "Appartamento con balcone tra gli alberi",
+          "typeLabel": "Appartamento",
+          "town": "Leipzig",
+          "description": "Le porte vetrate portano luce naturale nel soggiorno e si aprono su un balcone. In estate, le foglie addolciscono la vista sulla strada. L'ampia stanza offre spazio sia per un divano sia per un tavolo da pranzo. La seconda camera può fungere anche da studio, con una porta da chiudere alla fine della giornata.\n\nCostruito nel 2018, l’immobile a Leipzig offre 92 m² abitabili, con 2 camere da letto e 1 bagno. La classe energetica è A. L’appartamento non dispone di un terreno separato di proprietà. Il canone è di 1.490 € al mese."
+        },
+        "ja": {
+          "title": "木々に囲まれたバルコニーのあるマンション",
+          "description": "ガラス戸がリビングに自然光を取り込み、バルコニーへとつながります。夏には木の葉が通りの眺めを和らげます。横幅のある部屋にはソファとダイニングテーブルの両方を置けます。もう一つの寝室は仕事部屋にも使え、一日の終わりにドアを閉めて仕事と生活を分けられます。\n\nLeipzig にある 2018 年築の物件です。居住面積は 92 m²、寝室 2 室、浴室 1 室を備えています。エネルギー等級は A です。このマンションには専用の独立した敷地はありません。家賃は月額 €1,490 です。",
+          "typeLabel": "マンション",
+          "town": "Leipzig"
+        },
+        "pl": {
+          "title": "Mieszkanie z balkonem wśród drzew",
+          "typeLabel": "Mieszkanie",
+          "town": "Leipzig",
+          "description": "Szklane drzwi wpuszczają do salonu światło dzienne i prowadzą na balkon. Latem liście łagodzą widok na ulicę. Szeroki pokój mieści zarówno sofę, jak i stół jadalniany. Druga sypialnia może też służyć jako domowe biuro z drzwiami, które można zamknąć po zakończeniu pracy.\n\nNieruchomość w miejscowości Leipzig, wybudowana w 2018 roku, ma 92 m² powierzchni mieszkalnej. Liczba sypialni: 2; liczba łazienek: 1. Klasa energetyczna: A. Mieszkanie nie ma osobnej własnej działki. Czynsz wynosi 1 490 € miesięcznie."
+        },
+        "pt": {
+          "title": "Apartamento com varanda entre as árvores",
+          "typeLabel": "Apartamento",
+          "town": "Leipzig",
+          "description": "As portas envidraçadas deixam entrar luz natural na sala e abrem-se para uma varanda. No verão, as folhas suavizam a vista da rua. A divisão ampla tem espaço para um sofá e uma mesa de refeições. O segundo quarto também pode servir de escritório, com uma porta que pode fechar ao fim do dia.\n\nConstruído em 2018, o imóvel em Leipzig tem 92 m² de área útil, 2 quartos e 1 casa de banho. A classe energética é A. O apartamento não tem um terreno próprio separado. A renda é de € 1.490 por mês."
+        },
+        "ro": {
+          "title": "Apartament cu balcon printre copaci",
+          "typeLabel": "Apartament",
+          "town": "Leipzig",
+          "description": "Ușile vitrate aduc lumină naturală în living și se deschid către un balcon. Vara, frunzele îmblânzesc priveliștea străzii. Încăperea largă oferă loc atât pentru canapea, cât și pentru o masă. Al doilea dormitor poate servi și ca birou de acasă, cu o ușă pe care o puteți închide la finalul zilei.\n\nConstruită în 2018, proprietatea din Leipzig are 92 m² de suprafață utilă, cu 2 dormitoare și 1 baie. Clasa energetică este A. Apartamentul nu are un teren propriu separat. Chiria este de 1.490 € pe lună."
+        },
+        "ru": {
+          "title": "Квартира с балконом среди деревьев",
+          "typeLabel": "Квартира",
+          "town": "Leipzig",
+          "description": "Стеклянные двери пропускают дневной свет в гостиную и открываются на балкон. Летом листва смягчает вид на улицу. В широкой комнате есть место и для дивана, и для обеденного стола. Вторая спальня также подойдёт для домашнего кабинета с дверью, которую можно закрыть в конце рабочего дня.\n\nОбъект в Leipzig построен в 2018 году и имеет 92 м² жилой площади. Количество спален — 2, ванных комнат — 1. Класс энергоэффективности — A. У квартиры нет собственного отдельного участка. Арендная плата — 1 490 € в месяц."
+        },
+        "sv": {
+          "title": "Lägenhet med balkong bland träden",
+          "typeLabel": "Lägenhet",
+          "town": "Leipzig",
+          "description": "Glasdörrar släpper in dagsljus i vardagsrummet och öppnar mot en balkong. På sommaren mjukar lövverket upp utsikten mot gatan. Det breda rummet har plats för både soffa och matbord. Det andra sovrummet kan också användas som hemmakontor med en dörr som går att stänga när arbetsdagen är slut.\n\nFastigheten i Leipzig byggdes 2018 och har 92 m² boyta, med 2 sovrum och 1 badrum. Energiklassen är A. Lägenheten har ingen egen separat tomt. Hyran är 1 490 € per månad."
+        },
+        "tr": {
+          "title": "Ağaçlar arasında balkonlu daire",
+          "typeLabel": "Daire",
+          "town": "Leipzig",
+          "description": "Cam kapılar oturma odasına gün ışığı taşır ve balkona açılır. Yazın yapraklar sokak manzarasını yumuşatır. Geniş odada hem kanepe hem yemek masası için yer vardır. İkinci yatak odası, günün sonunda kapısını kapatabileceğiniz bir ev ofisi olarak da kullanılabilir.\n\n2018 yılında inşa edilen Leipzig konumundaki mülk, 92 m² yaşam alanına, 2 yatak odasına ve 1 banyoya sahiptir. Enerji sınıfı A. Dairenin kendine ait ayrı bir arsası yoktur. Kira aylık 1.490 €."
+        },
+        "zh": {
+          "title": "带林间阳台的公寓",
+          "description": "玻璃门将日光引入客厅，并通向阳台。夏季，树叶柔化了街道景观。宽敞的房间可同时摆放沙发和餐桌。第二间卧室也可用作家庭办公室，下班时关上门即可结束工作。\n\n该房产位于 Leipzig，建于 2018 年，居住面积为 92 m²，设有 2 间卧室和 1 间浴室。能源等级为 A。该公寓无独立地块。月租为 €1,490。",
+          "typeLabel": "公寓",
+          "town": "Leipzig"
+        }
+      }
+    },
+    {
+      "id": "rent3",
+      "mode": "rent",
+      "kind": "house",
+      "status": "available",
+      "town": "Gent",
+      "postcode": "9000",
+      "country": "BE",
+      "currency": "EUR",
+      "price": 177500,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "living": 145,
+      "plot": 121,
+      "year": 1934,
+      "energy": "C",
+      "images": [
+        "rent3-1.webp",
+        "rent3-2.webp",
+        "rent3-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Stadswoning met erker",
+          "typeLabel": "Huis",
+          "town": "Gent",
+          "description": "De bakstenen voorgevel en de erker geven dit huis een herkenbaar gezicht. In de woonkamer valt het licht van voren naar binnen, terwijl de lange wand plaats biedt aan een boekenkast. De kamers hebben eenvoudige verhoudingen en laten zich flexibel inrichten. Boven bieden de verschillende slaapkamers ruimte voor een gezin, een werkplek of een logeerkamer.\n\nDe woning in Gent dateert uit 1934 en telt 145 m² woonruimte, met 3 slaapkamers en 2 badkamers. Het EPC-label is C. Het perceel meet 121 m². De huur bedraagt € 1.775 per maand."
+        },
+        "en": {
+          "title": "Townhouse with a bay window",
+          "typeLabel": "House",
+          "town": "Ghent",
+          "description": "The brick front and bay window give this house a distinctive face. Light falls into the living room from the street side, and the long wall has space for a bookcase. The straightforward room proportions make it easy to arrange furniture. Upstairs, the bedrooms offer room for family life, working from home or having someone to stay.\n\nBuilt in 1934, the property in Ghent has 145 m² of living space, with 3 bedrooms and 2 bathrooms. The energy rating is C. The plot measures 121 m². The rent is €1,775 per month."
+        },
+        "fr": {
+          "title": "Maison de ville à fenêtre en saillie",
+          "typeLabel": "Maison",
+          "town": "Gand",
+          "description": "La façade en brique et la fenêtre en saillie donnent du caractère à cette maison. La lumière entre côté rue dans le séjour, dont le long mur permet d’installer une bibliothèque. Les proportions simples facilitent l’aménagement. À l’étage, les chambres laissent de la place pour la vie de famille, le télétravail ou les invités.\n\nConstruit en 1934, le bien à Gand offre 145 m² habitables, 3 chambres et 2 salles de bains. La classe indiquée (PEB) est C. Le terrain fait 121 m². Le loyer est de 1 775 € par mois."
+        },
+        "de": {
+          "title": "Stadthaus mit Erker",
+          "typeLabel": "Haus",
+          "town": "Gent",
+          "description": "Backstein und Erker geben dem Haus ein unverwechselbares Gesicht. Von der Straßenseite fällt Licht ins Wohnzimmer, und an der langen Wand ist Platz für ein Bücherregal. Die klar geschnittenen Räume lassen sich leicht möblieren. Oben bieten die Schlafzimmer Platz für eine Familie, einen Arbeitsplatz oder Besuch, der über Nacht bleibt.\n\nDie Immobilie in Gent wurde 1934 gebaut. Sie bietet 145 m² Wohnfläche mit 3 Schlafzimmern und 2 Badezimmern. Die Energieeffizienzklasse lautet C. Das Grundstück misst 121 m². Die Miete beträgt 1.775 € pro Monat."
+        },
+        "es": {
+          "title": "Casa urbana con mirador",
+          "typeLabel": "Casa",
+          "town": "Gante",
+          "description": "La fachada de ladrillo y el mirador dan carácter a esta casa. La luz entra en el salón desde la calle y la pared larga permite colocar una librería. Las proporciones sencillas facilitan la distribución de los muebles. Arriba, los dormitorios ofrecen sitio para la familia, un despacho o una habitación de invitados.\n\nConstruido en 1934, el inmueble de Gante cuenta con 145 m² habitables, 3 dormitorios y 2 baños. Su calificación energética es C. La parcela tiene 121 m². El alquiler es de 1.775 € al mes."
+        },
+        "ar": {
+          "title": "منزل في المدينة بنافذة بارزة",
+          "description": "تمنح الواجهة المبنية بالطوب والنافذة البارزة هذا المنزل مظهرًا مميزًا. يدخل الضوء إلى غرفة المعيشة من جهة الشارع، ويتسع الجدار الطويل لمكتبة. تسهّل أبعاد الغرفة المنتظمة ترتيب الأثاث. في الأعلى، توفر غرف النوم مساحة للحياة العائلية أو العمل من المنزل أو إقامة ضيف.\n\nبُني العقار في Gent عام 1934، ويضم 145 م² من المساحة السكنية، عدد غرف النوم: 3، وعدد الحمامات: 2. تصنيف الطاقة هو C. تبلغ مساحة الأرض 121 م². الإيجار هو €1,775 شهريًا.",
+          "typeLabel": "منزل",
+          "town": "Ghent"
+        },
+        "cs": {
+          "title": "Městský dům s arkýřem",
+          "typeLabel": "Dům",
+          "town": "Gent",
+          "description": "Cihlové průčelí a arkýř dodávají domu osobitý vzhled. Světlo do obývacího pokoje dopadá z ulice a dlouhá stěna nabízí místo pro knihovnu. Jednoduché proporce místnosti usnadňují rozmístění nábytku. Ložnice v patře nabízejí prostor pro rodinný život, práci z domova i ubytování hostů.\n\nNemovitost v Gent byla postavena v roce 1934. Nabízí 145 m² obytné plochy, 3 ložnice a 2 koupelny. Energetická třída je C. Pozemek měří 121 m². Nájemné činí 1.775 € za měsíc."
+        },
+        "hr": {
+          "title": "Gradska kuća s erkerom",
+          "typeLabel": "Kuća",
+          "town": "Gent",
+          "description": "Pročelje od opeke i erker daju ovoj kući prepoznatljiv izgled. Svjetlo ulazi u dnevni boravak s ulične strane, a uz dugi zid ima mjesta za policu za knjige. Jednostavni omjeri prostorije olakšavaju raspored namještaja. Na katu spavaće sobe nude prostor za obiteljski život, rad od kuće ili goste.\n\nNekretnina u mjestu Gent izgrađena je 1934. godine i ima 145 m² stambene površine. Broj spavaćih soba: 3; broj kupaonica: 2. Energetski razred je C. Zemljište ima 121 m². Najamnina iznosi 1.775 € mjesečno."
+        },
+        "it": {
+          "title": "Casa di città con finestra a bovindo",
+          "typeLabel": "Casa",
+          "town": "Gand",
+          "description": "La facciata in mattoni e la finestra a bovindo danno alla casa un aspetto riconoscibile. La luce entra nel soggiorno dal lato strada e la parete lunga offre spazio per una libreria. Le proporzioni semplici della stanza facilitano la disposizione dei mobili. Al piano superiore, le camere offrono spazio per la vita familiare, il lavoro da casa o gli ospiti.\n\nCostruito nel 1934, l’immobile a Gand offre 145 m² abitabili, con 3 camere da letto e 2 bagni. La classe energetica è C. Il terreno misura 121 m². Il canone è di 1.775 € al mese."
+        },
+        "ja": {
+          "title": "出窓のあるタウンハウス",
+          "description": "れんがの正面と出窓が、この家に特徴的な表情を与えています。通り側からリビングへ光が入り、長い壁には本棚を置けます。素直な部屋の形で家具を配置しやすくなっています。上階の寝室は、家族の暮らし、在宅勤務、来客の宿泊に対応できます。\n\nGent にある 1934 年築の物件です。居住面積は 145 m²、寝室 3 室、浴室 2 室を備えています。エネルギー等級は C です。敷地面積は 121 m² です。家賃は月額 €1,775 です。",
+          "typeLabel": "戸建て",
+          "town": "Ghent"
+        },
+        "pl": {
+          "title": "Dom miejski z wykuszem",
+          "typeLabel": "Dom",
+          "town": "Gandawa",
+          "description": "Ceglany front i wykusz nadają temu domowi rozpoznawalny wygląd. Światło wpada do salonu od strony ulicy, a przy długiej ścianie jest miejsce na regał. Proste proporcje pomieszczenia ułatwiają ustawienie mebli. Sypialnie na piętrze oferują przestrzeń dla rodziny, do pracy z domu lub dla gości.\n\nNieruchomość w miejscowości Gandawa, wybudowana w 1934 roku, ma 145 m² powierzchni mieszkalnej. Liczba sypialni: 3; liczba łazienek: 2. Klasa energetyczna: C. Działka ma 121 m². Czynsz wynosi 1 775 € miesięcznie."
+        },
+        "pt": {
+          "title": "Casa urbana com janela saliente",
+          "typeLabel": "Casa",
+          "town": "Gent",
+          "description": "A fachada de tijolo e a janela saliente dão à casa uma aparência distinta. A luz entra na sala pelo lado da rua e a parede comprida tem espaço para uma estante. As proporções simples da divisão facilitam a disposição do mobiliário. No piso superior, os quartos oferecem espaço para a vida familiar, o trabalho em casa ou a estadia de hóspedes.\n\nConstruído em 1934, o imóvel em Gent tem 145 m² de área útil, 3 quartos e 2 casas de banho. A classe energética é C. O terreno mede 121 m². A renda é de € 1.775 por mês."
+        },
+        "ro": {
+          "title": "Casă urbană cu bovindou",
+          "typeLabel": "Casă",
+          "town": "Gent",
+          "description": "Fațada de cărămidă și bovindoul dau casei un aspect distinct. Lumina pătrunde în living dinspre stradă, iar peretele lung oferă loc pentru o bibliotecă. Proporțiile simple ale încăperii ușurează aranjarea mobilierului. La etaj, dormitoarele oferă spațiu pentru viața de familie, lucrul de acasă sau găzduirea cuiva.\n\nConstruită în 1934, proprietatea din Gent are 145 m² de suprafață utilă, cu 3 dormitoare și 2 băi. Clasa energetică este C. Terenul măsoară 121 m². Chiria este de 1.775 € pe lună."
+        },
+        "ru": {
+          "title": "Городской дом с эркером",
+          "typeLabel": "Дом",
+          "town": "Гент",
+          "description": "Кирпичный фасад и эркер придают дому узнаваемый облик. Свет попадает в гостиную со стороны улицы, а у длинной стены есть место для книжного шкафа. Простые пропорции комнаты позволяют легко расставить мебель. Наверху спальни подходят для семейной жизни, работы из дома или размещения гостей.\n\nОбъект в Гент построен в 1934 году и имеет 145 м² жилой площади. Количество спален — 3, ванных комнат — 2. Класс энергоэффективности — C. Площадь участка — 121 м². Арендная плата — 1 775 € в месяц."
+        },
+        "sv": {
+          "title": "Stadshus med burspråk",
+          "typeLabel": "Hus",
+          "town": "Gent",
+          "description": "Tegelfasaden och burspråket ger huset en egen prägel. Ljuset faller in i vardagsrummet från gatan, och längs den långa väggen finns plats för en bokhylla. Rummets enkla proportioner gör det lätt att möblera. På övervåningen finns sovrum med plats för familjeliv, hemarbete eller övernattande gäster.\n\nFastigheten i Gent byggdes 1934 och har 145 m² boyta, med 3 sovrum och 2 badrum. Energiklassen är C. Tomten är 121 m². Hyran är 1 775 € per månad."
+        },
+        "tr": {
+          "title": "Cumbalı şehir evi",
+          "typeLabel": "Ev",
+          "town": "Gent",
+          "description": "Tuğla ön cephe ve cumba bu eve kendine özgü bir görünüm verir. Oturma odasına sokak tarafından ışık düşer ve uzun duvarda bir kitaplık için yer vardır. Odanın sade oranları mobilya yerleşimini kolaylaştırır. Üst kattaki yatak odaları aile yaşamı, evden çalışma veya misafir ağırlama için alan sunar.\n\n1934 yılında inşa edilen Gent konumundaki mülk, 145 m² yaşam alanına, 3 yatak odasına ve 2 banyoya sahiptir. Enerji sınıfı C. Arsa 121 m² büyüklüğündedir. Kira aylık 1.775 €."
+        },
+        "zh": {
+          "title": "带凸窗的城市住宅",
+          "description": "砖砌正面与凸窗赋予这栋住宅鲜明的外观。光线从临街一侧照入客厅，长墙旁有摆放书架的空间。规整的房间比例方便家具布局。楼上卧室可满足家庭生活、居家办公或宾客留宿的需要。\n\n该房产位于 Gent，建于 1934 年，居住面积为 145 m²，设有 3 间卧室和 2 间浴室。能源等级为 C。占地面积为 121 m²。月租为 €1,775。",
+          "typeLabel": "住宅",
+          "town": "Ghent"
+        }
+      }
+    },
+    {
+      "id": "rent4",
+      "mode": "rent",
+      "kind": "apartment",
+      "status": "available",
+      "town": "Strasbourg",
+      "postcode": "67000",
+      "country": "FR",
+      "currency": "EUR",
+      "price": 132500,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "living": 85,
+      "plot": 0,
+      "year": 2021,
+      "energy": "B",
+      "images": [
+        "rent4-1.webp",
+        "rent4-2.webp",
+        "rent4-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Hoekappartement met brede ramen",
+          "typeLabel": "Appartement",
+          "town": "Straatsburg",
+          "description": "Het hoekraam maakt de woonkamer open en licht, met zicht op de daken aan de overkant. In de leefruimte kunnen de zithoek en eettafel elk een eigen plek krijgen. De eenvoudige afwerking past bij verschillende meubels. Het tweede vertrek is groot genoeg voor een bureau, zodat wonen en werken in afzonderlijke kamers mogelijk zijn.\n\nDe woning in Straatsburg dateert uit 2021 en telt 85 m² woonruimte, met 2 slaapkamers en 1 badkamer. Het energielabel is B. Bij het appartement hoort geen afzonderlijk perceel. De huur bedraagt € 1.325 per maand."
+        },
+        "en": {
+          "title": "Corner apartment with wide windows",
+          "typeLabel": "Apartment",
+          "town": "Strasbourg",
+          "description": "The corner window makes the living room feel open and bright, with views of the rooftops across the street. There is space to give the seating area and dining table their own corners. Simple finishes work with different styles of furniture. The second bedroom is large enough for a desk, allowing work and home life to have separate rooms.\n\nBuilt in 2021, the property in Strasbourg has 85 m² of living space, with 2 bedrooms and 1 bathroom. The energy rating is B. The apartment has no separate plot of its own. The rent is €1,325 per month."
+        },
+        "fr": {
+          "title": "Appartement d’angle aux larges fenêtres",
+          "typeLabel": "Appartement",
+          "town": "Strasbourg",
+          "description": "La fenêtre d’angle ouvre le séjour et laisse entrer la lumière, avec une vue sur les toits d’en face. Dans la pièce de vie, le salon et la table à manger trouvent chacun leur place. Les finitions sobres s’accordent avec différents meubles. La deuxième chambre peut accueillir un bureau et séparer ainsi le travail du reste du logement.\n\nConstruit en 2021, le bien à Strasbourg offre 85 m² habitables, 2 chambres et 1 salle de bains. La classe indiquée (DPE) est B. L’appartement ne dispose pas de terrain privatif. Le loyer est de 1 325 € par mois."
+        },
+        "de": {
+          "title": "Eckwohnung mit breiten Fenstern",
+          "typeLabel": "Wohnung",
+          "town": "Straßburg",
+          "description": "Das Eckfenster macht das Wohnzimmer offen und hell und gibt den Blick auf die Dächer gegenüber frei. Sitzecke und Esstisch finden jeweils ihren eigenen Platz. Die schlichte Ausstattung lässt sich mit unterschiedlichen Möbeln kombinieren. Das zweite Zimmer ist groß genug für einen Schreibtisch, sodass Wohnen und Arbeiten in getrennten Räumen möglich sind.\n\nDie Immobilie in Straßburg wurde 2021 gebaut. Sie bietet 85 m² Wohnfläche mit 2 Schlafzimmern und 1 Badezimmer. Die Energieeffizienzklasse lautet B. Zur Wohnung gehört kein eigenes Grundstück. Die Miete beträgt 1.325 € pro Monat."
+        },
+        "es": {
+          "title": "Piso en esquina con ventanales",
+          "typeLabel": "Piso",
+          "town": "Estrasburgo",
+          "description": "La ventana de esquina abre e ilumina el salón, con vistas a los tejados de enfrente. La zona de estar y la mesa de comedor pueden ocupar espacios distintos. Los acabados sencillos admiten varios estilos de muebles. El segundo dormitorio tiene sitio para un escritorio, lo que permite separar el trabajo de la vida en casa.\n\nConstruido en 2021, el inmueble de Estrasburgo cuenta con 85 m² habitables, 2 dormitorios y 1 baño. Su calificación energética es B. El piso no dispone de parcela propia. El alquiler es de 1.325 € al mes."
+        },
+        "ar": {
+          "title": "شقة زاوية بنوافذ واسعة",
+          "description": "تمنح النافذة الركنية غرفة المعيشة إحساسًا بالانفتاح والإشراق، مع إطلالات على أسطح المباني المقابلة في الشارع. تتوفر مساحة لتخصيص ركن مستقل لكل من الجلوس وطاولة الطعام. تنسجم التشطيبات البسيطة مع أنماط أثاث مختلفة. وتتسع غرفة النوم الثانية لمكتب، ما يتيح الفصل بين العمل والحياة المنزلية في غرف مستقلة.\n\nبُني العقار في Strasbourg عام 2021، ويضم 85 م² من المساحة السكنية، عدد غرف النوم: 2، وعدد الحمامات: 1. تصنيف الطاقة هو B. ليس للشقة قطعة أرض مستقلة خاصة بها. الإيجار هو €1,325 شهريًا.",
+          "typeLabel": "شقة",
+          "town": "Strasbourg"
+        },
+        "cs": {
+          "title": "Rohový byt s širokými okny",
+          "typeLabel": "Byt",
+          "town": "Strasbourg",
+          "description": "Rohové okno dodává obývacímu pokoji otevřenost a světlo s výhledem na střechy přes ulici. Pro posezení i jídelní stůl lze vyhradit vlastní kout. Jednoduché povrchy se hodí k různým stylům nábytku. Druhá ložnice je dost velká pro pracovní stůl, takže práce a domácí život mohou mít oddělené místnosti.\n\nNemovitost v Strasbourg byla postavena v roce 2021. Nabízí 85 m² obytné plochy, 2 ložnice a 1 koupelnu. Energetická třída je B. Byt nemá vlastní samostatný pozemek. Nájemné činí 1.325 € za měsíc."
+        },
+        "hr": {
+          "title": "Kutni stan sa širokim prozorima",
+          "typeLabel": "Stan",
+          "town": "Strasbourg",
+          "description": "Kutni prozor čini dnevni boravak otvorenim i svijetlim, s pogledom na krovove preko puta. Ima mjesta da se prostoru za sjedenje i blagovaonskom stolu odvoje vlastiti kutci. Jednostavne završne obrade odgovaraju različitim stilovima namještaja. Druga spavaća soba dovoljno je velika za radni stol, pa rad i privatni život mogu imati zasebne prostorije.\n\nNekretnina u mjestu Strasbourg izgrađena je 2021. godine i ima 85 m² stambene površine. Broj spavaćih soba: 2; broj kupaonica: 1. Energetski razred je B. Stan nema zasebno vlastito zemljište. Najamnina iznosi 1.325 € mjesečno."
+        },
+        "it": {
+          "title": "Appartamento d'angolo con ampie finestre",
+          "typeLabel": "Appartamento",
+          "town": "Strasbourg",
+          "description": "La finestra d'angolo rende il soggiorno aperto e luminoso, con vista sui tetti dall'altra parte della strada. C'è spazio per riservare angoli distinti al salotto e al tavolo da pranzo. Le finiture semplici si abbinano a diversi stili di arredamento. La seconda camera è abbastanza grande per una scrivania, permettendo di separare lavoro e vita domestica.\n\nCostruito nel 2021, l’immobile a Strasbourg offre 85 m² abitabili, con 2 camere da letto e 1 bagno. La classe energetica è B. L’appartamento non dispone di un terreno separato di proprietà. Il canone è di 1.325 € al mese."
+        },
+        "ja": {
+          "title": "幅広い窓のある角部屋",
+          "description": "角の窓によりリビングは開放的で明るく、通りの向こうの屋根を望めます。くつろぎの場所とダイニングテーブルをそれぞれの一角に置ける広さがあります。シンプルな仕上げで、さまざまな家具に合わせやすくなっています。もう一つの寝室にはデスクを置け、仕事と家庭生活の部屋を分けられます。\n\nStrasbourg にある 2021 年築の物件です。居住面積は 85 m²、寝室 2 室、浴室 1 室を備えています。エネルギー等級は B です。このマンションには専用の独立した敷地はありません。家賃は月額 €1,325 です。",
+          "typeLabel": "マンション",
+          "town": "Strasbourg"
+        },
+        "pl": {
+          "title": "Narożne mieszkanie z szerokimi oknami",
+          "typeLabel": "Mieszkanie",
+          "town": "Strasbourg",
+          "description": "Narożne okno sprawia, że salon jest otwarty i jasny, z widokiem na dachy po drugiej stronie ulicy. Jest dość miejsca, by wydzielić osobne części dla wypoczynku i stołu jadalnianego. Proste wykończenie pasuje do różnych stylów mebli. Druga sypialnia jest na tyle duża, by zmieścić biurko i oddzielić pracę od życia domowego.\n\nNieruchomość w miejscowości Strasbourg, wybudowana w 2021 roku, ma 85 m² powierzchni mieszkalnej. Liczba sypialni: 2; liczba łazienek: 1. Klasa energetyczna: B. Mieszkanie nie ma osobnej własnej działki. Czynsz wynosi 1 325 € miesięcznie."
+        },
+        "pt": {
+          "title": "Apartamento de canto com janelas amplas",
+          "typeLabel": "Apartamento",
+          "town": "Strasbourg",
+          "description": "A janela de canto torna a sala aberta e luminosa, com vista para os telhados do outro lado da rua. Há espaço para dar à zona de estar e à mesa de refeições os seus próprios recantos. Os acabamentos simples combinam com diferentes estilos de mobiliário. O segundo quarto tem espaço para uma secretária, permitindo separar o trabalho da vida doméstica em divisões distintas.\n\nConstruído em 2021, o imóvel em Strasbourg tem 85 m² de área útil, 2 quartos e 1 casa de banho. A classe energética é B. O apartamento não tem um terreno próprio separado. A renda é de € 1.325 por mês."
+        },
+        "ro": {
+          "title": "Apartament pe colț cu ferestre largi",
+          "typeLabel": "Apartament",
+          "town": "Strasbourg",
+          "description": "Fereastra de colț face livingul deschis și luminos, cu vedere la acoperișurile de peste drum. Există spațiu pentru a delimita colțuri proprii pentru zona de ședere și masa de luat masa. Finisajele simple se potrivesc cu stiluri diferite de mobilier. Al doilea dormitor este suficient de mare pentru un birou, permițând separarea muncii de viața de acasă în camere distincte.\n\nConstruită în 2021, proprietatea din Strasbourg are 85 m² de suprafață utilă, cu 2 dormitoare și 1 baie. Clasa energetică este B. Apartamentul nu are un teren propriu separat. Chiria este de 1.325 € pe lună."
+        },
+        "ru": {
+          "title": "Угловая квартира с широкими окнами",
+          "typeLabel": "Квартира",
+          "town": "Strasbourg",
+          "description": "Угловое окно делает гостиную открытой и светлой, с видом на крыши через улицу. Есть место, чтобы выделить отдельные уголки для зоны отдыха и обеденного стола. Простая отделка сочетается с разными стилями мебели. Вторая спальня достаточно велика для письменного стола, поэтому работа и домашняя жизнь могут занимать отдельные комнаты.\n\nОбъект в Strasbourg построен в 2021 году и имеет 85 м² жилой площади. Количество спален — 2, ванных комнат — 1. Класс энергоэффективности — B. У квартиры нет собственного отдельного участка. Арендная плата — 1 325 € в месяц."
+        },
+        "sv": {
+          "title": "Hörnlägenhet med breda fönster",
+          "typeLabel": "Lägenhet",
+          "town": "Strasbourg",
+          "description": "Hörnfönstret gör vardagsrummet öppet och ljust, med utsikt över taken på andra sidan gatan. Här finns plats för både sittgrupp och matbord i egna delar av rummet. De enkla ytskikten passar olika möbelstilar. Det andra sovrummet är stort nog för ett skrivbord, så att arbete och privatliv kan få var sitt rum.\n\nFastigheten i Strasbourg byggdes 2021 och har 85 m² boyta, med 2 sovrum och 1 badrum. Energiklassen är B. Lägenheten har ingen egen separat tomt. Hyran är 1 325 € per månad."
+        },
+        "tr": {
+          "title": "Geniş pencereli köşe daire",
+          "typeLabel": "Daire",
+          "town": "Strasbourg",
+          "description": "Köşe pencere oturma odasını açık ve aydınlık hissettirir; sokağın karşısındaki çatılara bakar. Oturma alanı ve yemek masasına ayrı köşeler ayıracak yer vardır. Sade yüzeyler farklı mobilya tarzlarıyla uyumludur. İkinci yatak odası bir çalışma masası için yeterince geniştir; böylece iş ve ev yaşamı ayrı odalarda sürdürülebilir.\n\n2021 yılında inşa edilen Strasbourg konumundaki mülk, 85 m² yaşam alanına, 2 yatak odasına ve 1 banyoya sahiptir. Enerji sınıfı B. Dairenin kendine ait ayrı bir arsası yoktur. Kira aylık 1.325 €."
+        },
+        "zh": {
+          "title": "带宽大窗户的转角公寓",
+          "description": "转角窗令客厅明亮开阔，可眺望街对面的屋顶。空间足够让休息区和餐桌各占一角。简洁的饰面可搭配不同风格的家具。第二间卧室可容纳书桌，让工作与家庭生活拥有各自的房间。\n\n该房产位于 Strasbourg，建于 2021 年，居住面积为 85 m²，设有 2 间卧室和 1 间浴室。能源等级为 B。该公寓无独立地块。月租为 €1,325。",
+          "typeLabel": "公寓",
+          "town": "Strasbourg"
+        }
+      }
+    }
+  ],
+  "accommodations": [
+    {
+      "id": "atelier",
+      "kind": "hotel",
+      "country": "BE",
+      "town": "Gent",
+      "postcode": "9000",
+      "currency": "EUR",
+      "images": [
+        "atelier-1.webp",
+        "atelier-2.webp",
+        "atelier-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Hotel Atelier",
+          "description": "Een kleinschalig stadshotel met een besloten binnenplaats. De kamers combineren lichte stoffen en hout met een rustige werkplek. Ontbijt wordt beneden geserveerd.",
+          "typeLabel": "Hotel",
+          "town": "Gent"
+        },
+        "en": {
+          "title": "Hotel Atelier",
+          "description": "A small city hotel with a private courtyard. The rooms pair pale fabrics and timber with a quiet place to work. Breakfast is served downstairs.",
+          "typeLabel": "Hotel",
+          "town": "Ghent"
+        },
+        "fr": {
+          "title": "Hôtel Atelier",
+          "description": "Un petit hôtel en ville avec une cour intérieure. Les chambres associent tissus clairs et bois, avec un coin de travail au calme. Le petit-déjeuner est servi au rez-de-chaussée.",
+          "typeLabel": "Hôtel",
+          "town": "Gand"
+        },
+        "de": {
+          "title": "Hotel Atelier",
+          "description": "Ein kleines Stadthotel mit geschütztem Innenhof. Helle Stoffe und Holz prägen die Zimmer, die auch Platz zum Arbeiten bieten. Das Frühstück wird unten serviert.",
+          "typeLabel": "Hotel",
+          "town": "Gent"
+        },
+        "es": {
+          "title": "Hotel Atelier",
+          "description": "Un hotel pequeño con un patio interior. Las habitaciones combinan tejidos claros y madera con una zona tranquila de trabajo. El desayuno se sirve en la planta baja.",
+          "typeLabel": "Hotel",
+          "town": "Gante"
+        },
+        "ar": {
+          "title": "فندق أتيلييه",
+          "description": "فندق صغير في المدينة مع فناء خاص. تجمع الغرف بين الأقمشة الفاتحة والخشب ومكان هادئ للعمل. يُقدَّم الإفطار في الطابق السفلي.",
+          "typeLabel": "فندق",
+          "town": "Ghent"
+        },
+        "cs": {
+          "title": "Hotel Atelier",
+          "typeLabel": "Hotel",
+          "town": "Gent",
+          "description": "Malý městský hotel se soukromým dvorem. Pokoje spojují světlé látky a dřevo s klidným místem pro práci. Snídaně se podává v přízemí."
+        },
+        "hr": {
+          "title": "Hotel Atelier",
+          "typeLabel": "Hotel",
+          "town": "Gent",
+          "description": "Mali gradski hotel s privatnim dvorištem. Sobe spajaju svijetle tkanine i drvo s mirnim mjestom za rad. Doručak se poslužuje u prizemlju."
+        },
+        "it": {
+          "title": "Hotel Atelier",
+          "typeLabel": "Hotel",
+          "town": "Gand",
+          "description": "Un piccolo hotel cittadino con cortile privato. Le camere abbinano tessuti chiari e legno a uno spazio tranquillo per lavorare. La colazione è servita al piano inferiore."
+        },
+        "ja": {
+          "title": "ホテル・アトリエ",
+          "description": "専用の中庭がある小さなシティホテルです。客室は淡い色のファブリックと木を組み合わせ、静かに仕事ができる場所を備えています。朝食は階下で提供します。",
+          "typeLabel": "ホテル",
+          "town": "Ghent"
+        },
+        "pl": {
+          "title": "Hotel Atelier",
+          "typeLabel": "Hotel",
+          "town": "Gandawa",
+          "description": "Mały hotel miejski z prywatnym dziedzińcem. Pokoje łączą jasne tkaniny i drewno ze spokojnym miejscem do pracy. Śniadanie serwowane jest na dole."
+        },
+        "pt": {
+          "title": "Hotel Atelier",
+          "typeLabel": "Hotel",
+          "town": "Gent",
+          "description": "Um pequeno hotel urbano com pátio privado. Os quartos combinam tecidos claros e madeira com um local tranquilo para trabalhar. O pequeno-almoço é servido no piso inferior."
+        },
+        "ro": {
+          "title": "Hotel Atelier",
+          "typeLabel": "Hotel",
+          "town": "Gent",
+          "description": "Un mic hotel urban cu o curte privată. Camerele combină textile deschise și lemn cu un loc liniștit de lucru. Micul dejun este servit la parter."
+        },
+        "ru": {
+          "title": "Отель Atelier",
+          "typeLabel": "Отель",
+          "town": "Гент",
+          "description": "Небольшой городской отель с частным внутренним двором. В номерах светлые ткани и дерево сочетаются с тихим рабочим местом. Завтрак подают внизу."
+        },
+        "sv": {
+          "title": "Hotell Atelier",
+          "typeLabel": "Hotell",
+          "town": "Gent",
+          "description": "Ett litet stadshotell med privat innergård. Rummen kombinerar ljusa tyger och trä med en lugn arbetsplats. Frukosten serveras på nedervåningen."
+        },
+        "tr": {
+          "title": "Hotel Atelier",
+          "typeLabel": "Otel",
+          "town": "Gent",
+          "description": "Özel avlusu olan küçük bir şehir oteli. Odalar açık renkli kumaşları ve ahşabı sessiz bir çalışma alanıyla birleştirir. Kahvaltı alt katta servis edilir."
+        },
+        "zh": {
+          "title": "阿特利耶酒店",
+          "description": "一家设有私人庭院的小型城市酒店。客房采用浅色织物与木材，设有安静的工作空间。早餐在楼下供应。",
+          "typeLabel": "酒店",
+          "town": "Ghent"
+        }
+      },
+      "unitTypes": [
+        {
+          "id": "deluxe",
+          "pricePerNight": 16500,
+          "maxGuests": 2,
+          "image": "atelier-2.webp",
+          "amenities": [
+            "queen",
+            "wifi",
+            "ensuite",
+            "desk"
+          ],
+          "translations": {
+            "nl": {
+              "title": "Deluxe kamer",
+              "description": "Een lichte kamer met een queensize bed en een zithoek."
+            },
+            "en": {
+              "title": "Deluxe room",
+              "description": "A bright room with a queen bed and a seating area."
+            },
+            "fr": {
+              "title": "Chambre de luxe",
+              "description": "Une chambre lumineuse avec un grand lit double et un coin salon."
+            },
+            "de": {
+              "title": "Deluxe-Zimmer",
+              "description": "Ein helles Zimmer mit breitem Doppelbett und Sitzecke."
+            },
+            "es": {
+              "title": "Habitación de categoría superior",
+              "description": "Una habitación luminosa con cama doble grande y zona de estar."
+            },
+            "ar": {
+              "title": "غرفة ديلوكس",
+              "description": "غرفة مشرقة بسرير كوين ومنطقة جلوس."
+            },
+            "cs": {
+              "title": "Pokoj deluxe",
+              "description": "Světlý pokoj s širokou manželskou postelí a posezením."
+            },
+            "hr": {
+              "title": "Deluxe soba",
+              "description": "Svijetla soba s velikim bračnim krevetom i prostorom za sjedenje."
+            },
+            "it": {
+              "title": "Camera deluxe",
+              "description": "Una camera luminosa con letto queen-size e zona salotto."
+            },
+            "ja": {
+              "title": "デラックスルーム",
+              "description": "クイーンベッドとシーティングエリアを備えた明るい客室です。"
+            },
+            "pl": {
+              "title": "Pokój deluxe",
+              "description": "Jasny pokój z łóżkiem queen-size i częścią wypoczynkową."
+            },
+            "pt": {
+              "title": "Quarto deluxe",
+              "description": "Um quarto luminoso com cama queen e zona de estar."
+            },
+            "ro": {
+              "title": "Cameră deluxe",
+              "description": "O cameră luminoasă cu pat queen și zonă de ședere."
+            },
+            "ru": {
+              "title": "Номер делюкс",
+              "description": "Светлый номер с кроватью queen-size и зоной отдыха."
+            },
+            "sv": {
+              "title": "Deluxerum",
+              "description": "Ett ljust rum med queen size-säng och sittgrupp."
+            },
+            "tr": {
+              "title": "Deluxe oda",
+              "description": "Queen yatak ve oturma alanı bulunan aydınlık bir oda."
+            },
+            "zh": {
+              "title": "豪华客房",
+              "description": "明亮的客房，配有大号双人床和休息区。"
+            }
+          }
+        },
+        {
+          "id": "suite",
+          "pricePerNight": 21500,
+          "maxGuests": 2,
+          "image": "atelier-3.webp",
+          "amenities": [
+            "king",
+            "wifi",
+            "ensuite",
+            "lounge"
+          ],
+          "translations": {
+            "nl": {
+              "title": "Suite",
+              "description": "Meer ruimte, een kingsize bed en een aparte zithoek."
+            },
+            "en": {
+              "title": "Suite",
+              "description": "More space, a king bed and a separate seating area."
+            },
+            "fr": {
+              "title": "Suite",
+              "description": "Une chambre plus spacieuse avec un très grand lit et un coin salon séparé."
+            },
+            "de": {
+              "title": "Suite",
+              "description": "Mehr Platz, ein besonders breites Doppelbett und eine separate Sitzecke."
+            },
+            "es": {
+              "title": "Suite",
+              "description": "Más espacio, una cama doble extragrande y una zona de estar separada."
+            },
+            "ar": {
+              "title": "جناح",
+              "description": "مساحة أكبر وسرير كينغ ومنطقة جلوس منفصلة."
+            },
+            "cs": {
+              "title": "Apartmá",
+              "description": "Více prostoru, velmi široká manželská postel a samostatné posezení."
+            },
+            "hr": {
+              "title": "Apartman",
+              "description": "Više prostora, vrlo velik bračni krevet i zaseban prostor za sjedenje."
+            },
+            "it": {
+              "title": "Suite",
+              "description": "Più spazio, un letto king-size e una zona salotto separata."
+            },
+            "ja": {
+              "title": "スイート",
+              "description": "ゆとりのある空間に、キングベッドと独立したシーティングエリアを備えています。"
+            },
+            "pl": {
+              "title": "Apartament",
+              "description": "Więcej przestrzeni, łóżko king-size i osobna część wypoczynkowa."
+            },
+            "pt": {
+              "title": "Suite",
+              "description": "Mais espaço, uma cama king e uma zona de estar separada."
+            },
+            "ro": {
+              "title": "Suită",
+              "description": "Mai mult spațiu, un pat king și o zonă separată de ședere."
+            },
+            "ru": {
+              "title": "Люкс",
+              "description": "Больше пространства, кровать king-size и отдельная зона отдыха."
+            },
+            "sv": {
+              "title": "Svit",
+              "description": "Mer utrymme, en king size-säng och en separat sittgrupp."
+            },
+            "tr": {
+              "title": "Süit",
+              "description": "Daha geniş alan, king yatak ve ayrı bir oturma bölümü."
+            },
+            "zh": {
+              "title": "套房",
+              "description": "更宽敞的空间，配有特大号双人床和独立休息区。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "linde",
+      "kind": "bnb",
+      "country": "BE",
+      "town": "Brugge",
+      "postcode": "8000",
+      "currency": "EUR",
+      "images": [
+        "linde-1.webp",
+        "linde-2.webp",
+        "linde-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Gastenhuis De Linde",
+          "description": "Twee kamers in een stenen gastenhuis met tuin. Je ontbijt aan de gemeenschappelijke tafel en kunt daarna in de tuin gaan zitten.",
+          "typeLabel": "Gastenverblijf met ontbijt",
+          "town": "Brugge"
+        },
+        "en": {
+          "title": "Linden Guest House",
+          "description": "Two rooms in a stone guest house with a garden. Start the day at the shared breakfast table and find a spot in the garden afterwards.",
+          "typeLabel": "Bed and breakfast",
+          "town": "Bruges"
+        },
+        "fr": {
+          "title": "Maison d’hôtes du Tilleul",
+          "description": "Deux chambres dans une maison en pierre avec jardin. Prenez le petit-déjeuner à la table commune avant de vous installer dehors.",
+          "typeLabel": "Maison d’hôtes",
+          "town": "Bruges"
+        },
+        "de": {
+          "title": "Gästehaus zur Linde",
+          "description": "Zwei Zimmer in einem steinernen Gästehaus mit Garten. Das Frühstück gibt es am gemeinsamen Tisch. Danach kann man im Garten Platz nehmen.",
+          "typeLabel": "Gästehaus mit Frühstück",
+          "town": "Brügge"
+        },
+        "es": {
+          "title": "Casa de huéspedes El Tilo",
+          "description": "Dos habitaciones en una casa de piedra con jardín. Puedes desayunar en la mesa común y sentarte después en el jardín.",
+          "typeLabel": "Casa de huéspedes con desayuno",
+          "town": "Brujas"
+        },
+        "ar": {
+          "title": "دار ضيافة الزيزفون",
+          "description": "غرفتان في دار ضيافة حجرية مع حديقة. ابدأ يومك على مائدة الإفطار المشتركة، ثم اختر مكانًا في الحديقة.",
+          "typeLabel": "مبيت وإفطار",
+          "town": "Bruges"
+        },
+        "cs": {
+          "title": "Penzion Lípa",
+          "typeLabel": "Ubytování se snídaní",
+          "town": "Brugge",
+          "description": "Dva pokoje v kamenném penzionu se zahradou. Začněte den u společného snídaňového stolu a poté si najděte místo v zahradě."
+        },
+        "hr": {
+          "title": "Pansion Lipa",
+          "typeLabel": "Pansion s doručkom",
+          "town": "Brugge",
+          "description": "Dvije sobe u kamenom pansionu s vrtom. Započnite dan za zajedničkim stolom za doručak, a zatim pronađite mjesto u vrtu."
+        },
+        "it": {
+          "title": "Pensione Il Tiglio",
+          "typeLabel": "Bed and breakfast",
+          "town": "Bruges",
+          "description": "Due camere in una pensione in pietra con giardino. Iniziate la giornata al tavolo comune della colazione, poi trovate un posto in giardino."
+        },
+        "ja": {
+          "title": "リンデン・ゲストハウス",
+          "description": "庭のある石造りのゲストハウスに 2 室の客室があります。共用の朝食テーブルで一日を始め、その後は庭でくつろげる場所を見つけてください。",
+          "typeLabel": "B&B",
+          "town": "Bruges"
+        },
+        "pl": {
+          "title": "Pensjonat Pod Lipą",
+          "typeLabel": "Pensjonat ze śniadaniem",
+          "town": "Brugia",
+          "description": "Dwa pokoje w kamiennym pensjonacie z ogrodem. Zacznij dzień przy wspólnym stole śniadaniowym, a potem znajdź miejsce w ogrodzie."
+        },
+        "pt": {
+          "title": "Casa de Hóspedes Tília",
+          "typeLabel": "Alojamento com pequeno-almoço",
+          "town": "Brugge",
+          "description": "Dois quartos numa casa de hóspedes de pedra com jardim. Comece o dia à mesa de pequeno-almoço partilhada e encontre depois um lugar no jardim."
+        },
+        "ro": {
+          "title": "Pensiunea Teiul",
+          "typeLabel": "Pensiune cu mic dejun",
+          "town": "Brugge",
+          "description": "Două camere într-o pensiune de piatră cu grădină. Începeți ziua la masa comună de mic dejun și găsiți apoi un loc în grădină."
+        },
+        "ru": {
+          "title": "Гостевой дом «Липа»",
+          "typeLabel": "Гостевой дом с завтраком",
+          "town": "Брюгге",
+          "description": "Две комнаты в каменном гостевом доме с садом. Начните день за общим столом для завтрака, а затем найдите место в саду."
+        },
+        "sv": {
+          "title": "Lindens pensionat",
+          "typeLabel": "Bed and breakfast",
+          "town": "Brygge",
+          "description": "Två rum i ett pensionat av sten med trädgård. Börja dagen vid det gemensamma frukostbordet och hitta sedan en plats i trädgården."
+        },
+        "tr": {
+          "title": "Ihlamur Konukevi",
+          "typeLabel": "Kahvaltılı konaklama",
+          "town": "Brugge",
+          "description": "Bahçeli, taştan bir konukevinde iki oda. Güne ortak kahvaltı masasında başlayın, ardından bahçede bir yer bulun."
+        },
+        "zh": {
+          "title": "林登宾馆",
+          "description": "石砌宾馆设有花园和两间客房。在共用早餐桌旁开启一天，然后在花园里找个地方坐坐。",
+          "typeLabel": "住宿加早餐",
+          "town": "Bruges"
+        }
+      },
+      "unitTypes": [
+        {
+          "id": "garden",
+          "pricePerNight": 11200,
+          "maxGuests": 2,
+          "image": "linde-2.webp",
+          "amenities": [
+            "double",
+            "ensuite",
+            "garden",
+            "breakfast"
+          ],
+          "translations": {
+            "nl": {
+              "title": "Tuinkamer",
+              "description": "Een tweepersoonskamer op de begane grond, aan de tuinzijde."
+            },
+            "en": {
+              "title": "Garden room",
+              "description": "A double room on the ground floor, facing the garden."
+            },
+            "fr": {
+              "title": "Chambre côté jardin",
+              "description": "Une chambre double au rez-de-chaussée, côté jardin."
+            },
+            "de": {
+              "title": "Gartenzimmer",
+              "description": "Ein Doppelzimmer im Erdgeschoss mit Blick zum Garten."
+            },
+            "es": {
+              "title": "Habitación con vistas al jardín",
+              "description": "Una habitación doble en la planta baja, orientada al jardín."
+            },
+            "ar": {
+              "title": "غرفة الحديقة",
+              "description": "غرفة مزدوجة في الطابق الأرضي تطل على الحديقة."
+            },
+            "cs": {
+              "title": "Zahradní pokoj",
+              "description": "Dvoulůžkový pokoj v přízemí orientovaný do zahrady."
+            },
+            "hr": {
+              "title": "Vrtna soba",
+              "description": "Dvokrevetna soba u prizemlju okrenuta prema vrtu."
+            },
+            "it": {
+              "title": "Camera sul giardino",
+              "description": "Una camera matrimoniale al piano terra, affacciata sul giardino."
+            },
+            "ja": {
+              "title": "ガーデンルーム",
+              "description": "庭に面した1階のダブルルームです。"
+            },
+            "pl": {
+              "title": "Pokój ogrodowy",
+              "description": "Pokój dwuosobowy na parterze, z widokiem na ogród."
+            },
+            "pt": {
+              "title": "Quarto do jardim",
+              "description": "Um quarto duplo no rés do chão, voltado para o jardim."
+            },
+            "ro": {
+              "title": "Cameră spre grădină",
+              "description": "O cameră dublă la parter, orientată spre grădină."
+            },
+            "ru": {
+              "title": "Номер у сада",
+              "description": "Двухместный номер на первом этаже с видом на сад."
+            },
+            "sv": {
+              "title": "Trädgårdsrum",
+              "description": "Ett dubbelrum på bottenvåningen med utsikt mot trädgården."
+            },
+            "tr": {
+              "title": "Bahçe odası",
+              "description": "Zemin katta, bahçeye bakan çift kişilik oda."
+            },
+            "zh": {
+              "title": "花园客房",
+              "description": "位于底层、朝向花园的双人客房。"
+            }
+          }
+        },
+        {
+          "id": "attic",
+          "pricePerNight": 9800,
+          "maxGuests": 2,
+          "image": "linde-3.webp",
+          "amenities": [
+            "double",
+            "ensuite",
+            "breakfast",
+            "wifi"
+          ],
+          "translations": {
+            "nl": {
+              "title": "Zolderkamer",
+              "description": "Een kamer voor twee onder de houten kap, met een breed raam."
+            },
+            "en": {
+              "title": "Attic room",
+              "description": "A room for two under the timber roof, with a wide window."
+            },
+            "fr": {
+              "title": "Chambre sous les combles",
+              "description": "Une chambre pour deux sous la charpente, avec une large fenêtre."
+            },
+            "de": {
+              "title": "Dachzimmer",
+              "description": "Ein Zimmer für zwei unter dem Holzdach mit einem breiten Fenster."
+            },
+            "es": {
+              "title": "Habitación abuhardillada",
+              "description": "Una habitación para dos bajo el techo de madera, con una ventana amplia."
+            },
+            "ar": {
+              "title": "غرفة العلّية",
+              "description": "غرفة لشخصين تحت السقف الخشبي، مع نافذة عريضة."
+            },
+            "cs": {
+              "title": "Podkrovní pokoj",
+              "description": "Pokoj pro dva pod dřevěnou střechou s širokým oknem."
+            },
+            "hr": {
+              "title": "Soba u potkrovlju",
+              "description": "Soba za dvoje pod drvenim krovom sa širokim prozorom."
+            },
+            "it": {
+              "title": "Camera mansardata",
+              "description": "Una camera per due sotto il tetto in legno, con un'ampia finestra."
+            },
+            "ja": {
+              "title": "屋根裏の客室",
+              "description": "木造の屋根の下にある2名用の客室で、幅広い窓を備えています。"
+            },
+            "pl": {
+              "title": "Pokój na poddaszu",
+              "description": "Pokój dla dwóch osób pod drewnianym dachem, z szerokim oknem."
+            },
+            "pt": {
+              "title": "Quarto do sótão",
+              "description": "Um quarto para duas pessoas sob a cobertura de madeira, com uma janela ampla."
+            },
+            "ro": {
+              "title": "Cameră la mansardă",
+              "description": "O cameră pentru doi sub acoperișul din lemn, cu o fereastră largă."
+            },
+            "ru": {
+              "title": "Мансардный номер",
+              "description": "Номер для двоих под деревянной крышей с широким окном."
+            },
+            "sv": {
+              "title": "Vindsrum",
+              "description": "Ett rum för två under trätaket, med ett brett fönster."
+            },
+            "tr": {
+              "title": "Çatı katı odası",
+              "description": "Ahşap çatı altında geniş pencereli, iki kişilik bir oda."
+            },
+            "zh": {
+              "title": "阁楼客房",
+              "description": "木屋顶下的双人客房，配有宽大的窗户。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "heide",
+      "kind": "park",
+      "country": "NL",
+      "town": "Otterlo",
+      "postcode": "6731",
+      "currency": "EUR",
+      "images": [
+        "heide-1.webp",
+        "heide-2.webp",
+        "heide-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Vakantiepark De Heide",
+          "description": "Houten chalets en lodges met een eigen terras. Het park heeft een gemeenschappelijk zwembad en een speelplek voor kinderen.",
+          "typeLabel": "Vakantiepark",
+          "town": "Otterlo"
+        },
+        "en": {
+          "title": "Heathland Holiday Park",
+          "description": "Timber chalets and lodges with private terraces. The park has a shared pool and a children’s play area.",
+          "typeLabel": "Holiday park",
+          "town": "Otterlo"
+        },
+        "fr": {
+          "title": "Parc de vacances de la Lande",
+          "description": "Des chalets et des maisons en bois avec terrasse privée. Le parc dispose d’une piscine commune et d’une aire de jeux.",
+          "typeLabel": "Parc de vacances",
+          "town": "Otterlo"
+        },
+        "de": {
+          "title": "Ferienpark an der Heide",
+          "description": "Holzchalets und Ferienhäuser mit eigener Terrasse. Im Park gibt es einen Gemeinschaftspool und einen Kinderspielplatz.",
+          "typeLabel": "Ferienpark",
+          "town": "Otterlo"
+        },
+        "es": {
+          "title": "Parque vacacional El Brezal",
+          "description": "Cabañas y casas de madera con terraza privada. El parque dispone de piscina compartida y zona de juegos infantil.",
+          "typeLabel": "Parque vacacional",
+          "town": "Otterlo"
+        },
+        "ar": {
+          "title": "منتزه هيثلاند للعطلات",
+          "description": "أكواخ ونُزُل خشبية مع تراسات خاصة. يضم المنتزه مسبحًا مشتركًا ومنطقة لعب للأطفال.",
+          "typeLabel": "منتزه عطلات",
+          "town": "Otterlo"
+        },
+        "cs": {
+          "title": "Rekreační park Vřesoviště",
+          "typeLabel": "Rekreační areál",
+          "town": "Otterlo",
+          "description": "Dřevěné chaty a lodže se soukromými terasami. Areál má společný bazén a dětské hřiště."
+        },
+        "hr": {
+          "title": "Naselje za odmor Vrijesak",
+          "typeLabel": "Naselje za odmor",
+          "town": "Otterlo",
+          "description": "Drvene kućice i lože s privatnim terasama. Naselje ima zajednički bazen i dječje igralište."
+        },
+        "it": {
+          "title": "Villaggio vacanze della Brughiera",
+          "typeLabel": "Villaggio vacanze",
+          "town": "Otterlo",
+          "description": "Chalet e lodge in legno con terrazze private. Il villaggio dispone di una piscina condivisa e di un'area giochi per bambini."
+        },
+        "ja": {
+          "title": "ヒースランド・ホリデーパーク",
+          "description": "専用テラス付きの木造シャレーとロッジです。施設には共用プールと子どもの遊び場があります。",
+          "typeLabel": "ホリデーパーク",
+          "town": "Otterlo"
+        },
+        "pl": {
+          "title": "Ośrodek wypoczynkowy Wrzosowisko",
+          "typeLabel": "Ośrodek wypoczynkowy",
+          "town": "Otterlo",
+          "description": "Drewniane domki i chaty z prywatnymi tarasami. Ośrodek ma wspólny basen i plac zabaw dla dzieci."
+        },
+        "pt": {
+          "title": "Parque de Férias Urzal",
+          "typeLabel": "Parque de férias",
+          "town": "Otterlo",
+          "description": "Chalés e lodges de madeira com terraços privados. O parque tem piscina partilhada e uma zona de recreio para crianças."
+        },
+        "ro": {
+          "title": "Parcul de Vacanță Pajiștea",
+          "typeLabel": "Parc de vacanță",
+          "town": "Otterlo",
+          "description": "Cabane de lemn cu terase private. Parcul are o piscină comună și o zonă de joacă pentru copii."
+        },
+        "ru": {
+          "title": "Комплекс отдыха «Вересковая пустошь»",
+          "typeLabel": "Комплекс отдыха",
+          "town": "Otterlo",
+          "description": "Деревянные шале и домики с собственными террасами. В комплексе есть общий бассейн и детская игровая площадка."
+        },
+        "sv": {
+          "title": "Ljunghedens semesterby",
+          "typeLabel": "Semesterby",
+          "town": "Otterlo",
+          "description": "Trästugor och semesterhus med privata terrasser. Anläggningen har en gemensam pool och en lekplats för barn."
+        },
+        "tr": {
+          "title": "Fundalık Tatil Parkı",
+          "typeLabel": "Tatil parkı",
+          "town": "Otterlo",
+          "description": "Özel teraslı ahşap dağ evleri ve orman evleri. Parkta ortak havuz ve çocuk oyun alanı bulunur."
+        },
+        "zh": {
+          "title": "希思兰度假园区",
+          "description": "木制小屋和旅舍均配有私人露台。园区设有共用泳池和儿童游乐区。",
+          "typeLabel": "度假园区",
+          "town": "Otterlo"
+        }
+      },
+      "unitTypes": [
+        {
+          "id": "chalet-4",
+          "pricePerNight": 12400,
+          "maxGuests": 4,
+          "image": "heide-2.webp",
+          "amenities": [
+            "kitchen",
+            "terrace",
+            "pool",
+            "playground"
+          ],
+          "translations": {
+            "nl": {
+              "title": "Chalet voor vier",
+              "description": "Een houten chalet met een eigen keuken en een terras tussen de bomen."
+            },
+            "en": {
+              "title": "Chalet for four",
+              "description": "A timber chalet with a private kitchen and a terrace among the trees."
+            },
+            "fr": {
+              "title": "Chalet pour quatre",
+              "description": "Un chalet en bois avec cuisine privée et terrasse entre les arbres."
+            },
+            "de": {
+              "title": "Chalet für vier",
+              "description": "Ein Holzchalet mit eigener Küche und Terrasse zwischen den Bäumen."
+            },
+            "es": {
+              "title": "Cabaña para cuatro",
+              "description": "Una cabaña de madera con cocina privada y terraza entre los árboles."
+            },
+            "ar": {
+              "title": "شاليه لأربعة أشخاص",
+              "description": "شاليه خشبي بمطبخ خاص وشرفة بين الأشجار."
+            },
+            "cs": {
+              "title": "Chata pro čtyři",
+              "description": "Dřevěná chata s vlastní kuchyní a terasou mezi stromy."
+            },
+            "hr": {
+              "title": "Kućica za četvero",
+              "description": "Drvena kućica s vlastitom kuhinjom i terasom među drvećem."
+            },
+            "it": {
+              "title": "Chalet per quattro",
+              "description": "Uno chalet in legno con cucina privata e terrazza tra gli alberi."
+            },
+            "ja": {
+              "title": "4名用シャレー",
+              "description": "専用キッチンと木々の間のテラスを備えた木造シャレーです。"
+            },
+            "pl": {
+              "title": "Domek dla czterech osób",
+              "description": "Drewniany domek z prywatną kuchnią i tarasem wśród drzew."
+            },
+            "pt": {
+              "title": "Chalé para quatro",
+              "description": "Um chalé de madeira com cozinha privada e um terraço entre as árvores."
+            },
+            "ro": {
+              "title": "Cabană pentru patru",
+              "description": "O cabană din lemn cu bucătărie proprie și terasă printre copaci."
+            },
+            "ru": {
+              "title": "Шале для четверых",
+              "description": "Деревянное шале с собственной кухней и террасой среди деревьев."
+            },
+            "sv": {
+              "title": "Stuga för fyra",
+              "description": "En trästuga med eget kök och en terrass bland träden."
+            },
+            "tr": {
+              "title": "Dört kişilik dağ evi",
+              "description": "Ağaçlar arasında özel mutfağı ve terası bulunan ahşap dağ evi."
+            },
+            "zh": {
+              "title": "四人小木屋",
+              "description": "木制小屋，配有私人厨房和林间露台。"
+            }
+          }
+        },
+        {
+          "id": "lodge-6",
+          "pricePerNight": 17800,
+          "maxGuests": 6,
+          "image": "heide-3.webp",
+          "amenities": [
+            "kitchen",
+            "terrace",
+            "pool",
+            "ensuite"
+          ],
+          "translations": {
+            "nl": {
+              "title": "Lodge voor zes",
+              "description": "Een ruime vakantiewoning met een zithoek bij de ramen en een terras."
+            },
+            "en": {
+              "title": "Lodge for six",
+              "description": "A spacious holiday home with seating by the windows and a terrace."
+            },
+            "fr": {
+              "title": "Maison de vacances pour six",
+              "description": "Une maison spacieuse avec un coin salon près des fenêtres et une terrasse."
+            },
+            "de": {
+              "title": "Ferienhaus für sechs",
+              "description": "Ein geräumiges Ferienhaus mit Sitzecke am Fenster und Terrasse."
+            },
+            "es": {
+              "title": "Casa para seis",
+              "description": "Una casa amplia con zona de estar junto a los ventanales y terraza."
+            },
+            "ar": {
+              "title": "نُزل لستة أشخاص",
+              "description": "منزل عطلات واسع مع منطقة جلوس بجانب النوافذ وشرفة."
+            },
+            "cs": {
+              "title": "Rekreační dům pro šest",
+              "description": "Prostorný rekreační dům s posezením u oken a terasou."
+            },
+            "hr": {
+              "title": "Kuća za šestero",
+              "description": "Prostrana kuća za odmor s prostorom za sjedenje uz prozore i terasom."
+            },
+            "it": {
+              "title": "Lodge per sei",
+              "description": "Una spaziosa casa vacanze con zona salotto vicino alle finestre e una terrazza."
+            },
+            "ja": {
+              "title": "6名用ロッジ",
+              "description": "窓辺のシーティングエリアとテラスを備えた、ゆとりのある貸別荘です。"
+            },
+            "pl": {
+              "title": "Dom dla sześciu osób",
+              "description": "Przestronny dom wakacyjny z miejscem do siedzenia przy oknach i tarasem."
+            },
+            "pt": {
+              "title": "Lodge para seis",
+              "description": "Uma casa de férias espaçosa com assentos junto às janelas e um terraço."
+            },
+            "ro": {
+              "title": "Casă de vacanță pentru șase",
+              "description": "O casă de vacanță spațioasă, cu zonă de ședere lângă ferestre și o terasă."
+            },
+            "ru": {
+              "title": "Домик для шестерых",
+              "description": "Просторный дом для отпуска с зоной отдыха у окон и террасой."
+            },
+            "sv": {
+              "title": "Semesterhus för sex",
+              "description": "Ett rymligt semesterhus med sittgrupp vid fönstren och en terrass."
+            },
+            "tr": {
+              "title": "Altı kişilik tatil evi",
+              "description": "Pencere yanında oturma alanı ve terası bulunan geniş bir tatil evi."
+            },
+            "zh": {
+              "title": "六人度假屋",
+              "description": "宽敞的度假屋，配有窗边休息区和露台。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "woud",
+      "kind": "camping",
+      "country": "DE",
+      "town": "Hinterzarten",
+      "postcode": "79856",
+      "currency": "EUR",
+      "images": [
+        "woud-1.webp",
+        "woud-2.webp",
+        "woud-3.webp"
+      ],
+      "translations": {
+        "nl": {
+          "title": "Boskampeerplek Het Woud",
+          "description": "Een kleinschalige camping met ingerichte safaritenten en plaatsen voor campers. Sanitair en drinkwater zijn centraal bereikbaar.",
+          "typeLabel": "Camping",
+          "town": "Hinterzarten"
+        },
+        "en": {
+          "title": "Woodland Camp",
+          "description": "A small campsite with furnished safari tents and campervan pitches. Shared washrooms and drinking water are in a central area.",
+          "typeLabel": "Campsite",
+          "town": "Hinterzarten"
+        },
+        "fr": {
+          "title": "Camping du Sous-Bois",
+          "description": "Un petit camping avec des tentes safari aménagées et des emplacements pour camping-cars. Les sanitaires communs et l’eau potable sont regroupés au centre.",
+          "typeLabel": "Camping",
+          "town": "Hinterzarten"
+        },
+        "de": {
+          "title": "Campingplatz am Waldsaum",
+          "description": "Ein kleiner Campingplatz mit eingerichteten Safarizelten und Wohnmobilstellplätzen. Sanitäranlagen und Trinkwasser befinden sich zentral auf dem Platz.",
+          "typeLabel": "Campingplatz",
+          "town": "Hinterzarten"
+        },
+        "es": {
+          "title": "Campamento El Bosque",
+          "description": "Un camping pequeño con tiendas safari equipadas y plazas para autocaravanas. Los aseos compartidos y el agua potable están en una zona central.",
+          "typeLabel": "Camping",
+          "town": "Hinterzarten"
+        },
+        "ar": {
+          "title": "مخيّم وودلاند",
+          "description": "مخيّم صغير بخيام سفاري مجهزة ومواقع لمركبات التخييم. تقع مرافق الاغتسال المشتركة ومياه الشرب في منطقة مركزية.",
+          "typeLabel": "مخيّم",
+          "town": "Hinterzarten"
+        },
+        "cs": {
+          "title": "Lesní kemp",
+          "typeLabel": "Kemp",
+          "town": "Hinterzarten",
+          "description": "Malý kemp s vybavenými safari stany a místy pro obytné vozy. Společné umývárny a pitná voda se nacházejí v centrální části."
+        },
+        "hr": {
+          "title": "Šumski kamp",
+          "typeLabel": "Kamp",
+          "town": "Hinterzarten",
+          "description": "Mali kamp s namještenim safari šatorima i mjestima za kampere. Zajedničke sanitarije i pitka voda nalaze se u središnjem dijelu."
+        },
+        "it": {
+          "title": "Campeggio del Bosco",
+          "typeLabel": "Campeggio",
+          "town": "Hinterzarten",
+          "description": "Un piccolo campeggio con tende safari arredate e piazzole per camper. I servizi igienici condivisi e l'acqua potabile si trovano nella zona centrale."
+        },
+        "ja": {
+          "title": "ウッドランド・キャンプ",
+          "description": "家具付きのサファリテントとキャンピングカー用区画のある小さなキャンプ場です。共用の洗面・シャワー設備と飲料水は中央エリアにあります。",
+          "typeLabel": "キャンプ場",
+          "town": "Hinterzarten"
+        },
+        "pl": {
+          "title": "Leśny Kemping",
+          "typeLabel": "Kemping",
+          "town": "Hinterzarten",
+          "description": "Mały kemping z umeblowanymi namiotami safari i miejscami dla kamperów. Wspólne sanitariaty i woda pitna znajdują się w centralnej części."
+        },
+        "pt": {
+          "title": "Parque de Campismo Floresta",
+          "typeLabel": "Parque de campismo",
+          "town": "Hinterzarten",
+          "description": "Um pequeno parque de campismo com tendas de safari mobiladas e lugares para autocaravanas. As instalações sanitárias partilhadas e a água potável encontram-se numa zona central."
+        },
+        "ro": {
+          "title": "Campingul Pădurea",
+          "typeLabel": "Camping",
+          "town": "Hinterzarten",
+          "description": "Un mic camping cu corturi safari mobilate și locuri pentru autorulote. Grupurile sanitare comune și apa potabilă se află într-o zonă centrală."
+        },
+        "ru": {
+          "title": "Лесной кемпинг",
+          "typeLabel": "Кемпинг",
+          "town": "Hinterzarten",
+          "description": "Небольшой кемпинг с меблированными сафари-палатками и местами для автодомов. Общие санитарные помещения и питьевая вода находятся в центральной части."
+        },
+        "sv": {
+          "title": "Skogscampingen",
+          "typeLabel": "Camping",
+          "town": "Hinterzarten",
+          "description": "En liten camping med möblerade safaritält och husbilsplatser. Gemensamma tvättrum och dricksvatten finns centralt på området."
+        },
+        "tr": {
+          "title": "Orman Kampı",
+          "typeLabel": "Kamp alanı",
+          "town": "Hinterzarten",
+          "description": "Mobilyalı safari çadırları ve karavan yerleri olan küçük bir kamp alanı. Ortak duş ve tuvaletler ile içme suyu merkezi bir alanda bulunur."
+        },
+        "zh": {
+          "title": "伍德兰露营地",
+          "description": "小型露营地提供配备家具的狩猎帐篷和房车营位。共用洗浴设施和饮用水位于中心区域。",
+          "typeLabel": "露营地",
+          "town": "Hinterzarten"
+        }
+      },
+      "unitTypes": [
+        {
+          "id": "safari",
+          "pricePerNight": 10400,
+          "maxGuests": 4,
+          "image": "woud-2.webp",
+          "amenities": [
+            "double",
+            "shared-bath",
+            "water",
+            "terrace"
+          ],
+          "translations": {
+            "nl": {
+              "title": "Safaritent",
+              "description": "Een ingerichte tent met een vast tweepersoonsbed, twee extra slaapplaatsen en een overdekte zitplek."
+            },
+            "en": {
+              "title": "Safari tent",
+              "description": "A furnished tent with a fixed double bed, two extra beds and a covered seating area."
+            },
+            "fr": {
+              "title": "Tente safari",
+              "description": "Une tente aménagée avec un lit double fixe, deux couchages supplémentaires et un coin salon couvert."
+            },
+            "de": {
+              "title": "Safarizelt",
+              "description": "Ein eingerichtetes Zelt mit festem Doppelbett, zwei weiteren Schlafplätzen und überdachtem Sitzplatz."
+            },
+            "es": {
+              "title": "Tienda safari",
+              "description": "Una tienda equipada con cama doble fija, dos camas adicionales y zona de estar cubierta."
+            },
+            "ar": {
+              "title": "خيمة سفاري",
+              "description": "خيمة مفروشة بسرير مزدوج ثابت وسريرين إضافيين ومنطقة جلوس مغطاة."
+            },
+            "cs": {
+              "title": "Safari stan",
+              "description": "Vybavený stan s pevnou manželskou postelí, dvěma dalšími lůžky a krytým posezením."
+            },
+            "hr": {
+              "title": "Safari šator",
+              "description": "Namješten šator s fiksnim bračnim krevetom, dva dodatna ležaja i natkrivenim prostorom za sjedenje."
+            },
+            "it": {
+              "title": "Tenda safari",
+              "description": "Una tenda arredata con letto matrimoniale fisso, due letti aggiuntivi e una zona salotto coperta."
+            },
+            "ja": {
+              "title": "サファリテント",
+              "description": "固定式のダブルベッド、追加ベッド2台、屋根付きのシーティングエリアを備えた家具付きテントです。"
+            },
+            "pl": {
+              "title": "Namiot safari",
+              "description": "Umeblowany namiot ze stałym łóżkiem podwójnym, dwoma dodatkowymi łóżkami i zadaszoną częścią wypoczynkową."
+            },
+            "pt": {
+              "title": "Tenda de safari",
+              "description": "Uma tenda mobilada com cama de casal fixa, duas camas extra e uma zona de estar coberta."
+            },
+            "ro": {
+              "title": "Cort safari",
+              "description": "Un cort mobilat cu un pat dublu fix, două paturi suplimentare și o zonă de ședere acoperită."
+            },
+            "ru": {
+              "title": "Сафари-палатка",
+              "description": "Меблированная палатка со стационарной двуспальной кроватью, двумя дополнительными кроватями и крытой зоной отдыха."
+            },
+            "sv": {
+              "title": "Safaritält",
+              "description": "Ett möblerat tält med fast dubbelsäng, två extra sängar och en täckt sittplats."
+            },
+            "tr": {
+              "title": "Safari çadırı",
+              "description": "Sabit çift kişilik yatak, iki ek yatak ve üstü kapalı oturma alanı bulunan mobilyalı çadır."
+            },
+            "zh": {
+              "title": "野奢帐篷",
+              "description": "配备家具的帐篷，设有固定双人床、两张加床和带顶棚的休息区。"
+            }
+          }
+        },
+        {
+          "id": "camper",
+          "pricePerNight": 3600,
+          "maxGuests": 5,
+          "image": "woud-3.webp",
+          "amenities": [
+            "power",
+            "shared-bath",
+            "water"
+          ],
+          "translations": {
+            "nl": {
+              "title": "Camperplaats",
+              "description": "Een ruime staanplaats voor één camper, met stroomaansluiting en gedeeld sanitair."
+            },
+            "en": {
+              "title": "Campervan pitch",
+              "description": "A spacious pitch for one campervan, with an electrical hook-up and shared washrooms."
+            },
+            "fr": {
+              "title": "Emplacement camping-car",
+              "description": "Un grand emplacement pour un camping-car, avec branchement électrique et sanitaires partagés."
+            },
+            "de": {
+              "title": "Wohnmobilstellplatz",
+              "description": "Ein großzügiger Platz für ein Wohnmobil mit Stromanschluss und Gemeinschaftssanitär."
+            },
+            "es": {
+              "title": "Parcela para autocaravana",
+              "description": "Una parcela amplia para una autocaravana, con toma eléctrica y aseos compartidos."
+            },
+            "ar": {
+              "title": "مساحة لعربة تخييم",
+              "description": "مساحة واسعة لعربة تخييم واحدة، مع توصيل كهربائي ومرافق صحية مشتركة."
+            },
+            "cs": {
+              "title": "Místo pro obytný vůz",
+              "description": "Prostorná parcela pro jeden obytný vůz s elektrickou přípojkou a společnými umývárnami."
+            },
+            "hr": {
+              "title": "Mjesto za kamper",
+              "description": "Prostrano mjesto za jedan kamper s priključkom za struju i zajedničkim sanitarijama."
+            },
+            "it": {
+              "title": "Piazzola camper",
+              "description": "Una spaziosa piazzola per un camper, con allacciamento elettrico e servizi igienici condivisi."
+            },
+            "ja": {
+              "title": "キャンピングカー区画",
+              "description": "キャンピングカー1台用の広い区画です。電源接続と共用の衛生設備を利用できます。"
+            },
+            "pl": {
+              "title": "Miejsce dla kampera",
+              "description": "Przestronne miejsce dla jednego kampera, z przyłączem elektrycznym i wspólnymi sanitariatami."
+            },
+            "pt": {
+              "title": "Parcela para autocaravana",
+              "description": "Uma parcela espaçosa para uma autocaravana, com ligação elétrica e instalações sanitárias partilhadas."
+            },
+            "ro": {
+              "title": "Parcelă pentru autorulotă",
+              "description": "O parcelă spațioasă pentru o autorulotă, cu racord electric și grupuri sanitare comune."
+            },
+            "ru": {
+              "title": "Место для автодома",
+              "description": "Просторное место для одного автодома с подключением к электричеству и общими санитарными помещениями."
+            },
+            "sv": {
+              "title": "Husbilsplats",
+              "description": "En rymlig plats för en husbil, med elanslutning och gemensamma tvättrum."
+            },
+            "tr": {
+              "title": "Karavan yeri",
+              "description": "Bir karavan için elektrik bağlantısı ve ortak duş ve tuvaletleri bulunan geniş bir kamp parseli."
+            },
+            "zh": {
+              "title": "房车营位",
+              "description": "供一辆房车使用的宽敞营位，设有电源接口和共用卫生设施。"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "amenityLabels": {
+    "queen": {
+      "nl": "Queensize bed",
+      "en": "Queen bed",
+      "fr": "Grand lit double",
+      "de": "Breites Doppelbett",
+      "es": "Cama doble grande",
+      "ar": "سرير كوين",
+      "cs": "Široká manželská postel",
+      "hr": "Veliki bračni krevet",
+      "it": "Letto queen-size",
+      "ja": "クイーンベッド",
+      "pl": "Łóżko queen-size",
+      "pt": "Cama queen",
+      "ro": "Pat queen",
+      "ru": "Кровать queen-size",
+      "sv": "Queen size-säng",
+      "tr": "Queen yatak",
+      "zh": "大号双人床"
+    },
+    "king": {
+      "nl": "Kingsize bed",
+      "en": "King bed",
+      "fr": "Très grand lit double",
+      "de": "Besonders breites Doppelbett",
+      "es": "Cama doble extragrande",
+      "ar": "سرير كينغ",
+      "cs": "Velmi široká manželská postel",
+      "hr": "Vrlo veliki bračni krevet",
+      "it": "Letto king-size",
+      "ja": "キングベッド",
+      "pl": "Łóżko king-size",
+      "pt": "Cama king",
+      "ro": "Pat king",
+      "ru": "Кровать king-size",
+      "sv": "King size-säng",
+      "tr": "King yatak",
+      "zh": "特大号双人床"
+    },
+    "double": {
+      "nl": "Tweepersoonsbed",
+      "en": "Double bed",
+      "fr": "Lit double",
+      "de": "Doppelbett",
+      "es": "Cama doble",
+      "ar": "سرير مزدوج",
+      "cs": "Manželská postel",
+      "hr": "Bračni krevet",
+      "it": "Letto matrimoniale",
+      "ja": "ダブルベッド",
+      "pl": "Łóżko podwójne",
+      "pt": "Cama de casal",
+      "ro": "Pat dublu",
+      "ru": "Двуспальная кровать",
+      "sv": "Dubbelsäng",
+      "tr": "Çift kişilik yatak",
+      "zh": "双人床"
+    },
+    "wifi": {
+      "nl": "Wifi",
+      "en": "Wi-Fi",
+      "fr": "Wi-Fi",
+      "de": "WLAN",
+      "es": "Wifi",
+      "ar": "واي فاي",
+      "cs": "Wi-Fi",
+      "hr": "Wi-Fi",
+      "it": "Wi-Fi",
+      "ja": "Wi-Fi",
+      "pl": "Wi-Fi",
+      "pt": "Wi-Fi",
+      "ro": "Wi-Fi",
+      "ru": "Wi-Fi",
+      "sv": "Wi-Fi",
+      "tr": "Wi-Fi",
+      "zh": "无线网络"
+    },
+    "ensuite": {
+      "nl": "Eigen badkamer",
+      "en": "Private bathroom",
+      "fr": "Salle de bains privée",
+      "de": "Eigenes Bad",
+      "es": "Baño privado",
+      "ar": "حمام خاص",
+      "cs": "Vlastní koupelna",
+      "hr": "Vlastita kupaonica",
+      "it": "Bagno privato",
+      "ja": "専用バスルーム",
+      "pl": "Prywatna łazienka",
+      "pt": "Casa de banho privada",
+      "ro": "Baie privată",
+      "ru": "Собственная ванная комната",
+      "sv": "Eget badrum",
+      "tr": "Özel banyo",
+      "zh": "私人浴室"
+    },
+    "desk": {
+      "nl": "Schrijftafel",
+      "en": "Desk",
+      "fr": "Bureau",
+      "de": "Schreibtisch",
+      "es": "Escritorio",
+      "ar": "مكتب",
+      "cs": "Psací stůl",
+      "hr": "Radni stol",
+      "it": "Scrivania",
+      "ja": "デスク",
+      "pl": "Biurko",
+      "pt": "Secretária",
+      "ro": "Birou",
+      "ru": "Письменный стол",
+      "sv": "Skrivbord",
+      "tr": "Çalışma masası",
+      "zh": "书桌"
+    },
+    "lounge": {
+      "nl": "Zithoek",
+      "en": "Seating area",
+      "fr": "Coin salon",
+      "de": "Sitzecke",
+      "es": "Zona de estar",
+      "ar": "منطقة جلوس",
+      "cs": "Posezení",
+      "hr": "Prostor za sjedenje",
+      "it": "Zona salotto",
+      "ja": "シーティングエリア",
+      "pl": "Część wypoczynkowa",
+      "pt": "Zona de estar",
+      "ro": "Zonă de ședere",
+      "ru": "Зона отдыха",
+      "sv": "Sittgrupp",
+      "tr": "Oturma alanı",
+      "zh": "休息区"
+    },
+    "garden": {
+      "nl": "Tuin",
+      "en": "Garden",
+      "fr": "Jardin",
+      "de": "Garten",
+      "es": "Jardín",
+      "ar": "حديقة",
+      "cs": "Zahrada",
+      "hr": "Vrt",
+      "it": "Giardino",
+      "ja": "庭",
+      "pl": "Ogród",
+      "pt": "Jardim",
+      "ro": "Grădină",
+      "ru": "Сад",
+      "sv": "Trädgård",
+      "tr": "Bahçe",
+      "zh": "花园"
+    },
+    "breakfast": {
+      "nl": "Ontbijt",
+      "en": "Breakfast",
+      "fr": "Petit-déjeuner",
+      "de": "Frühstück",
+      "es": "Desayuno",
+      "ar": "إفطار",
+      "cs": "Snídaně",
+      "hr": "Doručak",
+      "it": "Colazione",
+      "ja": "朝食",
+      "pl": "Śniadanie",
+      "pt": "Pequeno-almoço",
+      "ro": "Mic dejun",
+      "ru": "Завтрак",
+      "sv": "Frukost",
+      "tr": "Kahvaltı",
+      "zh": "早餐"
+    },
+    "kitchen": {
+      "nl": "Eigen keuken",
+      "en": "Private kitchen",
+      "fr": "Cuisine privée",
+      "de": "Eigene Küche",
+      "es": "Cocina privada",
+      "ar": "مطبخ خاص",
+      "cs": "Vlastní kuchyně",
+      "hr": "Vlastita kuhinja",
+      "it": "Cucina privata",
+      "ja": "専用キッチン",
+      "pl": "Prywatna kuchnia",
+      "pt": "Cozinha privada",
+      "ro": "Bucătărie proprie",
+      "ru": "Собственная кухня",
+      "sv": "Eget kök",
+      "tr": "Özel mutfak",
+      "zh": "私人厨房"
+    },
+    "terrace": {
+      "nl": "Terras",
+      "en": "Terrace",
+      "fr": "Terrasse",
+      "de": "Terrasse",
+      "es": "Terraza",
+      "ar": "شرفة",
+      "cs": "Terasa",
+      "hr": "Terasa",
+      "it": "Terrazza",
+      "ja": "テラス",
+      "pl": "Taras",
+      "pt": "Terraço",
+      "ro": "Terasă",
+      "ru": "Терраса",
+      "sv": "Terrass",
+      "tr": "Teras",
+      "zh": "露台"
+    },
+    "pool": {
+      "nl": "Gemeenschappelijk zwembad",
+      "en": "Shared pool",
+      "fr": "Piscine commune",
+      "de": "Gemeinschaftspool",
+      "es": "Piscina compartida",
+      "ar": "مسبح مشترك",
+      "cs": "Společný bazén",
+      "hr": "Zajednički bazen",
+      "it": "Piscina condivisa",
+      "ja": "共用プール",
+      "pl": "Wspólny basen",
+      "pt": "Piscina partilhada",
+      "ro": "Piscină comună",
+      "ru": "Общий бассейн",
+      "sv": "Gemensam pool",
+      "tr": "Ortak havuz",
+      "zh": "共用泳池"
+    },
+    "playground": {
+      "nl": "Speelplek",
+      "en": "Play area",
+      "fr": "Aire de jeux",
+      "de": "Spielplatz",
+      "es": "Zona de juegos",
+      "ar": "منطقة لعب",
+      "cs": "Dětské hřiště",
+      "hr": "Igralište",
+      "it": "Area giochi",
+      "ja": "遊び場",
+      "pl": "Plac zabaw",
+      "pt": "Zona de recreio",
+      "ro": "Zonă de joacă",
+      "ru": "Игровая площадка",
+      "sv": "Lekplats",
+      "tr": "Oyun alanı",
+      "zh": "游乐区"
+    },
+    "shared-bath": {
+      "nl": "Gedeeld sanitair",
+      "en": "Shared washrooms",
+      "fr": "Sanitaires partagés",
+      "de": "Gemeinschaftssanitär",
+      "es": "Aseos compartidos",
+      "ar": "مرافق صحية مشتركة",
+      "cs": "Společné umývárny",
+      "hr": "Zajedničke sanitarije",
+      "it": "Servizi igienici condivisi",
+      "ja": "共用の衛生設備",
+      "pl": "Wspólne sanitariaty",
+      "pt": "Instalações sanitárias partilhadas",
+      "ro": "Grupuri sanitare comune",
+      "ru": "Общие санитарные помещения",
+      "sv": "Gemensamma tvättrum",
+      "tr": "Ortak duş ve tuvaletler",
+      "zh": "共用卫生设施"
+    },
+    "water": {
+      "nl": "Drinkwaterpunt",
+      "en": "Drinking water point",
+      "fr": "Point d’eau potable",
+      "de": "Trinkwasserstelle",
+      "es": "Punto de agua potable",
+      "ar": "نقطة مياه للشرب",
+      "cs": "Místo s pitnou vodou",
+      "hr": "Mjesto za pitku vodu",
+      "it": "Punto di acqua potabile",
+      "ja": "飲料水の給水所",
+      "pl": "Punkt wody pitnej",
+      "pt": "Ponto de água potável",
+      "ro": "Punct de apă potabilă",
+      "ru": "Пункт питьевой воды",
+      "sv": "Dricksvattenställe",
+      "tr": "İçme suyu noktası",
+      "zh": "饮用水取水点"
+    },
+    "power": {
+      "nl": "Stroomaansluiting",
+      "en": "Electrical hook-up",
+      "fr": "Branchement électrique",
+      "de": "Stromanschluss",
+      "es": "Toma eléctrica",
+      "ar": "توصيل كهربائي",
+      "cs": "Elektrická přípojka",
+      "hr": "Priključak za struju",
+      "it": "Allacciamento elettrico",
+      "ja": "電源接続",
+      "pl": "Przyłącze elektryczne",
+      "pt": "Ligação elétrica",
+      "ro": "Racord electric",
+      "ru": "Подключение к электричеству",
+      "sv": "Elanslutning",
+      "tr": "Elektrik bağlantısı",
+      "zh": "电源接口"
+    }
+  }
+}

@@ -1,0 +1,1023 @@
+{
+  "author": "Zeplanix",
+  "templates": {
+    "visit_received": {
+      "flow": "viewing",
+      "translations": {
+        "nl": {
+          "subject": "Je bezoekaanvraag voor {property} is ontvangen",
+          "body": "Hoi {name},\n\nWe hebben je bezoekaanvraag voor {property} ontvangen. We nemen contact met je op om een moment af te spreken.\n\nGroet,\n{office}"
+        },
+        "en": {
+          "subject": "We received your viewing request for {property}",
+          "body": "Hello {name},\n\nWe’ve received your request to view {property}. We’ll contact you to arrange a time.\n\nKind regards,\n{office}"
+        },
+        "fr": {
+          "subject": "Votre demande de visite pour {property} a bien été reçue",
+          "body": "Bonjour {name},\n\nNous avons reçu votre demande de visite pour {property}. Nous vous contacterons pour convenir d’un créneau.\n\nBien cordialement,\n{office}"
+        },
+        "de": {
+          "subject": "Ihre Besichtigungsanfrage für {property} ist eingegangen",
+          "body": "Guten Tag {name},\n\nWir haben Ihre Besichtigungsanfrage für {property} erhalten. Wir melden uns bei Ihnen, um einen Termin zu vereinbaren.\n\nFreundliche Grüße\n{office}"
+        },
+        "es": {
+          "subject": "Hemos recibido tu solicitud de visita para {property}",
+          "body": "Hola, {name}:\n\nHemos recibido tu solicitud para visitar {property}. Nos pondremos en contacto contigo para acordar un horario.\n\nUn saludo,\n{office}"
+        },
+        "it": {
+          "subject": "Abbiamo ricevuto la tua richiesta di visita per {property}",
+          "body": "Ciao {name},\n\nAbbiamo ricevuto la tua richiesta di visita per {property}. Ti contatteremo per concordare un orario.\n\nUn saluto,\n{office}"
+        },
+        "pl": {
+          "subject": "Potwierdzenie zgłoszenia dotyczącego nieruchomości {property}",
+          "body": "Dzień dobry, {name},\n\notrzymaliśmy zgłoszenie dotyczące oglądania nieruchomości {property}. Skontaktujemy się, aby ustalić termin.\n\nPozdrawiamy\n{office}"
+        },
+        "pt": {
+          "subject": "Recebemos o pedido de visita a {property}",
+          "body": "Olá {name}, recebemos o pedido de visita a {property}. Entraremos em contacto para combinar uma hora. Cumprimentos, {office}"
+        },
+        "cs": {
+          "subject": "Přijali jsme žádost o prohlídku {property}",
+          "body": "Dobrý den, {name}, přijali jsme žádost o prohlídku {property}. Ozveme se a domluvíme termín. S pozdravem {office}"
+        },
+        "ro": {
+          "subject": "Am primit cererea de vizionare pentru {property}",
+          "body": "Bună ziua, {name}, am primit cererea de vizionare pentru {property}. Vă vom contacta pentru a stabili ora. Cu stimă, {office}"
+        },
+        "tr": {
+          "subject": "{property} için ziyaret talebinizi aldık",
+          "body": "Merhaba {name}, {property} için ziyaret talebinizi aldık. Zamanı belirlemek için sizinle iletişime geçeceğiz. Saygılarımızla, {office}"
+        },
+        "ru": {
+          "subject": "Заявка на просмотр {property} получена",
+          "body": "Здравствуйте, {name}! Мы получили заявку на просмотр {property}. Свяжемся с вами, чтобы согласовать время. С уважением, {office}"
+        },
+        "hr": {
+          "subject": "Primili smo zahtjev za razgledavanje {property}",
+          "body": "Pozdrav {name}, primili smo zahtjev za razgledavanje {property}. Javit ćemo vam se radi dogovora o terminu. Srdačan pozdrav, {office}"
+        },
+        "sv": {
+          "subject": "Vi har fått din visningsförfrågan för {property}",
+          "body": "Hej {name}, vi har fått din förfrågan om att se {property}. Vi kontaktar dig för att bestämma en tid. Vänliga hälsningar, {office}"
+        },
+        "ar": {
+          "subject": "تلقينا طلب معاينة {property}",
+          "body": "مرحبًا {name}، تلقينا طلبك لمعاينة {property}. سنتواصل معك لتحديد موعد. مع التحية، {office}"
+        },
+        "zh": {
+          "subject": "已收到您对{property}的看房申请",
+          "body": "您好，{name}，我们已收到您对{property}的看房申请。我们会联系您安排时间。此致，{office}"
+        },
+        "ja": {
+          "subject": "{property}の内覧申込を受け付けました",
+          "body": "{name}様、{property}の内覧申込を受け付けました。日時の調整のため、担当者よりご連絡いたします。{office}"
+        }
+      },
+      "placeholders": [
+        "name",
+        "office",
+        "property"
+      ]
+    },
+    "visit_office": {
+      "flow": "viewing",
+      "translations": {
+        "nl": {
+          "subject": "Nieuwe bezoekaanvraag voor {property}",
+          "body": "Hoi team van {office},\n\nEr is een nieuwe bezoekaanvraag van {name} voor {property}. Open de aanvraag in Estate om de gegevens te bekijken en een moment af te spreken.\n\n{request_url}"
+        },
+        "en": {
+          "subject": "New viewing request for {property}",
+          "body": "Hello {office} team,\n\n{name} has asked to view {property}. Open the request in Estate to review the details and arrange a time.\n\n{request_url}"
+        },
+        "fr": {
+          "subject": "Nouvelle demande de visite pour {property}",
+          "body": "Bonjour l’équipe de {office},\n\n{name} souhaite visiter {property}. Consultez la demande dans Estate pour voir les informations et convenir d’un créneau.\n\n{request_url}"
+        },
+        "de": {
+          "subject": "Neue Besichtigungsanfrage für {property}",
+          "body": "Guten Tag an das Team von {office},\n\nfür {property} liegt eine Besichtigungsanfrage von {name} vor. Öffnen Sie die Anfrage in Estate, um die Angaben zu prüfen und einen Termin zu vereinbaren.\n\n{request_url}"
+        },
+        "es": {
+          "subject": "Nueva solicitud de visita para {property}",
+          "body": "Hola, equipo de {office}:\n\n{name} ha solicitado visitar {property}. Abre la solicitud en Estate para consultar los datos y acordar un horario.\n\n{request_url}"
+        },
+        "it": {
+          "subject": "Nuova richiesta di visita per {property}",
+          "body": "Ciao, team di {office},\n\n{name} ha chiesto di visitare {property}. Apri la richiesta in Estate per controllare i dati e concordare un orario.\n\n{request_url}"
+        },
+        "pl": {
+          "subject": "Nowe zgłoszenie dotyczące oglądania nieruchomości {property}",
+          "body": "Dzień dobry, zespole {office},\n\nwpłynęło zgłoszenie dotyczące oglądania nieruchomości {property}. Osoba zgłaszająca: {name}. Szczegóły i dane kontaktowe są dostępne w Estate.\n\n{request_url}"
+        },
+        "pt": {
+          "subject": "Novo pedido de visita a {property}",
+          "body": "Equipa {office}: {name} pediu uma visita a {property}. Consulte os detalhes e combine uma hora: {request_url}"
+        },
+        "cs": {
+          "subject": "Nová žádost o prohlídku {property}",
+          "body": "Týme {office}, {name} žádá o prohlídku {property}. Zkontrolujte údaje a domluvte termín: {request_url}"
+        },
+        "ro": {
+          "subject": "Cerere nouă de vizionare pentru {property}",
+          "body": "Echipa {office}: {name} dorește să vizioneze {property}. Consultați detaliile și stabiliți ora: {request_url}"
+        },
+        "tr": {
+          "subject": "{property} için yeni ziyaret talebi",
+          "body": "{office} ekibi, {name}, {property} için ziyaret talep etti. Ayrıntıları inceleyip zamanı belirleyin: {request_url}"
+        },
+        "ru": {
+          "subject": "Новая заявка на просмотр {property}",
+          "body": "Команда {office}, {name} хочет посмотреть {property}. Проверьте данные и согласуйте время: {request_url}"
+        },
+        "hr": {
+          "subject": "Novi zahtjev za razgledavanje {property}",
+          "body": "Timu {office}: {name} želi razgledati {property}. Provjerite podatke i dogovorite termin: {request_url}"
+        },
+        "sv": {
+          "subject": "Ny visningsförfrågan för {property}",
+          "body": "Team {office}, {name} vill se {property}. Läs uppgifterna och bestäm en tid: {request_url}"
+        },
+        "ar": {
+          "subject": "طلب معاينة جديد للعقار {property}",
+          "body": "فريق {office}، طلب {name} معاينة {property}. راجعوا التفاصيل وحددوا الموعد: {request_url}"
+        },
+        "zh": {
+          "subject": "{property}有新的看房申请",
+          "body": "{office}团队：{name}申请参观{property}。请查看详情并安排时间：{request_url}"
+        },
+        "ja": {
+          "subject": "{property}の新しい内覧申込",
+          "body": "{office}担当者様、{name}様が{property}の内覧を希望しています。詳細を確認して日時をご調整ください：{request_url}"
+        }
+      },
+      "placeholders": [
+        "name",
+        "office",
+        "property",
+        "request_url"
+      ]
+    },
+    "booking_confirmed": {
+      "flow": "booking",
+      "translations": {
+        "nl": {
+          "subject": "Je boeking bij {property} is bevestigd",
+          "body": "Hoi {name},\n\nJe verblijf bij {property} is bevestigd. Aankomst: {arrival_date}. Vertrek: {departure_date}. Je boekingsnummer is {booking_reference}.\n\nTot binnenkort,\n{office}"
+        },
+        "en": {
+          "subject": "Your booking at {property} is confirmed",
+          "body": "Hello {name},\n\nYour stay at {property} is confirmed. Check-in: {arrival_date}. Check-out: {departure_date}. Your booking reference is {booking_reference}.\n\nSee you soon,\n{office}"
+        },
+        "fr": {
+          "subject": "Votre réservation chez {property} est confirmée",
+          "body": "Bonjour {name},\n\nVotre séjour chez {property} est confirmé. Arrivée : {arrival_date}. Départ : {departure_date}. Votre référence est {booking_reference}.\n\nÀ bientôt,\n{office}"
+        },
+        "de": {
+          "subject": "Ihre Buchung bei {property} ist bestätigt",
+          "body": "Guten Tag {name},\n\nIhr Aufenthalt bei {property} ist bestätigt. Anreise: {arrival_date}. Abreise: {departure_date}. Ihre Buchungsnummer lautet {booking_reference}.\n\nBis bald\n{office}"
+        },
+        "es": {
+          "subject": "Tu reserva en {property} está confirmada",
+          "body": "Hola, {name}:\n\nTu estancia en {property} está confirmada. Llegada: {arrival_date}. Salida: {departure_date}. Tu referencia es {booking_reference}.\n\nHasta pronto,\n{office}"
+        },
+        "it": {
+          "subject": "La tua prenotazione presso {property} è confermata",
+          "body": "Ciao {name},\n\nil tuo soggiorno presso {property} è confermato. Arrivo: {arrival_date}. Partenza: {departure_date}. Il codice di prenotazione è {booking_reference}.\n\nA presto,\n{office}"
+        },
+        "pl": {
+          "subject": "Rezerwacja w obiekcie {property} jest potwierdzona",
+          "body": "Dzień dobry, {name},\n\npobyt w obiekcie {property} jest potwierdzony. Przyjazd: {arrival_date}. Wyjazd: {departure_date}. Numer rezerwacji: {booking_reference}.\n\nDo zobaczenia\n{office}"
+        },
+        "pt": {
+          "subject": "Reserva em {property} confirmada",
+          "body": "Olá {name}, a estadia em {property} está confirmada. Entrada: {arrival_date}. Saída: {departure_date}. Referência: {booking_reference}. Até breve, {office}"
+        },
+        "cs": {
+          "subject": "Rezervace v {property} je potvrzena",
+          "body": "Dobrý den, {name}, pobyt v {property} je potvrzen. Příjezd: {arrival_date}. Odjezd: {departure_date}. Číslo rezervace: {booking_reference}. Na shledanou, {office}"
+        },
+        "ro": {
+          "subject": "Rezervarea la {property} este confirmată",
+          "body": "Bună ziua, {name}, sejurul la {property} este confirmat. Sosire: {arrival_date}. Plecare: {departure_date}. Referință: {booking_reference}. Pe curând, {office}"
+        },
+        "tr": {
+          "subject": "{property} rezervasyonunuz onaylandı",
+          "body": "Merhaba {name}, {property} konaklamanız onaylandı. Giriş: {arrival_date}. Çıkış: {departure_date}. Rezervasyon numarası: {booking_reference}. Görüşmek üzere, {office}"
+        },
+        "ru": {
+          "subject": "Бронирование в {property} подтверждено",
+          "body": "Здравствуйте, {name}! Проживание в {property} подтверждено. Заезд: {arrival_date}. Выезд: {departure_date}. Номер бронирования: {booking_reference}. До встречи, {office}"
+        },
+        "hr": {
+          "subject": "Rezervacija u objektu {property} je potvrđena",
+          "body": "Pozdrav {name}, boravak u objektu {property} je potvrđen. Dolazak: {arrival_date}. Odlazak: {departure_date}. Broj rezervacije: {booking_reference}. Vidimo se uskoro, {office}"
+        },
+        "sv": {
+          "subject": "Din bokning på {property} är bekräftad",
+          "body": "Hej {name}, din vistelse på {property} är bekräftad. Incheckning: {arrival_date}. Utcheckning: {departure_date}. Bokningsnummer: {booking_reference}. Vi ses snart, {office}"
+        },
+        "ar": {
+          "subject": "تم تأكيد حجزك في {property}",
+          "body": "مرحبًا {name}، تم تأكيد إقامتك في {property}. الوصول: {arrival_date}. المغادرة: {departure_date}. رقم الحجز: {booking_reference}. نراك قريبًا، {office}"
+        },
+        "zh": {
+          "subject": "您在{property}的预订已确认",
+          "body": "您好，{name}，您在{property}的住宿已确认。入住：{arrival_date}。退房：{departure_date}。预订编号：{booking_reference}。期待您的到来，{office}"
+        },
+        "ja": {
+          "subject": "{property}の予約が確定しました",
+          "body": "{name}様、{property}の宿泊予約が確定しました。チェックイン：{arrival_date}。チェックアウト：{departure_date}。予約番号：{booking_reference}。お待ちしております。{office}"
+        }
+      },
+      "placeholders": [
+        "arrival_date",
+        "booking_reference",
+        "departure_date",
+        "name",
+        "office",
+        "property"
+      ]
+    },
+    "payment_received": {
+      "flow": "booking",
+      "translations": {
+        "nl": {
+          "subject": "Betaling ontvangen voor {property}",
+          "body": "Hoi {name},\n\nWe hebben je betaling van {amount} voor {property} ontvangen. Je boekingsnummer is {booking_reference}.\n\nDank je wel,\n{office}"
+        },
+        "en": {
+          "subject": "Payment received for {property}",
+          "body": "Hello {name},\n\nWe’ve received your payment of {amount} for {property}. Your booking reference is {booking_reference}.\n\nThank you,\n{office}"
+        },
+        "fr": {
+          "subject": "Paiement reçu pour {property}",
+          "body": "Bonjour {name},\n\nNous avons reçu votre paiement de {amount} pour {property}. Votre référence est {booking_reference}.\n\nMerci,\n{office}"
+        },
+        "de": {
+          "subject": "Zahlung für {property} eingegangen",
+          "body": "Guten Tag {name},\n\nIhre Zahlung über {amount} für {property} ist eingegangen. Ihre Buchungsnummer lautet {booking_reference}.\n\nVielen Dank\n{office}"
+        },
+        "es": {
+          "subject": "Pago recibido para {property}",
+          "body": "Hola, {name}:\n\nHemos recibido tu pago de {amount} para {property}. Tu referencia es {booking_reference}.\n\nGracias,\n{office}"
+        },
+        "it": {
+          "subject": "Pagamento ricevuto per {property}",
+          "body": "Ciao {name},\n\nabbiamo ricevuto il tuo pagamento di {amount} per {property}. Il codice di prenotazione è {booking_reference}.\n\nGrazie,\n{office}"
+        },
+        "pl": {
+          "subject": "Potwierdzenie płatności za pobyt w obiekcie {property}",
+          "body": "Dzień dobry, {name},\n\notrzymaliśmy płatność w wysokości {amount} za pobyt w obiekcie {property}. Numer rezerwacji: {booking_reference}.\n\nDziękujemy\n{office}"
+        },
+        "pt": {
+          "subject": "Pagamento recebido para {property}",
+          "body": "Olá {name}, recebemos o pagamento de {amount} para {property}. Referência: {booking_reference}. Obrigado, {office}"
+        },
+        "cs": {
+          "subject": "Platba za {property} přijata",
+          "body": "Dobrý den, {name}, přijali jsme platbu {amount} za {property}. Číslo rezervace: {booking_reference}. Děkujeme, {office}"
+        },
+        "ro": {
+          "subject": "Plată primită pentru {property}",
+          "body": "Bună ziua, {name}, am primit plata de {amount} pentru {property}. Referință: {booking_reference}. Vă mulțumim, {office}"
+        },
+        "tr": {
+          "subject": "{property} için ödeme alındı",
+          "body": "Merhaba {name}, {property} için {amount} ödemenizi aldık. Rezervasyon numarası: {booking_reference}. Teşekkürler, {office}"
+        },
+        "ru": {
+          "subject": "Оплата за {property} получена",
+          "body": "Здравствуйте, {name}! Мы получили оплату {amount} за {property}. Номер бронирования: {booking_reference}. Спасибо, {office}"
+        },
+        "hr": {
+          "subject": "Primljena uplata za {property}",
+          "body": "Pozdrav {name}, primili smo uplatu od {amount} za {property}. Broj rezervacije: {booking_reference}. Hvala, {office}"
+        },
+        "sv": {
+          "subject": "Betalning mottagen för {property}",
+          "body": "Hej {name}, vi har fått din betalning på {amount} för {property}. Bokningsnummer: {booking_reference}. Tack, {office}"
+        },
+        "ar": {
+          "subject": "تم استلام دفعتك للإقامة في {property}",
+          "body": "مرحبًا {name}، استلمنا دفعتك بقيمة {amount} للإقامة في {property}. رقم الحجز: {booking_reference}. شكرًا لك، {office}"
+        },
+        "zh": {
+          "subject": "已收到{property}的付款",
+          "body": "您好，{name}，我们已收到您为{property}支付的{amount}。预订编号：{booking_reference}。谢谢，{office}"
+        },
+        "ja": {
+          "subject": "{property}のお支払いを確認しました",
+          "body": "{name}様、{property}の代金{amount}のお支払いを確認しました。予約番号：{booking_reference}。ありがとうございます。{office}"
+        }
+      },
+      "placeholders": [
+        "amount",
+        "booking_reference",
+        "name",
+        "office",
+        "property"
+      ]
+    },
+    "arrival_reminder": {
+      "flow": "booking",
+      "translations": {
+        "nl": {
+          "subject": "Over drie dagen zien we je bij {property}",
+          "body": "Hoi {name},\n\nJe verblijf bij {property} begint op {date}. Inchecken kan vanaf {check_in_time}. Je boekingsnummer is {booking_reference}. Laat het ons weten als je vragen hebt over je aankomst.\n\nTot snel,\n{office}"
+        },
+        "en": {
+          "subject": "See you in three days at {property}",
+          "body": "Hello {name},\n\nYour stay at {property} begins on {date}. Check-in opens at {check_in_time}. Your booking reference is {booking_reference}. Let us know if you have any questions about arriving.\n\nSee you soon,\n{office}"
+        },
+        "fr": {
+          "subject": "À dans trois jours chez {property}",
+          "body": "Bonjour {name},\n\nVotre séjour chez {property} commence le {date}. Vous pouvez arriver à partir de {check_in_time}. Votre référence est {booking_reference}. Écrivez-nous si vous avez une question sur votre arrivée.\n\nÀ très bientôt,\n{office}"
+        },
+        "de": {
+          "subject": "In drei Tagen beginnt Ihr Aufenthalt bei {property}",
+          "body": "Guten Tag {name},\n\nIhr Aufenthalt bei {property} beginnt am {date}. Der Check-in ist ab {check_in_time} möglich. Ihre Buchungsnummer lautet {booking_reference}. Bei Fragen zur Anreise melden Sie sich gerne bei uns.\n\nBis bald\n{office}"
+        },
+        "es": {
+          "subject": "Nos vemos en tres días en {property}",
+          "body": "Hola, {name}:\n\nTu estancia en {property} empieza el {date}. Puedes registrarte a partir de las {check_in_time}. Tu referencia es {booking_reference}. Escríbenos si tienes alguna pregunta sobre la llegada.\n\nHasta pronto,\n{office}"
+        },
+        "it": {
+          "subject": "Ci vediamo tra tre giorni presso {property}",
+          "body": "Ciao {name},\n\nil tuo soggiorno presso {property} inizia il {date}. Puoi arrivare dalle {check_in_time}. Il codice di prenotazione è {booking_reference}. Scrivici se hai domande sull’arrivo.\n\nA presto,\n{office}"
+        },
+        "pl": {
+          "subject": "Za trzy dni zaczyna się pobyt w obiekcie {property}",
+          "body": "Dzień dobry, {name},\n\npobyt w obiekcie {property} zaczyna się {date}. Zameldowanie jest możliwe od {check_in_time}. Numer rezerwacji: {booking_reference}. W razie pytań dotyczących przyjazdu zapraszamy do kontaktu.\n\nDo zobaczenia\n{office}"
+        },
+        "pt": {
+          "subject": "Até daqui a três dias em {property}",
+          "body": "Olá {name}, a estadia em {property} começa em {date}. Entrada a partir das {check_in_time}. Referência: {booking_reference}. Contacte-nos se tiver dúvidas. Até breve, {office}"
+        },
+        "cs": {
+          "subject": "Za tři dny v {property}",
+          "body": "Dobrý den, {name}, pobyt v {property} začíná {date}. Přihlášení od {check_in_time}. Číslo rezervace: {booking_reference}. S dotazy k příjezdu se na nás obraťte. Na shledanou, {office}"
+        },
+        "ro": {
+          "subject": "Ne vedem peste trei zile la {property}",
+          "body": "Bună ziua, {name}, sejurul la {property} începe la {date}. Check-in de la {check_in_time}. Referință: {booking_reference}. Contactați-ne dacă aveți întrebări despre sosire. Pe curând, {office}"
+        },
+        "tr": {
+          "subject": "Üç gün sonra {property} tesisinde görüşmek üzere",
+          "body": "Merhaba {name}, {property} konaklamanız {date} tarihinde başlıyor. Giriş saati: {check_in_time}. Rezervasyon numarası: {booking_reference}. Varışla ilgili sorularınız için bize ulaşın. Görüşmek üzere, {office}"
+        },
+        "ru": {
+          "subject": "До встречи через три дня в {property}",
+          "body": "Здравствуйте, {name}! Проживание в {property} начинается {date}. Заселение с {check_in_time}. Номер бронирования: {booking_reference}. Свяжитесь с нами, если есть вопросы о заезде. До встречи, {office}"
+        },
+        "hr": {
+          "subject": "Vidimo se za tri dana u objektu {property}",
+          "body": "Pozdrav {name}, boravak u objektu {property} počinje {date}. Prijava od {check_in_time}. Broj rezervacije: {booking_reference}. Javite nam se s pitanjima o dolasku. Vidimo se uskoro, {office}"
+        },
+        "sv": {
+          "subject": "Vi ses om tre dagar på {property}",
+          "body": "Hej {name}, din vistelse på {property} börjar {date}. Incheckning från {check_in_time}. Bokningsnummer: {booking_reference}. Hör av dig om du har frågor om ankomsten. Vi ses snart, {office}"
+        },
+        "ar": {
+          "subject": "نراك بعد ثلاثة أيام في {property}",
+          "body": "مرحبًا {name}، تبدأ إقامتك في {property} بتاريخ {date}. تسجيل الوصول من الساعة {check_in_time}. رقم الحجز: {booking_reference}. تواصل معنا لأي سؤال عن الوصول. نراك قريبًا، {office}"
+        },
+        "zh": {
+          "subject": "三天后在{property}见",
+          "body": "您好，{name}，您在{property}的住宿将于{date}开始。入住时间从{check_in_time}起。预订编号：{booking_reference}。如有抵达相关问题，请联系我们。期待您的到来，{office}"
+        },
+        "ja": {
+          "subject": "{property}でのご滞在まであと3日です",
+          "body": "{name}様、{property}でのご滞在は{date}からです。チェックインは{check_in_time}からとなります。予約番号：{booking_reference}。到着についてご不明な点はご連絡ください。お待ちしております。{office}"
+        }
+      },
+      "placeholders": [
+        "booking_reference",
+        "check_in_time",
+        "date",
+        "name",
+        "office",
+        "property"
+      ]
+    },
+    "booking_cancelled": {
+      "flow": "booking",
+      "translations": {
+        "nl": {
+          "subject": "Je boeking bij {property} is geannuleerd",
+          "body": "Hoi {name},\n\nJe boeking bij {property} met nummer {booking_reference} en aankomst op {date} is geannuleerd. Heb je een vraag over de afhandeling? Reageer gerust op deze e-mail.\n\nGroet,\n{office}"
+        },
+        "en": {
+          "subject": "Your booking at {property} has been cancelled",
+          "body": "Hello {name},\n\nYour booking at {property}, reference {booking_reference}, for arrival on {date} has been cancelled. Reply to this email if you have any questions.\n\nKind regards,\n{office}"
+        },
+        "fr": {
+          "subject": "Votre réservation chez {property} a été annulée",
+          "body": "Bonjour {name},\n\nVotre réservation chez {property}, référence {booking_reference}, avec une arrivée prévue le {date}, a été annulée. Vous pouvez répondre à cet e-mail si vous avez des questions.\n\nBien cordialement,\n{office}"
+        },
+        "de": {
+          "subject": "Ihre Buchung bei {property} wurde storniert",
+          "body": "Guten Tag {name},\n\nIhre Buchung bei {property} mit der Nummer {booking_reference} und Anreise am {date} wurde storniert. Bei Fragen können Sie gerne auf diese E-Mail antworten.\n\nFreundliche Grüße\n{office}"
+        },
+        "es": {
+          "subject": "Tu reserva en {property} se ha cancelado",
+          "body": "Hola, {name}:\n\nTu reserva en {property}, con referencia {booking_reference} y llegada el {date}, se ha cancelado. Puedes responder a este correo si tienes alguna pregunta.\n\nUn saludo,\n{office}"
+        },
+        "it": {
+          "subject": "La tua prenotazione presso {property} è stata annullata",
+          "body": "Ciao {name},\n\nla tua prenotazione presso {property}, codice {booking_reference}, con arrivo il {date}, è stata annullata. Se hai domande, rispondi pure a questa e-mail.\n\nUn saluto,\n{office}"
+        },
+        "pl": {
+          "subject": "Rezerwacja w obiekcie {property} została anulowana",
+          "body": "Dzień dobry, {name},\n\nrezerwacja w obiekcie {property} o numerze {booking_reference}, z przyjazdem zaplanowanym na {date}, została anulowana. W razie pytań można odpowiedzieć na tę wiadomość.\n\nPozdrawiamy\n{office}"
+        },
+        "pt": {
+          "subject": "Reserva em {property} cancelada",
+          "body": "Olá {name}, a reserva em {property}, referência {booking_reference}, com chegada em {date}, foi cancelada. Responda a este email se tiver dúvidas. Cumprimentos, {office}"
+        },
+        "cs": {
+          "subject": "Rezervace v {property} byla zrušena",
+          "body": "Dobrý den, {name}, rezervace v {property}, číslo {booking_reference}, s příjezdem {date} byla zrušena. S dotazy odpovězte na tento email. S pozdravem {office}"
+        },
+        "ro": {
+          "subject": "Rezervarea la {property} a fost anulată",
+          "body": "Bună ziua, {name}, rezervarea la {property}, referința {booking_reference}, cu sosire la {date}, a fost anulată. Răspundeți la acest email dacă aveți întrebări. Cu stimă, {office}"
+        },
+        "tr": {
+          "subject": "{property} rezervasyonunuz iptal edildi",
+          "body": "Merhaba {name}, {date} giriş tarihli, {booking_reference} numaralı {property} rezervasyonunuz iptal edildi. Sorularınız varsa bu e-postayı yanıtlayın. Saygılarımızla, {office}"
+        },
+        "ru": {
+          "subject": "Бронирование в {property} отменено",
+          "body": "Здравствуйте, {name}! Бронирование в {property}, номер {booking_reference}, с заездом {date} отменено. Если есть вопросы, ответьте на это письмо. С уважением, {office}"
+        },
+        "hr": {
+          "subject": "Rezervacija u objektu {property} je otkazana",
+          "body": "Pozdrav {name}, rezervacija u objektu {property}, broj {booking_reference}, s dolaskom {date}, otkazana je. Odgovorite na ovu poruku ako imate pitanja. Srdačan pozdrav, {office}"
+        },
+        "sv": {
+          "subject": "Din bokning på {property} har avbokats",
+          "body": "Hej {name}, din bokning på {property}, nummer {booking_reference}, med ankomst {date}, har avbokats. Svara på detta mejl om du har frågor. Vänliga hälsningar, {office}"
+        },
+        "ar": {
+          "subject": "تم إلغاء حجزك في {property}",
+          "body": "مرحبًا {name}، تم إلغاء حجزك في {property} برقم {booking_reference} والوصول بتاريخ {date}. أجب عن هذه الرسالة إذا كانت لديك أسئلة. مع التحية، {office}"
+        },
+        "zh": {
+          "subject": "您在{property}的预订已取消",
+          "body": "您好，{name}，您在{property}的预订已取消，编号为{booking_reference}，原定于{date}入住。如有疑问，请回复此邮件。此致，{office}"
+        },
+        "ja": {
+          "subject": "{property}の予約がキャンセルされました",
+          "body": "{name}様、{date}チェックイン予定の{property}の予約（予約番号：{booking_reference}）がキャンセルされました。ご不明な点はこのメールにご返信ください。{office}"
+        }
+      },
+      "placeholders": [
+        "booking_reference",
+        "date",
+        "name",
+        "office",
+        "property"
+      ]
+    },
+    "search_confirm_customer": {
+      "flow": "alert",
+      "placeholders": [
+        "confirm_url",
+        "office",
+        "search"
+      ],
+      "translations": {
+        "nl": {
+          "subject": "Bevestig je zoekmelding bij {office}",
+          "body": "Je hebt een zoekmelding aangevraagd voor {search}. Bevestig je e-mailadres via {confirm_url}. Daarna ontvang je een bericht wanneer er een nieuw pand bij je zoekopdracht past.\n\nGroet,\n{office}"
+        },
+        "en": {
+          "subject": "Confirm your property alert with {office}",
+          "body": "You requested a property alert for {search}. Confirm your email address at {confirm_url}. We’ll then email you when a new property matches your search.\n\nKind regards,\n{office}"
+        },
+        "fr": {
+          "subject": "Confirmez votre alerte immobilière auprès de {office}",
+          "body": "Vous avez demandé une alerte pour {search}. Confirmez votre adresse e-mail via {confirm_url}. Vous recevrez ensuite un message quand un nouveau bien correspondra à votre recherche.\n\nBien cordialement,\n{office}"
+        },
+        "de": {
+          "subject": "Bestätigen Sie Ihren Suchauftrag bei {office}",
+          "body": "Sie haben einen Suchauftrag für {search} angefragt. Bestätigen Sie Ihre E-Mail-Adresse über {confirm_url}. Anschließend erhalten Sie eine Nachricht, sobald eine neue Immobilie zu Ihrer Suche passt.\n\nFreundliche Grüße\n{office}"
+        },
+        "es": {
+          "subject": "Confirma tu alerta de inmuebles con {office}",
+          "body": "Has solicitado una alerta para {search}. Confirma tu correo electrónico en {confirm_url}. Después recibirás un aviso cuando un nuevo inmueble coincida con tu búsqueda.\n\nUn saludo,\n{office}"
+        },
+        "it": {
+          "subject": "Conferma il tuo avviso immobiliare presso {office}",
+          "body": "Hai richiesto un avviso per {search}. Conferma il tuo indirizzo e-mail tramite {confirm_url}. Riceverai un messaggio quando un nuovo immobile corrisponderà alla ricerca.\n\nUn saluto,\n{office}"
+        },
+        "pl": {
+          "subject": "Potwierdź alert o nieruchomościach w biurze {office}",
+          "body": "Zgłoszono alert dla wyszukiwania {search}. Potwierdź adres e-mail pod adresem {confirm_url}. Po potwierdzeniu otrzymasz wiadomość, gdy pojawi się nowa nieruchomość spełniająca kryteria.\n\nPozdrawiamy\n{office}"
+        },
+        "pt": {
+          "subject": "Confirme o alerta de imóveis de {office}",
+          "body": "Pediu um alerta para {search}. Confirme o email em {confirm_url}. Enviaremos um email quando um novo imóvel corresponder à pesquisa. Cumprimentos, {office}"
+        },
+        "cs": {
+          "subject": "Potvrďte upozornění na nemovitosti od {office}",
+          "body": "Požádali jste o upozornění pro {search}. Potvrďte email na {confirm_url}. Pošleme vám zprávu, jakmile nová nemovitost odpovídá hledání. S pozdravem {office}"
+        },
+        "ro": {
+          "subject": "Confirmați alerta imobiliară de la {office}",
+          "body": "Ați solicitat o alertă pentru {search}. Confirmați adresa de email la {confirm_url}. Vă vom scrie când o proprietate nouă corespunde căutării. Cu stimă, {office}"
+        },
+        "tr": {
+          "subject": "{office} emlak bildiriminizi onaylayın",
+          "body": "{search} için emlak bildirimi istediniz. E-posta adresinizi {confirm_url} üzerinden onaylayın. Aramanıza uygun yeni bir ilan olduğunda size yazacağız. Saygılarımızla, {office}"
+        },
+        "ru": {
+          "subject": "Подтвердите уведомления о недвижимости от {office}",
+          "body": "Вы запросили уведомления для поиска {search}. Подтвердите адрес почты: {confirm_url}. Мы напишем, когда появится подходящий объект. С уважением, {office}"
+        },
+        "hr": {
+          "subject": "Potvrdite obavijest o nekretninama agencije {office}",
+          "body": "Zatražili ste obavijest za {search}. Potvrdite email na {confirm_url}. Poslat ćemo vam poruku kada nova nekretnina odgovara pretrazi. Srdačan pozdrav, {office}"
+        },
+        "sv": {
+          "subject": "Bekräfta din bostadsbevakning hos {office}",
+          "body": "Du har begärt en bevakning för {search}. Bekräfta din mejladress på {confirm_url}. Vi mejlar när en ny bostad matchar din sökning. Vänliga hälsningar, {office}"
+        },
+        "ar": {
+          "subject": "أكد تنبيه العقارات لدى {office}",
+          "body": "طلبت تنبيهًا للبحث {search}. أكد بريدك الإلكتروني عبر {confirm_url}. سنراسلك عند توفر عقار جديد يطابق بحثك. مع التحية، {office}"
+        },
+        "zh": {
+          "subject": "请确认{office}的房源提醒",
+          "body": "您已申请有关{search}的房源提醒。请在{confirm_url}确认邮箱。出现符合搜索条件的新房源时，我们会发送邮件。此致，{office}"
+        },
+        "ja": {
+          "subject": "{office}の物件通知をご確認ください",
+          "body": "検索条件{search}の物件通知をお申し込みいただきました。{confirm_url}でメールアドレスをご確認ください。条件に合う新しい物件があればメールでお知らせします。{office}"
+        }
+      }
+    },
+    "search_match_customer": {
+      "flow": "alert",
+      "placeholders": [
+        "office",
+        "property",
+        "property_url",
+        "search",
+        "unsubscribe_url"
+      ],
+      "translations": {
+        "nl": {
+          "subject": "Nieuw pand voor je zoekmelding bij {office}",
+          "body": "{property} past bij je zoekopdracht {search}. Bekijk het pand en de foto’s via {property_url}.\n\nGroet,\n{office}\n\nZoekmelding stoppen: {unsubscribe_url}"
+        },
+        "en": {
+          "subject": "A new property matches your alert with {office}",
+          "body": "{property} matches your search {search}. See the listing and photos at {property_url}.\n\nKind regards,\n{office}\n\nStop this alert: {unsubscribe_url}"
+        },
+        "fr": {
+          "subject": "Un nouveau bien correspond à votre alerte chez {office}",
+          "body": "Le bien {property} correspond à votre recherche {search}. Découvrez la fiche et les photos sur {property_url}.\n\nBien cordialement,\n{office}\n\nDésactiver l’alerte : {unsubscribe_url}"
+        },
+        "de": {
+          "subject": "Eine neue Immobilie passt zu Ihrem Suchauftrag bei {office}",
+          "body": "Die Immobilie {property} passt zu Ihrer Suche {search}. Inserat und Fotos finden Sie unter {property_url}.\n\nFreundliche Grüße\n{office}\n\nSuchauftrag beenden: {unsubscribe_url}"
+        },
+        "es": {
+          "subject": "Un nuevo inmueble coincide con tu alerta de {office}",
+          "body": "El inmueble {property} coincide con tu búsqueda {search}. Consulta la ficha y las fotos en {property_url}.\n\nUn saludo,\n{office}\n\nDesactivar la alerta: {unsubscribe_url}"
+        },
+        "it": {
+          "subject": "Un nuovo immobile corrisponde al tuo avviso di {office}",
+          "body": "L’immobile {property} corrisponde alla ricerca {search}. Vedi la scheda e le foto su {property_url}.\n\nUn saluto,\n{office}\n\nDisattiva l’avviso: {unsubscribe_url}"
+        },
+        "pl": {
+          "subject": "Nowa nieruchomość pasuje do alertu biura {office}",
+          "body": "Nieruchomość {property} spełnia kryteria wyszukiwania {search}. Ogłoszenie i zdjęcia są dostępne pod adresem {property_url}.\n\nPozdrawiamy\n{office}\n\nWyłącz alert: {unsubscribe_url}"
+        },
+        "pt": {
+          "subject": "Novo imóvel para o seu alerta de {office}",
+          "body": "{property} corresponde à pesquisa {search}. Veja o anúncio e as fotografias: {property_url}. Cumprimentos, {office}. Cancelar alerta: {unsubscribe_url}"
+        },
+        "cs": {
+          "subject": "Nová nemovitost odpovídá upozornění od {office}",
+          "body": "{property} odpovídá hledání {search}. Nabídka a fotografie: {property_url}. S pozdravem {office}. Zrušit upozornění: {unsubscribe_url}"
+        },
+        "ro": {
+          "subject": "O proprietate nouă corespunde alertei de la {office}",
+          "body": "{property} corespunde căutării {search}. Anunț și fotografii: {property_url}. Cu stimă, {office}. Opriți alerta: {unsubscribe_url}"
+        },
+        "tr": {
+          "subject": "{office} bildiriminize uygun yeni ilan",
+          "body": "{property}, {search} aramanıza uygundur. İlan ve fotoğraflar: {property_url}. Saygılarımızla, {office}. Bildirimi durdur: {unsubscribe_url}"
+        },
+        "ru": {
+          "subject": "Новый объект соответствует уведомлению от {office}",
+          "body": "{property} соответствует поиску {search}. Объявление и фотографии: {property_url}. С уважением, {office}. Отключить уведомления: {unsubscribe_url}"
+        },
+        "hr": {
+          "subject": "Nova nekretnina odgovara obavijesti agencije {office}",
+          "body": "{property} odgovara pretrazi {search}. Oglas i fotografije: {property_url}. Srdačan pozdrav, {office}. Zaustavite obavijest: {unsubscribe_url}"
+        },
+        "sv": {
+          "subject": "En ny bostad matchar din bevakning hos {office}",
+          "body": "{property} matchar sökningen {search}. Annons och bilder: {property_url}. Vänliga hälsningar, {office}. Avsluta bevakningen: {unsubscribe_url}"
+        },
+        "ar": {
+          "subject": "عقار جديد يطابق تنبيهك لدى {office}",
+          "body": "العقار {property} يطابق البحث {search}. شاهد الإعلان والصور: {property_url}. مع التحية، {office}. إيقاف التنبيه: {unsubscribe_url}"
+        },
+        "zh": {
+          "subject": "新房源符合您在{office}的提醒条件",
+          "body": "{property}符合搜索条件{search}。查看房源和照片：{property_url}。此致，{office}。停止提醒：{unsubscribe_url}"
+        },
+        "ja": {
+          "subject": "{office}の通知条件に合う新しい物件があります",
+          "body": "{property}が検索条件{search}に一致しました。物件情報と写真：{property_url}。{office}。通知の停止：{unsubscribe_url}"
+        }
+      }
+    },
+    "search_confirmed_office": {
+      "flow": "alert",
+      "placeholders": [
+        "office",
+        "record_url",
+        "search"
+      ],
+      "translations": {
+        "nl": {
+          "subject": "Nieuwe bevestigde zoekmelding bij {office}",
+          "body": "Er is een zoekmelding bevestigd voor {search}. Bekijk de zoekopdracht in Zeplanix Estate via {record_url}."
+        },
+        "en": {
+          "subject": "New confirmed property alert for {office}",
+          "body": "A property alert for {search} has been confirmed. View the search in Zeplanix Estate at {record_url}."
+        },
+        "fr": {
+          "subject": "Nouvelle alerte immobilière confirmée chez {office}",
+          "body": "Une alerte pour {search} a été confirmée. Consultez la recherche dans Zeplanix Estate via {record_url}."
+        },
+        "de": {
+          "subject": "Neuer bestätigter Suchauftrag für {office}",
+          "body": "Ein Suchauftrag für {search} wurde bestätigt. Öffnen Sie die Suche in Zeplanix Estate unter {record_url}."
+        },
+        "es": {
+          "subject": "Nueva alerta de inmuebles confirmada para {office}",
+          "body": "Se ha confirmado una alerta para {search}. Consulta la búsqueda en Zeplanix Estate en {record_url}."
+        },
+        "it": {
+          "subject": "Nuovo avviso immobiliare confermato per {office}",
+          "body": "È stato confermato un avviso per {search}. Apri la ricerca in Zeplanix Estate su {record_url}."
+        },
+        "pl": {
+          "subject": "Nowy potwierdzony alert w biurze {office}",
+          "body": "Potwierdzono alert dla wyszukiwania {search}. Zobacz wyszukiwanie w Zeplanix Estate pod adresem {record_url}."
+        },
+        "pt": {
+          "subject": "Novo alerta confirmado para {office}",
+          "body": "Foi confirmado um alerta para {search}. Consulte a pesquisa no Zeplanix Estate: {record_url}"
+        },
+        "cs": {
+          "subject": "Nové potvrzené upozornění pro {office}",
+          "body": "Upozornění pro {search} bylo potvrzeno. Hledání v Zeplanix Estate: {record_url}"
+        },
+        "ro": {
+          "subject": "Alertă nouă confirmată pentru {office}",
+          "body": "Alerta pentru {search} a fost confirmată. Consultați căutarea în Zeplanix Estate: {record_url}"
+        },
+        "tr": {
+          "subject": "{office} için yeni onaylanmış emlak bildirimi",
+          "body": "{search} araması için bildirim onaylandı. Zeplanix Estate üzerinden aramayı görüntüleyin: {record_url}"
+        },
+        "ru": {
+          "subject": "Новое подтверждённое уведомление для {office}",
+          "body": "Уведомление для поиска {search} подтверждено. Откройте поиск в Zeplanix Estate: {record_url}"
+        },
+        "hr": {
+          "subject": "Nova potvrđena obavijest za {office}",
+          "body": "Obavijest za {search} je potvrđena. Pogledajte pretragu u Zeplanix Estate: {record_url}"
+        },
+        "sv": {
+          "subject": "Ny bekräftad bostadsbevakning för {office}",
+          "body": "En bevakning för {search} har bekräftats. Se sökningen i Zeplanix Estate: {record_url}"
+        },
+        "ar": {
+          "subject": "تنبيه عقارات مؤكد جديد لدى {office}",
+          "body": "تم تأكيد تنبيه للبحث {search}. راجع البحث في Zeplanix Estate: {record_url}"
+        },
+        "zh": {
+          "subject": "{office}有新的已确认房源提醒",
+          "body": "有关{search}的房源提醒已确认。在Zeplanix Estate查看搜索：{record_url}"
+        },
+        "ja": {
+          "subject": "{office}の新しい物件通知が確認されました",
+          "body": "検索条件{search}の物件通知が確認されました。Zeplanix Estateで検索をご確認ください：{record_url}"
+        }
+      }
+    },
+    "valuation_received_customer": {
+      "flow": "valuation",
+      "placeholders": [
+        "name",
+        "office",
+        "reference",
+        "town"
+      ],
+      "translations": {
+        "nl": {
+          "subject": "Je aanvraag voor een waardebepaling is ontvangen",
+          "body": "Hoi {name},\n\nWe hebben je aanvraag voor een waardebepaling in {town} ontvangen. We nemen contact op om de gegevens door te nemen en een afspraak te maken. Je referentie is {reference}.\n\nGroet,\n{office}"
+        },
+        "en": {
+          "subject": "We received your valuation request",
+          "body": "Hello {name},\n\nWe received your valuation request for a property in {town}. We’ll contact you to review the details and arrange a time. Your reference is {reference}.\n\nKind regards,\n{office}"
+        },
+        "fr": {
+          "subject": "Votre demande d’estimation a bien été reçue",
+          "body": "Bonjour {name},\n\nNous avons reçu votre demande d’estimation pour un bien à {town}. Nous vous contacterons pour vérifier les informations et convenir d’un rendez-vous. Votre référence est {reference}.\n\nBien cordialement,\n{office}"
+        },
+        "de": {
+          "subject": "Ihre Bewertungsanfrage ist eingegangen",
+          "body": "Guten Tag {name},\n\nwir haben Ihre Bewertungsanfrage für eine Immobilie in {town} erhalten. Wir melden uns bei Ihnen, um die Angaben zu prüfen und einen Termin zu vereinbaren. Ihre Referenz lautet {reference}.\n\nFreundliche Grüße\n{office}"
+        },
+        "es": {
+          "subject": "Hemos recibido tu solicitud de valoración",
+          "body": "Hola, {name}:\n\nHemos recibido tu solicitud de valoración para un inmueble en {town}. Nos pondremos en contacto contigo para revisar los datos y acordar una cita. Tu referencia es {reference}.\n\nUn saludo,\n{office}"
+        },
+        "it": {
+          "subject": "Abbiamo ricevuto la tua richiesta di valutazione",
+          "body": "Ciao {name},\n\nabbiamo ricevuto la tua richiesta di valutazione per un immobile a {town}. Ti contatteremo per rivedere i dati e concordare un appuntamento. Il riferimento è {reference}.\n\nUn saluto,\n{office}"
+        },
+        "pl": {
+          "subject": "Potwierdzenie zgłoszenia wyceny",
+          "body": "Dzień dobry, {name},\n\notrzymaliśmy zgłoszenie wyceny nieruchomości w miejscowości {town}. Skontaktujemy się w sprawie danych i ustalenia terminu. Numer zgłoszenia: {reference}.\n\nPozdrawiamy\n{office}"
+        },
+        "pt": {
+          "subject": "Recebemos o pedido de avaliação",
+          "body": "Olá {name}, recebemos o pedido de avaliação de um imóvel em {town}. Entraremos em contacto para analisar os detalhes e combinar uma hora. Referência: {reference}. Cumprimentos, {office}"
+        },
+        "cs": {
+          "subject": "Přijali jsme žádost o ocenění",
+          "body": "Dobrý den, {name}, přijali jsme žádost o ocenění nemovitosti v {town}. Ozveme se, projdeme údaje a domluvíme termín. Reference: {reference}. S pozdravem {office}"
+        },
+        "ro": {
+          "subject": "Am primit cererea de evaluare",
+          "body": "Bună ziua, {name}, am primit cererea de evaluare pentru o proprietate din {town}. Vă vom contacta pentru detalii și stabilirea orei. Referință: {reference}. Cu stimă, {office}"
+        },
+        "tr": {
+          "subject": "Değerleme talebinizi aldık",
+          "body": "Merhaba {name}, {town} bölgesindeki gayrimenkul için değerleme talebinizi aldık. Ayrıntıları görüşmek ve zamanı belirlemek için sizinle iletişime geçeceğiz. Referans: {reference}. Saygılarımızla, {office}"
+        },
+        "ru": {
+          "subject": "Заявка на оценку получена",
+          "body": "Здравствуйте, {name}! Мы получили заявку на оценку объекта в {town}. Свяжемся с вами, чтобы обсудить детали и согласовать время. Номер заявки: {reference}. С уважением, {office}"
+        },
+        "hr": {
+          "subject": "Primili smo zahtjev za procjenu",
+          "body": "Pozdrav {name}, primili smo zahtjev za procjenu nekretnine u mjestu {town}. Javit ćemo vam se radi provjere podataka i dogovora o terminu. Referenca: {reference}. Srdačan pozdrav, {office}"
+        },
+        "sv": {
+          "subject": "Vi har fått din värderingsförfrågan",
+          "body": "Hej {name}, vi har fått din förfrågan om värdering av en bostad i {town}. Vi kontaktar dig för att gå igenom uppgifterna och bestämma en tid. Referens: {reference}. Vänliga hälsningar, {office}"
+        },
+        "ar": {
+          "subject": "تلقينا طلب تقييم العقار",
+          "body": "مرحبًا {name}، تلقينا طلب تقييم عقار في {town}. سنتواصل معك لمراجعة التفاصيل وتحديد موعد. رقم الطلب: {reference}. مع التحية، {office}"
+        },
+        "zh": {
+          "subject": "已收到您的估价申请",
+          "body": "您好，{name}，我们已收到您对{town}房产的估价申请。我们会联系您核实详情并安排时间。申请编号：{reference}。此致，{office}"
+        },
+        "ja": {
+          "subject": "査定依頼を受け付けました",
+          "body": "{name}様、{town}の物件の査定依頼を受け付けました。詳細の確認と日時の調整のため、ご連絡いたします。受付番号：{reference}。{office}"
+        }
+      }
+    },
+    "valuation_new_office": {
+      "flow": "valuation",
+      "placeholders": [
+        "name",
+        "office",
+        "record_url",
+        "reference",
+        "town"
+      ],
+      "translations": {
+        "nl": {
+          "subject": "Nieuwe waardebepaling in {town} voor {office}",
+          "body": "{name} heeft een waardebepaling aangevraagd. Open aanvraag {reference} in Zeplanix Estate om de pand- en contactgegevens te bekijken: {record_url}."
+        },
+        "en": {
+          "subject": "New valuation request in {town} for {office}",
+          "body": "{name} has requested a valuation. Open request {reference} in Zeplanix Estate to view the property and contact details: {record_url}."
+        },
+        "fr": {
+          "subject": "Nouvelle demande d’estimation à {town} pour {office}",
+          "body": "{name} a demandé une estimation. Ouvrez la demande {reference} dans Zeplanix Estate pour consulter le bien et les coordonnées : {record_url}."
+        },
+        "de": {
+          "subject": "Neue Bewertungsanfrage in {town} für {office}",
+          "body": "{name} hat eine Bewertung angefragt. Öffnen Sie die Anfrage {reference} in Zeplanix Estate, um Immobilien- und Kontaktdaten einzusehen: {record_url}."
+        },
+        "es": {
+          "subject": "Nueva solicitud de valoración en {town} para {office}",
+          "body": "{name} ha solicitado una valoración. Abre la solicitud {reference} en Zeplanix Estate para consultar los datos del inmueble y de contacto: {record_url}."
+        },
+        "it": {
+          "subject": "Nuova richiesta di valutazione a {town} per {office}",
+          "body": "{name} ha richiesto una valutazione. Apri la richiesta {reference} in Zeplanix Estate per vedere i dati dell’immobile e i recapiti: {record_url}."
+        },
+        "pl": {
+          "subject": "Nowe zgłoszenie wyceny w miejscowości {town} dla biura {office}",
+          "body": "Zgłoszenie wyceny złożył użytkownik: {name}. Otwórz zgłoszenie {reference} w Zeplanix Estate, aby sprawdzić dane nieruchomości i kontakt: {record_url}."
+        },
+        "pt": {
+          "subject": "Novo pedido de avaliação em {town} para {office}",
+          "body": "{name} pediu uma avaliação. Abra o pedido {reference} no Zeplanix Estate para consultar o imóvel e os contactos: {record_url}"
+        },
+        "cs": {
+          "subject": "Nová žádost o ocenění v {town} pro {office}",
+          "body": "{name} žádá o ocenění. Údaje o nemovitosti a kontakty najdete v žádosti {reference} v Zeplanix Estate: {record_url}"
+        },
+        "ro": {
+          "subject": "Cerere nouă de evaluare în {town} pentru {office}",
+          "body": "{name} a solicitat o evaluare. Deschideți cererea {reference} în Zeplanix Estate pentru proprietate și datele de contact: {record_url}"
+        },
+        "tr": {
+          "subject": "{office} için {town} bölgesinde yeni değerleme talebi",
+          "body": "{name} değerleme istedi. Gayrimenkul ve iletişim bilgileri için Zeplanix Estate üzerinden {reference} talebini açın: {record_url}"
+        },
+        "ru": {
+          "subject": "Новая заявка на оценку в {town} для {office}",
+          "body": "{name} запросил(а) оценку. Объект и контактные данные доступны в заявке {reference} в Zeplanix Estate: {record_url}"
+        },
+        "hr": {
+          "subject": "Novi zahtjev za procjenu u mjestu {town} za {office}",
+          "body": "{name} traži procjenu. Otvorite zahtjev {reference} u Zeplanix Estate za podatke o nekretnini i kontakte: {record_url}"
+        },
+        "sv": {
+          "subject": "Ny värderingsförfrågan i {town} för {office}",
+          "body": "{name} har begärt en värdering. Öppna ärende {reference} i Zeplanix Estate för bostads- och kontaktuppgifter: {record_url}"
+        },
+        "ar": {
+          "subject": "طلب تقييم جديد في {town} لدى {office}",
+          "body": "طلب {name} تقييمًا. افتح الطلب {reference} في Zeplanix Estate لمراجعة العقار وبيانات التواصل: {record_url}"
+        },
+        "zh": {
+          "subject": "{office}收到{town}的新估价申请",
+          "body": "{name}申请估价。请在Zeplanix Estate打开申请{reference}查看房产和联系方式：{record_url}"
+        },
+        "ja": {
+          "subject": "{office}への{town}の新しい査定依頼",
+          "body": "{name}様が査定を依頼しました。Zeplanix Estateで依頼{reference}を開き、物件情報と連絡先をご確認ください：{record_url}"
+        }
+      }
+    },
+    "stay_received": {
+      "translations": {
+        "en": {
+          "subject": "We received your stay request for {property}",
+          "body": "Hello {name},\n\nWe’ve received your request to stay at {property} from {arrival} to {departure}. Guests: {guests}. This is not a booking yet: we’ll check availability and contact you to confirm.\n\nKind regards,\n{office}"
+        },
+        "nl": {
+          "subject": "Je verblijfsaanvraag voor {property} is ontvangen",
+          "body": "Hoi {name},\n\nWe hebben je aanvraag ontvangen om te verblijven in {property} van {arrival} tot {departure}. Gasten: {guests}. Dit is nog geen boeking: we bekijken de beschikbaarheid en nemen contact met je op om die te bevestigen.\n\nGroet,\n{office}"
+        },
+        "fr": {
+          "subject": "Votre demande de séjour à {property} a bien été reçue",
+          "body": "Bonjour {name},\n\nNous avons reçu votre demande de séjour à {property} du {arrival} au {departure}. Voyageurs : {guests}. Ce n’est pas encore une réservation : nous vérifions la disponibilité et vous contacterons pour la confirmer.\n\nBien cordialement,\n{office}"
+        },
+        "de": {
+          "subject": "Ihre Aufenthaltsanfrage für {property} ist eingegangen",
+          "body": "Guten Tag {name},\n\nWir haben Ihre Anfrage für einen Aufenthalt in {property} vom {arrival} bis {departure} erhalten. Gäste: {guests}. Dies ist noch keine Buchung: Wir prüfen die Verfügbarkeit und melden uns bei Ihnen, um sie zu bestätigen.\n\nFreundliche Grüße\n{office}"
+        },
+        "es": {
+          "subject": "Hemos recibido tu solicitud de estancia en {property}",
+          "body": "Hola, {name}:\n\nHemos recibido tu solicitud para alojarte en {property} del {arrival} al {departure}. Huéspedes: {guests}. Todavía no es una reserva: comprobaremos la disponibilidad y nos pondremos en contacto contigo para confirmarla.\n\nUn saludo,\n{office}"
+        },
+        "it": {
+          "subject": "Abbiamo ricevuto la tua richiesta di soggiorno per {property}",
+          "body": "Ciao {name},\n\nAbbiamo ricevuto la tua richiesta di soggiorno presso {property} dal {arrival} al {departure}. Ospiti: {guests}. Non è ancora una prenotazione: verificheremo la disponibilità e ti contatteremo per confermarla.\n\nUn saluto,\n{office}"
+        },
+        "pl": {
+          "subject": "Potwierdzenie zapytania o pobyt w obiekcie {property}",
+          "body": "Dzień dobry, {name},\n\notrzymaliśmy zapytanie o pobyt w obiekcie {property} w terminie {arrival} – {departure}. Liczba gości: {guests}. To jeszcze nie jest rezerwacja: sprawdzimy dostępność i skontaktujemy się w celu potwierdzenia.\n\nPozdrawiamy\n{office}"
+        },
+        "pt": {
+          "subject": "Recebemos o pedido de estadia em {property}",
+          "body": "Olá {name}, recebemos o pedido de estadia em {property} de {arrival} a {departure}. Hóspedes: {guests}. Ainda não é uma reserva: vamos verificar a disponibilidade e entraremos em contacto para confirmar. Cumprimentos, {office}"
+        },
+        "cs": {
+          "subject": "Přijali jsme poptávku pobytu v {property}",
+          "body": "Dobrý den, {name}, přijali jsme poptávku pobytu v {property} od {arrival} do {departure}. Počet hostů: {guests}. Zatím nejde o rezervaci: ověříme dostupnost a ozveme se s potvrzením. S pozdravem {office}"
+        },
+        "ro": {
+          "subject": "Am primit cererea de sejur pentru {property}",
+          "body": "Bună ziua, {name}, am primit cererea de sejur la {property} în perioada {arrival} – {departure}. Oaspeți: {guests}. Aceasta nu este încă o rezervare: verificăm disponibilitatea și vă vom contacta pentru confirmare. Cu stimă, {office}"
+        },
+        "tr": {
+          "subject": "{property} için konaklama talebinizi aldık",
+          "body": "Merhaba {name}, {property} için {arrival} – {departure} tarihleri arasındaki konaklama talebinizi aldık. Misafir sayısı: {guests}. Bu henüz bir rezervasyon değildir: müsaitliği kontrol edip onay için sizinle iletişime geçeceğiz. Saygılarımızla, {office}"
+        },
+        "ru": {
+          "subject": "Запрос на проживание в {property} получен",
+          "body": "Здравствуйте, {name}! Мы получили ваш запрос на проживание в {property} с {arrival} по {departure}. Гостей: {guests}. Это ещё не бронирование: мы проверим наличие мест и свяжемся с вами для подтверждения. С уважением, {office}"
+        },
+        "hr": {
+          "subject": "Primili smo upit za boravak u {property}",
+          "body": "Pozdrav {name}, primili smo vaš upit za boravak u {property} od {arrival} do {departure}. Broj gostiju: {guests}. Ovo još nije rezervacija: provjerit ćemo raspoloživost i javiti vam se radi potvrde. Srdačan pozdrav, {office}"
+        },
+        "sv": {
+          "subject": "Vi har fått din förfrågan om vistelse på {property}",
+          "body": "Hej {name}, vi har fått din förfrågan om att bo på {property} från {arrival} till {departure}. Gäster: {guests}. Det är ännu ingen bokning: vi kontrollerar tillgängligheten och kontaktar dig för att bekräfta. Vänliga hälsningar, {office}"
+        },
+        "ar": {
+          "subject": "تلقينا طلب الإقامة في ⁨{property}⁩",
+          "body": "مرحبًا ⁨{name}⁩، تلقينا طلبك للإقامة في ⁨{property}⁩ من ⁨{arrival}⁩ إلى ⁨{departure}⁩. عدد الضيوف: ⁨{guests}⁩. هذا ليس حجزًا بعد: سنتحقق من التوفر ونتواصل معك للتأكيد. مع التحية، ⁨{office}⁩"
+        },
+        "zh": {
+          "subject": "已收到您对{property}的住宿申请",
+          "body": "您好，{name}，我们已收到您对{property}的住宿申请（{arrival}至{departure}），人数：{guests}。这还不是正式预订：我们会确认空房情况并与您联系。此致，{office}"
+        },
+        "ja": {
+          "subject": "{property}の宿泊リクエストを受け付けました",
+          "body": "{name}様、{property}（{arrival}～{departure}）の宿泊リクエストを受け付けました。人数：{guests}。まだ予約は確定していません。空室状況を確認のうえ、担当者よりご連絡いたします。{office}"
+        }
+      }
+    },
+    "stay_office": {
+      "translations": {
+        "en": {
+          "subject": "New stay request for {property}",
+          "body": "Hello {office} team,\n\n{name} would like to stay at {property}: {room_type}, {arrival} to {departure}, guests: {guests}. Open the request in Estate to check availability and reply.\n\n{request_url}"
+        },
+        "nl": {
+          "subject": "Nieuwe verblijfsaanvraag voor {property}",
+          "body": "Hoi team van {office},\n\nEr is een nieuwe verblijfsaanvraag van {name} voor {property}: {room_type}, {arrival} tot {departure}, gasten: {guests}. Open de aanvraag in Estate om de beschikbaarheid te controleren en te antwoorden.\n\n{request_url}"
+        },
+        "fr": {
+          "subject": "Nouvelle demande de séjour pour {property}",
+          "body": "Bonjour l’équipe de {office},\n\n{name} souhaite séjourner à {property} : {room_type}, du {arrival} au {departure}, voyageurs : {guests}. Consultez la demande dans Estate pour vérifier la disponibilité et répondre.\n\n{request_url}"
+        },
+        "de": {
+          "subject": "Neue Aufenthaltsanfrage für {property}",
+          "body": "Guten Tag an das Team von {office},\n\nfür {property} liegt eine Aufenthaltsanfrage von {name} vor: {room_type}, {arrival} bis {departure}, Gäste: {guests}. Öffnen Sie die Anfrage in Estate, um die Verfügbarkeit zu prüfen und zu antworten.\n\n{request_url}"
+        },
+        "es": {
+          "subject": "Nueva solicitud de estancia para {property}",
+          "body": "Hola, equipo de {office}:\n\n{name} quiere alojarse en {property}: {room_type}, del {arrival} al {departure}, huéspedes: {guests}. Abre la solicitud en Estate para comprobar la disponibilidad y responder.\n\n{request_url}"
+        },
+        "it": {
+          "subject": "Nuova richiesta di soggiorno per {property}",
+          "body": "Ciao, team di {office},\n\n{name} vorrebbe soggiornare presso {property}: {room_type}, dal {arrival} al {departure}, ospiti: {guests}. Apri la richiesta in Estate per verificare la disponibilità e rispondere.\n\n{request_url}"
+        },
+        "pl": {
+          "subject": "Nowe zapytanie o pobyt w obiekcie {property}",
+          "body": "Dzień dobry, zespole {office},\n\nwpłynęło zapytanie o pobyt w obiekcie {property}: {room_type}, {arrival} – {departure}, liczba gości: {guests}. Osoba zgłaszająca: {name}. Zgłoszenie można otworzyć w Estate, aby sprawdzić dostępność i odpowiedzieć.\n\n{request_url}"
+        },
+        "pt": {
+          "subject": "Novo pedido de estadia em {property}",
+          "body": "Equipa {office}: {name} pediu uma estadia em {property}: {room_type}, de {arrival} a {departure}, hóspedes: {guests}. Consulte o pedido, verifique a disponibilidade e responda: {request_url}"
+        },
+        "cs": {
+          "subject": "Nová poptávka pobytu v {property}",
+          "body": "Týme {office}, {name} poptává pobyt v {property}: {room_type}, {arrival} – {departure}, počet hostů: {guests}. Ověřte dostupnost a odpovězte: {request_url}"
+        },
+        "ro": {
+          "subject": "Cerere nouă de sejur pentru {property}",
+          "body": "Echipa {office}: {name} dorește un sejur la {property}: {room_type}, {arrival} – {departure}, oaspeți: {guests}. Verificați disponibilitatea și răspundeți: {request_url}"
+        },
+        "tr": {
+          "subject": "{property} için yeni konaklama talebi",
+          "body": "{office} ekibi, {name}, {property} için konaklama talep etti: {room_type}, {arrival} – {departure}, misafir sayısı: {guests}. Müsaitliği kontrol edip yanıtlayın: {request_url}"
+        },
+        "ru": {
+          "subject": "Новый запрос на проживание в {property}",
+          "body": "Команда {office}, {name} хочет остановиться в {property}: {room_type}, {arrival} – {departure}, гостей: {guests}. Проверьте наличие мест и ответьте: {request_url}"
+        },
+        "hr": {
+          "subject": "Novi upit za boravak u {property}",
+          "body": "Timu {office}: {name} želi boraviti u {property}: {room_type}, {arrival} – {departure}, broj gostiju: {guests}. Provjerite raspoloživost i odgovorite: {request_url}"
+        },
+        "sv": {
+          "subject": "Ny förfrågan om vistelse på {property}",
+          "body": "Team {office}, {name} vill bo på {property}: {room_type}, {arrival}–{departure}, gäster: {guests}. Kontrollera tillgängligheten och svara: {request_url}"
+        },
+        "ar": {
+          "subject": "طلب إقامة جديد في ⁨{property}⁩",
+          "body": "فريق ⁨{office}⁩، يرغب ⁨{name}⁩ في الإقامة في ⁨{property}⁩: ⁨{room_type}⁩، من ⁨{arrival}⁩ إلى ⁨{departure}⁩، عدد الضيوف: ⁨{guests}⁩. تحققوا من التوفر وردّوا: {request_url}"
+        },
+        "zh": {
+          "subject": "{property}有新的住宿申请",
+          "body": "{office}团队：{name}申请入住{property}：{room_type}，{arrival}至{departure}，人数：{guests}。请确认空房情况并回复：{request_url}"
+        },
+        "ja": {
+          "subject": "{property}の新しい宿泊リクエスト",
+          "body": "{office}担当者様、{name}様が{property}での宿泊を希望しています：{room_type}、{arrival}～{departure}、人数：{guests}。空室状況を確認してご返信ください：{request_url}"
+        }
+      }
+    }
+  }
+}

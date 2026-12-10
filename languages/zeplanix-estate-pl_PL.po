@@ -1,0 +1,1990 @@
+# Copyright (C) 2026 Zeplanix
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Zeplanix Estate 0.6.0\n"
+"Report-Msgid-Bugs-To: https://www.zeplanix.com/\n"
+"POT-Creation-Date: 2026-11-11T19:50:45+00:00\n"
+"PO-Revision-Date: 2026-11-11 21:00+0100\n"
+"Last-Translator: Zeplanix\n"
+"Language-Team: Zeplanix\n"
+"Language: pl_PL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: zeplanix-estate\n"
+
+#. Plugin Name of the plugin
+#: zeplanix-estate.php
+msgid "Zeplanix Estate"
+msgstr "Zeplanix Estate"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: zeplanix-estate.php
+msgid "https://zeplanix.com/"
+msgstr "https://zeplanix.com/"
+
+#. Description of the plugin
+#: zeplanix-estate.php
+msgid ""
+"Show properties for sale and rent on your WordPress site. Help visitors find"
+" a property and request a viewing."
+msgstr ""
+"Prezentuj nieruchomości na sprzedaż i wynajem na swojej stronie WordPress. "
+"Pomóż odwiedzającym znaleźć nieruchomość i umówić oglądanie."
+
+#. Author of the plugin
+#: zeplanix-estate.php
+msgid "Zeplanix"
+msgstr "Zeplanix"
+
+#: includes/admin.php:67
+msgid "Estate"
+msgstr "Estate"
+
+#: includes/admin.php:68 includes/admin.php:214
+msgid "Start"
+msgstr "Start"
+
+#: includes/admin.php:70
+msgid "New property"
+msgstr "Nowa nieruchomość"
+
+#: includes/admin.php:73
+msgid "New accommodation"
+msgstr "Nowy obiekt noclegowy"
+
+#: includes/admin.php:75 includes/pages.php:277
+msgid "Design"
+msgstr "Wygląd"
+
+#: includes/admin.php:76 includes/pages.php:82 includes/pages.php:147
+msgid "Settings"
+msgstr "Ustawienia"
+
+#: includes/admin.php:77 includes/admin.php:214
+msgid "Setup wizard"
+msgstr "Kreator konfiguracji"
+
+#: includes/admin.php:129 includes/pages.php:75 includes/post-types.php:34
+msgid "Properties"
+msgstr "Nieruchomości"
+
+#: includes/admin.php:130 includes/pages.php:78 includes/post-types.php:57
+msgid "Accommodations"
+msgstr "Obiekty noclegowe"
+
+#: includes/admin.php:131 includes/pages.php:44 includes/pages.php:79
+#: includes/post-types.php:81
+msgid "Room and unit types"
+msgstr "Typy pokoi i jednostek"
+
+#: includes/admin.php:132 includes/requests.php:19
+msgid "Requests"
+msgstr "Zgłoszenia"
+
+#: includes/admin.php:156
+msgid "Overview"
+msgstr "Przegląd"
+
+#: includes/admin.php:157
+msgid "Sale and rent"
+msgstr "Sprzedaż i wynajem"
+
+#: includes/admin.php:158
+msgid "Stays"
+msgstr "Pobyty"
+
+#: includes/admin.php:159 includes/pages.php:147
+msgid "System"
+msgstr "System"
+
+#: includes/frontend.php:40
+msgid "Price on request"
+msgstr "Cena na zapytanie"
+
+#: includes/frontend.php:42
+msgid "per month"
+msgstr "miesięcznie"
+
+#: includes/frontend.php:84 includes/frontend.php:216
+#: includes/frontend.php:380 includes/property.php:65
+msgid "For rent"
+msgstr "Do wynajęcia"
+
+#: includes/frontend.php:84 includes/frontend.php:216
+#: includes/frontend.php:380 includes/property.php:65
+msgid "For sale"
+msgstr "Na sprzedaż"
+
+#. translators: %s: number of bedrooms
+#: includes/frontend.php:92
+#, php-format
+msgid "%s bedroom"
+msgid_plural "%s bedrooms"
+msgstr[0] "%s sypialnia"
+msgstr[1] "%s sypialnie"
+msgstr[2] "%s sypialni"
+
+#: includes/frontend.php:102
+msgid "Save as favourite"
+msgstr "Zapisz w ulubionych"
+
+#: includes/frontend.php:106
+msgid "View"
+msgstr "Zobacz"
+
+#: includes/frontend.php:106 includes/requests.php:61
+msgid "Plan a visit"
+msgstr "Umów oglądanie"
+
+#: includes/frontend.php:197 includes/property.php:14
+msgid "Offer"
+msgstr "Oferta"
+
+#: includes/frontend.php:216
+msgid "Rent a home that fits"
+msgstr "Znajdź odpowiednie mieszkanie do wynajęcia"
+
+#: includes/frontend.php:216
+msgid "Find a home that fits"
+msgstr "Znajdź odpowiednie miejsce do zamieszkania"
+
+#. translators: %s: number of results
+#: includes/frontend.php:216 includes/frontend.php:219
+#, php-format
+msgid "%s result"
+msgid_plural "%s results"
+msgstr[0] "%s wynik"
+msgstr[1] "%s wyniki"
+msgstr[2] "%s wyników"
+
+#. translators: %s: number of results
+#: includes/frontend.php:217
+msgid "Town, street or keyword"
+msgstr "Miejscowość, ulica lub słowo kluczowe"
+
+#. translators: %s: number of results
+#: includes/frontend.php:217
+msgid "Search"
+msgstr "Szukaj"
+
+#. translators: %s: number of results
+#: includes/frontend.php:220
+msgid "Show all properties"
+msgstr "Pokaż wszystkie nieruchomości"
+
+#. translators: %s: number of results
+#: includes/frontend.php:220
+msgid "Favourites"
+msgstr "Ulubione"
+
+#: includes/frontend.php:221 includes/frontend.php:225
+msgid "Sort"
+msgstr "Sortuj"
+
+#: includes/frontend.php:222
+msgid "Newest"
+msgstr "Od najnowszych"
+
+#: includes/frontend.php:222
+msgid "Price low to high"
+msgstr "Od najniższej ceny"
+
+#: includes/frontend.php:222
+msgid "Price high to low"
+msgstr "Od najwyższej ceny"
+
+#: includes/frontend.php:222
+msgid "Largest living area"
+msgstr "Od największej powierzchni mieszkalnej"
+
+#: includes/frontend.php:226
+msgid "Nothing matches these filters."
+msgstr "Żadna nieruchomość nie pasuje do tych filtrów."
+
+#: includes/frontend.php:230
+msgid "Pages"
+msgstr "Strony"
+
+#: includes/frontend.php:231
+msgid "Previous page"
+msgstr "Poprzednia strona"
+
+#: includes/frontend.php:239
+msgid "Next page"
+msgstr "Następna strona"
+
+#. translators: 1: current page, 2: number of pages
+#: includes/frontend.php:241
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr "Strona %1$d z %2$d"
+
+#: includes/frontend.php:262
+msgid "All"
+msgstr "Wszystkie"
+
+#: includes/frontend.php:281 includes/look.php:35
+msgid "Filters"
+msgstr "Filtry"
+
+#: includes/frontend.php:282
+msgid "Type"
+msgstr "Typ"
+
+#: includes/frontend.php:283
+msgid "Price from"
+msgstr "Cena od"
+
+#: includes/frontend.php:283
+msgid "No minimum"
+msgstr "Bez minimum"
+
+#: includes/frontend.php:283
+msgid "Price to"
+msgstr "Cena do"
+
+#: includes/frontend.php:283
+msgid "No maximum"
+msgstr "Bez maksimum"
+
+#: includes/frontend.php:284 includes/frontend.php:368
+#: includes/property.php:24
+msgid "Bedrooms"
+msgstr "Sypialnie"
+
+#: includes/frontend.php:284 includes/frontend.php:368
+#: includes/property.php:25
+msgid "Bathrooms"
+msgstr "Łazienki"
+
+#: includes/frontend.php:285 includes/frontend.php:368
+msgid "Living area"
+msgstr "Powierzchnia mieszkalna"
+
+#: includes/frontend.php:285 includes/property.php:29
+#: includes/property.php:316 includes/property.php:318
+msgid "Energy label"
+msgstr "Świadectwo energetyczne"
+
+#. translators: %s: energy label letter
+#: includes/frontend.php:285
+#, php-format
+msgid "%s or better"
+msgstr "%s lub lepsza"
+
+#: includes/frontend.php:287 includes/property.php:32
+msgid "Building type"
+msgstr "Rodzaj zabudowy"
+
+#: includes/frontend.php:291 includes/frontend.php:318
+#: includes/property.php:57
+msgid "Features"
+msgstr "Cechy"
+
+#: includes/frontend.php:296
+msgid "Show results"
+msgstr "Pokaż wyniki"
+
+#: includes/frontend.php:296
+msgid "Clear filters"
+msgstr "Wyczyść filtry"
+
+#. translators: %s: date
+#: includes/frontend.php:316
+#, php-format
+msgid "Available from %s"
+msgstr "Dostępność od %s"
+
+#: includes/frontend.php:339 includes/property.php:58
+msgid "Mandatory information"
+msgstr "Informacje obowiązkowe"
+
+#: includes/frontend.php:342 includes/property.php:17
+msgid "Reference"
+msgstr "Numer referencyjny"
+
+#. translators: %d: photo number
+#: includes/frontend.php:365
+#, php-format
+msgid "Photo %d"
+msgstr "Zdjęcie %d"
+
+#: includes/frontend.php:368
+msgid "Plot area"
+msgstr "Powierzchnia działki"
+
+#: includes/frontend.php:368 includes/property.php:28
+msgid "Year built"
+msgstr "Rok budowy"
+
+#: includes/frontend.php:375
+msgid "Energy"
+msgstr "Energia"
+
+#: includes/look.php:32
+msgid "None"
+msgstr "Brak"
+
+#: includes/look.php:241 includes/pages.php:167 includes/pages.php:246
+#: includes/pages.php:364 includes/pages.php:377
+msgid "You are not allowed to do this."
+msgstr "Brak uprawnień do wykonania tej czynności."
+
+#: includes/pages.php:24
+msgid "Set up your website in four short steps."
+msgstr "Skonfiguruj witrynę w czterech krótkich krokach."
+
+#: includes/pages.php:24
+msgid "Start the setup wizard"
+msgstr "Uruchom kreator konfiguracji"
+
+#: includes/pages.php:27
+msgid "What would you like to do today?"
+msgstr "Co chcesz dziś zrobić?"
+
+#: includes/pages.php:27
+msgid "Your properties, accommodations and bookings in one place."
+msgstr "Nieruchomości, noclegi i rezerwacje w jednym miejscu."
+
+#: includes/pages.php:29 includes/post-types.php:36
+msgid "Add property"
+msgstr "Dodaj nieruchomość"
+
+#: includes/pages.php:32 includes/post-types.php:59
+msgid "Add accommodation"
+msgstr "Dodaj obiekt noclegowy"
+
+#: includes/pages.php:39
+msgid "Properties online"
+msgstr "Opublikowane nieruchomości"
+
+#: includes/pages.php:40
+msgid "Property drafts"
+msgstr "Szkice nieruchomości"
+
+#: includes/pages.php:43
+msgid "Accommodations online"
+msgstr "Opublikowane obiekty noclegowe"
+
+#: includes/pages.php:53
+msgid "Choose what you offer"
+msgstr "Wybierz swoją ofertę"
+
+#: includes/pages.php:54
+msgid "Add your contact details"
+msgstr "Podaj dane kontaktowe"
+
+#: includes/pages.php:57
+msgid "Publish your first property"
+msgstr "Opublikuj pierwszą nieruchomość"
+
+#: includes/pages.php:60
+msgid "Publish your first accommodation"
+msgstr "Opublikuj pierwszy obiekt noclegowy"
+
+#: includes/pages.php:61
+msgid "Add a room or unit type"
+msgstr "Dodaj typ pokoju lub jednostki"
+
+#: includes/pages.php:64
+msgid "Getting started"
+msgstr "Pierwsze kroki"
+
+#. translators: 1: done, 2: total
+#: includes/pages.php:64
+#, php-format
+msgid "%1$d of %2$d done"
+msgstr "Ukończono %1$d z %2$d"
+
+#: includes/pages.php:73
+msgid "Go to"
+msgstr "Szybki dostęp"
+
+#: includes/pages.php:75
+msgid "Homes, apartments and land for sale or rent."
+msgstr "Domy, mieszkania i grunty na sprzedaż lub wynajem."
+
+#: includes/pages.php:75
+msgid "Open properties"
+msgstr "Przejdź do nieruchomości"
+
+#: includes/pages.php:78
+msgid "Hotels, B&Bs, holiday homes, parks and campsites."
+msgstr "Hotele, pensjonaty, domy wakacyjne, ośrodki wypoczynkowe i kempingi."
+
+#: includes/pages.php:78
+msgid "Open accommodations"
+msgstr "Przejdź do obiektów noclegowych"
+
+#: includes/pages.php:79
+msgid "What guests book: rooms, chalets, pitches or the whole home."
+msgstr "Goście mogą rezerwować pokoje, domki, stanowiska lub cały dom."
+
+#: includes/pages.php:79
+msgid "Open types"
+msgstr "Przejdź do typów"
+
+#: includes/pages.php:82
+msgid "Country, currency, units, contact details and colour."
+msgstr "Kraj, waluta, jednostki, dane kontaktowe i kolor."
+
+#: includes/pages.php:82
+msgid "Open settings"
+msgstr "Otwórz ustawienia"
+
+#: includes/pages.php:84
+msgid "Bookings, requests and the showroom page follow in the next versions."
+msgstr ""
+"Rezerwacje, zgłoszenia i strona oferty pojawią się w kolejnych wersjach."
+
+#: includes/pages.php:95
+msgid "Sale and rental"
+msgstr "Sprzedaż i wynajem"
+
+#: includes/pages.php:96
+msgid "Overnight stays"
+msgstr "Noclegi"
+
+#: includes/pages.php:111
+msgid "Country of your business"
+msgstr "Kraj prowadzenia działalności"
+
+#: includes/pages.php:115
+msgid "Decides which legal fields we show, for example the energy label."
+msgstr ""
+"Określa wyświetlane pola wymagane przepisami, np. świadectwo energetyczne."
+
+#: includes/pages.php:116 includes/property.php:19
+msgid "Currency"
+msgstr "Waluta"
+
+#: includes/pages.php:120
+msgid ""
+"Default for new properties and accommodations. You can change it per "
+"accommodation."
+msgstr ""
+"Domyślna waluta nowych nieruchomości i obiektów noclegowych. Można ją "
+"zmienić dla każdego obiektu."
+
+#: includes/pages.php:121
+msgid "Units"
+msgstr "Jednostki"
+
+#: includes/pages.php:121
+msgid "Metric (m², km)"
+msgstr "Metryczne (m², km)"
+
+#: includes/pages.php:121
+msgid "Imperial (ft², mi)"
+msgstr "Imperialne (ft², mi)"
+
+#: includes/pages.php:126
+msgid "Business name"
+msgstr "Nazwa firmy"
+
+#: includes/pages.php:127
+msgid "E-mail for requests and bookings"
+msgstr "Adres e-mail do zgłoszeń i rezerwacji"
+
+#: includes/pages.php:128 includes/pages.php:355 includes/requests.php:174
+msgid "Phone"
+msgstr "Telefon"
+
+#: includes/pages.php:129
+msgid "Brand colour"
+msgstr "Kolor marki"
+
+#: includes/pages.php:129
+msgid "Buttons and highlights in the admin and on your website."
+msgstr "Przyciski i wyróżnienia w panelu oraz na witrynie."
+
+#: includes/pages.php:149 includes/pages.php:279
+msgid "Saved."
+msgstr "Zapisano."
+
+#: includes/pages.php:153
+msgid "What you offer"
+msgstr "Co oferujesz"
+
+#: includes/pages.php:153
+msgid ""
+"Turning an offer off only hides it in the menu. Your properties and "
+"accommodations stay."
+msgstr ""
+"Wyłączenie oferty ukrywa ją w menu. Nieruchomości i obiekty noclegowe "
+"zostają zapisane."
+
+#: includes/pages.php:156
+msgid "Country, currency and units"
+msgstr "Kraj, waluta i jednostki"
+
+#: includes/pages.php:158 includes/pages.php:182
+msgid "Business details"
+msgstr "Dane firmy"
+
+#: includes/pages.php:160 includes/pages.php:357 includes/requests.php:183
+msgid "Save"
+msgstr "Zapisz"
+
+#: includes/pages.php:180 includes/pages.php:207
+msgid "Your offer"
+msgstr "Twoja oferta"
+
+#: includes/pages.php:181 includes/pages.php:208
+msgid "Country and currency"
+msgstr "Kraj i waluta"
+
+#: includes/pages.php:183
+msgid "Ready"
+msgstr "Gotowe"
+
+#: includes/pages.php:202
+msgid "All set"
+msgstr "Wszystko gotowe"
+
+#: includes/pages.php:202
+msgid "Your website is ready for its first listing"
+msgstr "Witryna jest gotowa na pierwsze ogłoszenie"
+
+#: includes/pages.php:202
+msgid "You can change every choice later under Settings."
+msgstr "Wszystkie opcje można później zmienić w ustawieniach."
+
+#: includes/pages.php:209
+msgid "Business"
+msgstr "Firma"
+
+#: includes/pages.php:211
+msgid "Add your first property"
+msgstr "Dodaj pierwszą nieruchomość"
+
+#: includes/pages.php:214
+msgid "Add your first accommodation"
+msgstr "Dodaj pierwszy obiekt noclegowy"
+
+#: includes/pages.php:216
+msgid "Go to Start"
+msgstr "Przejdź do strony startowej"
+
+#: includes/pages.php:222
+msgid "Step 1"
+msgstr "Krok 1"
+
+#: includes/pages.php:222
+msgid "What do you offer?"
+msgstr "Co oferujesz?"
+
+#: includes/pages.php:222
+msgid ""
+"Choose everything that applies. A hotel with holiday homes, or an agency "
+"with a holiday park, is fine."
+msgstr ""
+"Zaznacz wszystkie pasujące opcje. Można prowadzić hotel z domami wakacyjnymi"
+" lub agencję z ośrodkiem wypoczynkowym."
+
+#: includes/pages.php:226
+msgid "Choose at least one offer."
+msgstr "Wybierz co najmniej jedną opcję."
+
+#: includes/pages.php:229
+msgid "Step 2"
+msgstr "Krok 2"
+
+#: includes/pages.php:229
+msgid "Where are you based?"
+msgstr "Gdzie mieści się firma?"
+
+#: includes/pages.php:229
+msgid "We use this for prices, units and the fields your country requires."
+msgstr ""
+"Te dane służą do ustawienia cen, jednostek i pól wymaganych w danym kraju."
+
+#: includes/pages.php:232
+msgid "Step 3"
+msgstr "Krok 3"
+
+#: includes/pages.php:232
+msgid "Your business details"
+msgstr "Dane Twojej firmy"
+
+#: includes/pages.php:232
+msgid "Shown with your listings and used for notifications."
+msgstr "Dane pojawią się przy ogłoszeniach i będą używane do powiadomień."
+
+#: includes/pages.php:237
+msgid "Back"
+msgstr "Wstecz"
+
+#: includes/pages.php:239
+msgid "Continue"
+msgstr "Dalej"
+
+#: includes/pages.php:277
+msgid "Website"
+msgstr "Witryna"
+
+#: includes/pages.php:277
+msgid ""
+"Choose how your offer looks on your website. Colours, fonts, layout and "
+"cards change together."
+msgstr ""
+"Wybierz wygląd oferty na witrynie. Kolory, kroje pisma, układ i karty "
+"zmieniają się razem."
+
+#: includes/pages.php:282
+msgid "Overview page"
+msgstr "Strona przeglądu"
+
+#: includes/pages.php:282
+msgid "Place [zeplanix_estate] on any page, or let us create a page for you."
+msgstr ""
+"Wstaw [zeplanix_estate] na dowolnej stronie lub utwórz stronę automatycznie."
+
+#: includes/pages.php:284
+msgid "Create overview page"
+msgstr "Utwórz stronę przeglądu"
+
+#: includes/pages.php:304
+msgid "Width"
+msgstr "Szerokość"
+
+#: includes/pages.php:304
+msgid "Full screen width"
+msgstr "Pełna szerokość ekranu"
+
+#: includes/pages.php:304
+msgid "Width of my WordPress theme"
+msgstr "Szerokość mojego motywu WordPress"
+
+#: includes/pages.php:305
+msgid "Theme"
+msgstr "Motyw"
+
+#: includes/pages.php:309
+msgid ""
+"adds 39 more themes, 25 card styles and full control over colours, fonts, "
+"shape and layout."
+msgstr ""
+"dodaje 39 motywów, 25 stylów kart i pełną kontrolę nad kolorami, krojami "
+"pisma, kształtami i układem."
+
+#: includes/pages.php:351
+msgid "Delete"
+msgstr "Usuń"
+
+#: includes/pages.php:355
+msgid "Preview size"
+msgstr "Rozmiar podglądu"
+
+#: includes/pages.php:355
+msgid "Computer"
+msgstr "Komputer"
+
+#: includes/pages.php:355 includes/pages.php:356
+msgid "Live preview"
+msgstr "Podgląd na żywo"
+
+#: includes/pages.php:356
+msgid "Create the overview page to see a live preview."
+msgstr "Utwórz stronę przeglądu, aby zobaczyć podgląd na żywo."
+
+#: includes/pages.php:357
+msgid "Not saved yet"
+msgstr "Jeszcze nie zapisano"
+
+#: includes/pages.php:384
+msgid "Our offer"
+msgstr "Nasza oferta"
+
+#: includes/post-types.php:35 includes/privacy.php:80
+#: includes/requests.php:173
+msgid "Property"
+msgstr "Nieruchomość"
+
+#: includes/post-types.php:37
+msgid "Edit property"
+msgstr "Edytuj nieruchomość"
+
+#: includes/post-types.php:58
+msgid "Accommodation"
+msgstr "Obiekt noclegowy"
+
+#: includes/post-types.php:60
+msgid "Edit accommodation"
+msgstr "Edytuj obiekt noclegowy"
+
+#: includes/post-types.php:82
+msgid "Room or unit type"
+msgstr "Typ pokoju lub jednostki"
+
+#: includes/post-types.php:83
+msgid "Add room or unit type"
+msgstr "Dodaj typ pokoju lub jednostki"
+
+#: includes/post-types.php:84
+msgid "Edit room or unit type"
+msgstr "Edytuj typ pokoju lub jednostki"
+
+#: includes/privacy.php:72 includes/privacy.php:98
+msgid "Zeplanix Estate viewing requests"
+msgstr "Prośby o oglądanie Zeplanix Estate"
+
+#: includes/privacy.php:75 includes/requests.php:64 includes/requests.php:174
+msgid "Name"
+msgstr "Imię i nazwisko"
+
+#: includes/privacy.php:75 includes/requests.php:64 includes/requests.php:174
+msgid "E-mail"
+msgstr "Adres e-mail"
+
+#: includes/privacy.php:75 includes/requests.php:65
+msgid "Phone (optional)"
+msgstr "Telefon (opcjonalnie)"
+
+#: includes/privacy.php:75 includes/requests.php:65 includes/requests.php:174
+msgid "Preferred moment"
+msgstr "Preferowany termin"
+
+#: includes/privacy.php:75 includes/requests.php:174
+msgid "Question"
+msgstr "Pytanie"
+
+#: includes/privacy.php:79 includes/requests.php:148
+msgid "Date"
+msgstr "Data"
+
+#: includes/privacy.php:85
+msgid "Viewing requests"
+msgstr "Prośby o oglądanie"
+
+#: includes/property.php:15 includes/requests.php:148
+#: includes/requests.php:178
+msgid "Status"
+msgstr "Stan"
+
+#: includes/property.php:16
+msgid "Property type"
+msgstr "Typ nieruchomości"
+
+#: includes/property.php:18
+msgid "Price"
+msgstr "Cena"
+
+#: includes/property.php:20
+msgid "Street and number (private)"
+msgstr "Ulica i numer (dane prywatne)"
+
+#: includes/property.php:21
+msgid "Postcode"
+msgstr "Kod pocztowy"
+
+#: includes/property.php:22
+msgid "Town"
+msgstr "Miejscowość"
+
+#: includes/property.php:23
+msgid "Country"
+msgstr "Kraj"
+
+#: includes/property.php:26
+msgid "Living area (m²)"
+msgstr "Powierzchnia mieszkalna (m²)"
+
+#: includes/property.php:27
+msgid "Plot area (m²)"
+msgstr "Powierzchnia działki (m²)"
+
+#: includes/property.php:30
+msgid "Energy score (kWh/m² per year)"
+msgstr "Wskaźnik zużycia energii (kWh/m² rocznie)"
+
+#: includes/property.php:31
+msgid "Photos"
+msgstr "Zdjęcia"
+
+#: includes/property.php:33
+msgid "Garden"
+msgstr "Ogród"
+
+#: includes/property.php:34
+msgid "Terrace"
+msgstr "Taras"
+
+#: includes/property.php:35
+msgid "Parking or garage"
+msgstr "Miejsce parkingowe lub garaż"
+
+#: includes/property.php:36
+msgid "Solar panels"
+msgstr "Panele fotowoltaiczne"
+
+#: includes/property.php:37
+msgid "New build"
+msgstr "Nowe budownictwo"
+
+#: includes/property.php:38
+msgid "Investment property"
+msgstr "Nieruchomość inwestycyjna"
+
+#: includes/property.php:39
+msgid "Available from"
+msgstr "Dostępność od"
+
+#: includes/property.php:40
+msgid "Video (link)"
+msgstr "Film (odnośnik)"
+
+#: includes/property.php:41
+msgid "EPC certificate number"
+msgstr "Numer świadectwa energetycznego"
+
+#: includes/property.php:42
+msgid "Cadastral income (per year)"
+msgstr "Dochód katastralny (rocznie)"
+
+#: includes/property.php:43
+msgid "Planning permission"
+msgstr "Pozwolenie budowlane"
+
+#: includes/property.php:44
+msgid "Subdivision permit"
+msgstr "Zezwolenie na podział działki"
+
+#: includes/property.php:45
+msgid "Zoning"
+msgstr "Przeznaczenie terenu"
+
+#: includes/property.php:46
+msgid "Right of pre-emption"
+msgstr "Prawo pierwokupu"
+
+#: includes/property.php:47
+msgid "Planning summons or court order"
+msgstr "Wezwanie lub orzeczenie sądu w sprawie urbanistycznej"
+
+#: includes/property.php:48
+msgid "Flood risk"
+msgstr "Zagrożenie powodziowe"
+
+#: includes/property.php:49
+msgid "Flood scores (P-score / G-score)"
+msgstr "Oceny zagrożenia powodziowego (P / G)"
+
+#: includes/property.php:50
+msgid "Asbestos certificate"
+msgstr "Zaświadczenie dotyczące azbestu"
+
+#: includes/property.php:56 includes/property.php:114
+msgid "Property details"
+msgstr "Szczegóły nieruchomości"
+
+#: includes/property.php:67 includes/property.php:75
+msgid "Available"
+msgstr "Dostępne"
+
+#: includes/property.php:67
+msgid "Under option"
+msgstr "Wstępnie zarezerwowane"
+
+#: includes/property.php:67
+msgid "Sold"
+msgstr "Sprzedane"
+
+#: includes/property.php:67
+msgid "Rented"
+msgstr "Wynajęte"
+
+#: includes/property.php:69
+msgid "House"
+msgstr "Dom"
+
+#: includes/property.php:69
+msgid "Villa"
+msgstr "Willa"
+
+#: includes/property.php:69
+msgid "Apartment"
+msgstr "Mieszkanie"
+
+#: includes/property.php:69
+msgid "Building land"
+msgstr "Działka budowlana"
+
+#: includes/property.php:69
+msgid "Commercial property"
+msgstr "Nieruchomość komercyjna"
+
+#: includes/property.php:69
+msgid "Garage or parking"
+msgstr "Garaż lub miejsce postojowe"
+
+#: includes/property.php:71
+msgid "Detached"
+msgstr "Wolnostojący"
+
+#: includes/property.php:71
+msgid "Semi-detached"
+msgstr "Bliźniak"
+
+#: includes/property.php:71
+msgid "Terraced"
+msgstr "Szeregowy"
+
+#: includes/property.php:73
+msgid "Not in a flood-risk area"
+msgstr "Poza obszarem zagrożenia powodziowego"
+
+#: includes/property.php:73
+msgid "Possible flood risk"
+msgstr "Możliwe zagrożenie powodziowe"
+
+#: includes/property.php:73
+msgid "Flood-risk area"
+msgstr "Obszar zagrożenia powodziowego"
+
+#: includes/property.php:75
+msgid "Not yet available"
+msgstr "Jeszcze niedostępne"
+
+#: includes/property.php:75
+msgid "Not required"
+msgstr "Niewymagane"
+
+#: includes/property.php:77
+msgid "Yes"
+msgstr "Tak"
+
+#: includes/property.php:77
+msgid "No"
+msgstr "Nie"
+
+#: includes/property.php:136 includes/property.php:165
+msgid "Unknown"
+msgstr "Brak danych"
+
+#: includes/property.php:159
+msgid "e.g. 395.000 or 1.250"
+msgstr "np. 395 000 lub 1 250"
+
+#: includes/property.php:159
+msgid "Sale: total price. Rent: per month."
+msgstr "Sprzedaż: cena całkowita. Wynajem: czynsz miesięczny."
+
+#: includes/property.php:182
+msgid "Choose photos"
+msgstr "Wybierz zdjęcia"
+
+#: includes/property.php:182
+msgid "The featured image is shown first."
+msgstr "Zdjęcie wyróżniające wyświetla się jako pierwsze."
+
+#: includes/property.php:189
+msgid ""
+"Leave a field empty when it is unknown. Unknown values are not shown on your"
+" website."
+msgstr ""
+"Pola bez danych można zostawić puste. Puste pola nie wyświetlają się na "
+"witrynie."
+
+#: includes/property.php:298
+msgid "Price reduced"
+msgstr "Obniżka ceny"
+
+#: includes/property.php:301 includes/requests.php:52
+msgid "New"
+msgstr "Nowe"
+
+#: includes/requests.php:20 includes/requests.php:21 includes/requests.php:148
+#: includes/requests.php:170
+msgid "Request"
+msgstr "Zgłoszenie"
+
+#: includes/requests.php:52
+msgid "In progress"
+msgstr "W toku"
+
+#: includes/requests.php:52
+msgid "Visit planned"
+msgstr "Oglądanie umówione"
+
+#: includes/requests.php:52
+msgid "Closed"
+msgstr "Zamknięte"
+
+#: includes/requests.php:59
+msgid ""
+"Thank you. We received your request and will contact you to confirm a time."
+msgstr ""
+"Dziękujemy. Zgłoszenie dotarło. Skontaktujemy się w sprawie potwierdzenia "
+"terminu."
+
+#: includes/requests.php:62
+msgid "Please fill in your name and a valid e-mail address."
+msgstr "Podaj imię i nazwisko oraz poprawny adres e-mail."
+
+#: includes/requests.php:62
+msgid "Too many requests. Please try again later."
+msgstr "Zbyt wiele zgłoszeń. Spróbuj ponownie później."
+
+#: includes/requests.php:66
+msgid "Question (optional)"
+msgstr "Pytanie (opcjonalnie)"
+
+#: includes/requests.php:67
+msgid "Send request"
+msgstr "Wyślij zgłoszenie"
+
+#: includes/requests.php:80
+msgid "This property is not available."
+msgstr "Ta nieruchomość jest niedostępna."
+
+#. translators: %s: property title
+#: includes/requests.php:135
+#, php-format
+msgid "New viewing request: %s"
+msgstr "Nowe zgłoszenie chęci obejrzenia nieruchomości: %s"
+
+#. translators: %s: property title
+#: includes/requests.php:135
+msgid "A new request is waiting in Estate › Requests:"
+msgstr "Nowe zgłoszenie czeka w sekcji Estate › Zgłoszenia:"
+
+#: includes/requests.php:148
+msgid "Contact"
+msgstr "Kontakt"
+
+#: includes/settings.php:13
+msgid "Property for sale"
+msgstr "Nieruchomości na sprzedaż"
+
+#: includes/settings.php:13
+msgid "Houses, apartments, land and commercial property."
+msgstr "Domy, mieszkania, grunty i nieruchomości komercyjne."
+
+#: includes/settings.php:14
+msgid "Long-term rental"
+msgstr "Wynajem długoterminowy"
+
+#: includes/settings.php:14
+msgid "Homes and apartments rented per month."
+msgstr "Domy i mieszkania wynajmowane na miesiące."
+
+#: includes/settings.php:15
+msgid "New-build projects"
+msgstr "Inwestycje deweloperskie"
+
+#: includes/settings.php:15
+msgid "Projects with buildings, floors and units."
+msgstr "Inwestycje obejmujące budynki, piętra i lokale."
+
+#: includes/settings.php:16
+msgid "Hotel"
+msgstr "Hotel"
+
+#: includes/settings.php:16
+msgid "Hotels and aparthotels with room types."
+msgstr "Hotele i aparthotele z różnymi typami pokoi."
+
+#: includes/settings.php:17
+msgid "B&B or guest rooms"
+msgstr "Pensjonat ze śniadaniem lub pokoje gościnne"
+
+#: includes/settings.php:17
+msgid "A house with a few rooms, often with breakfast."
+msgstr "Dom z kilkoma pokojami, często ze śniadaniem."
+
+#: includes/settings.php:18
+msgid "Holiday home or apartment"
+msgstr "Dom lub apartament wakacyjny"
+
+#: includes/settings.php:18
+msgid "One or more self-contained homes, booked as a whole."
+msgstr "Co najmniej jeden samodzielny lokal rezerwowany w całości."
+
+#: includes/settings.php:19
+msgid "Holiday park or resort"
+msgstr "Park wakacyjny lub ośrodek wypoczynkowy"
+
+#: includes/settings.php:19
+msgid "A park with chalets, lodges or cottages."
+msgstr "Park z domkami wakacyjnymi, drewnianymi lub murowanymi."
+
+#: includes/settings.php:20
+msgid "Camping and glamping"
+msgstr "Kemping i glamping"
+
+#: includes/settings.php:20
+msgid "Pitches, camper spots, tents and cabins."
+msgstr "Stanowiska, miejsca dla kamperów, namioty i domki."
+
+#: includes/settings.php:27
+msgid "Belgium"
+msgstr "Belgia"
+
+#: includes/settings.php:28
+msgid "Netherlands"
+msgstr "Niderlandy"
+
+#: includes/settings.php:29
+msgid "Luxembourg"
+msgstr "Luksemburg"
+
+#: includes/settings.php:30
+msgid "Germany"
+msgstr "Niemcy"
+
+#: includes/settings.php:31
+msgid "France"
+msgstr "Francja"
+
+#: includes/settings.php:32
+msgid "Spain"
+msgstr "Hiszpania"
+
+#: includes/settings.php:33
+msgid "Italy"
+msgstr "Włochy"
+
+#: includes/settings.php:34
+msgid "Portugal"
+msgstr "Portugalia"
+
+#: includes/settings.php:35
+msgid "Austria"
+msgstr "Austria"
+
+#: includes/settings.php:36
+msgid "Poland"
+msgstr "Polska"
+
+#: includes/settings.php:37
+msgid "Czechia"
+msgstr "Czechy"
+
+#: includes/settings.php:38
+msgid "Croatia"
+msgstr "Chorwacja"
+
+#: includes/settings.php:39
+msgid "Sweden"
+msgstr "Szwecja"
+
+#: includes/settings.php:40
+msgid "Switzerland"
+msgstr "Szwajcaria"
+
+#: includes/settings.php:41
+msgid "United Kingdom"
+msgstr "Wielka Brytania"
+
+#: includes/settings.php:42
+msgid "Türkiye"
+msgstr "Turcja"
+
+#: includes/settings.php:43
+msgid "United Arab Emirates"
+msgstr "Zjednoczone Emiraty Arabskie"
+
+#: includes/settings.php:44
+msgid "United States"
+msgstr "Stany Zjednoczone"
+
+msgid "Previous photo"
+msgstr "Poprzednie zdjęcie"
+
+msgid "Next photo"
+msgstr "Następne zdjęcie"
+
+msgid "Compare"
+msgstr "Porównaj"
+
+msgid "Grid"
+msgstr "Siatka"
+
+msgid "List"
+msgstr "Lista"
+
+msgid "Recently viewed"
+msgstr "Ostatnio oglądane"
+
+msgid "Clear comparison"
+msgstr "Wyczyść porównanie"
+
+msgid "for rent"
+msgstr "na wynajem"
+
+msgid "for sale"
+msgstr "na sprzedaż"
+
+msgid "%1$s %2$s in %3$s"
+msgstr "%1$s %2$s – %3$s"
+
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+msgid "%1$s at %2$s. See photos, prices and details, and plan a visit."
+msgstr "%1$s w %2$s. Zobacz zdjęcia, ceny i szczegóły oraz umów oglądanie."
+
+msgid "Search by town"
+msgstr "Szukaj według miejscowości"
+
+msgid "Back to the offer"
+msgstr "Powrót do oferty"
+
+msgid "View %d photo"
+msgid_plural "View %d photos"
+msgstr[0] "Zobacz %d zdjęcie"
+msgstr[1] "Zobacz %d zdjęcia"
+msgstr[2] "Zobacz %d zdjęć"
+
+msgid "Video"
+msgstr "Wideo"
+
+msgid "Description"
+msgstr "Opis"
+
+msgid "On this page"
+msgstr "Na tej stronie"
+
+msgid "Read more"
+msgstr "Czytaj więcej"
+
+msgid "Highlights"
+msgstr "Atuty"
+
+msgid "Print version"
+msgstr "Wersja do druku"
+
+msgid "Download brochure"
+msgstr "Pobierz broszurę"
+
+msgid "Similar properties"
+msgstr "Podobne nieruchomości"
+
+msgid "Your agent"
+msgstr "Twój agent"
+
+msgid "Call the office"
+msgstr "Zadzwoń do biura"
+
+msgid "Highlights (one per line)"
+msgstr "Atuty (jeden w wierszu)"
+
+msgid "What is your message about?"
+msgstr "Czego dotyczy wiadomość?"
+
+msgid "More information"
+msgstr "Więcej informacji"
+
+msgid "Something else"
+msgstr "Coś innego"
+
+msgid "Subject"
+msgstr "Temat"
+
+msgid "Latitude"
+msgstr "Szerokość geograficzna"
+
+msgid "Longitude"
+msgstr "Długość geograficzna"
+
+msgid "Show on the map"
+msgstr "Pokaż na mapie"
+
+msgid "As in Settings"
+msgstr "Jak w Ustawieniach"
+
+msgid "Location on the map"
+msgstr "Położenie na mapie"
+
+msgid "Exact location"
+msgstr "Dokładna lokalizacja"
+
+msgid "Approximate area only"
+msgstr "Tylko przybliżona okolica"
+
+msgid "Do not show"
+msgstr "Nie pokazuj"
+
+msgid "Map"
+msgstr "Mapa"
+
+msgid "In this map area"
+msgstr "W tym obszarze mapy"
+
+msgid "None of these properties has a location yet."
+msgstr "Żadna z tych nieruchomości nie ma jeszcze lokalizacji."
+
+msgid "Location"
+msgstr "Lokalizacja"
+
+msgid "Location on the website"
+msgstr "Lokalizacja na stronie"
+
+msgid ""
+"Default for every property. You can change it per property. The exact "
+"address is never shown."
+msgstr ""
+"Domyślnie dla każdej nieruchomości. Możesz to zmienić dla każdej z nich. "
+"Dokładny adres nigdy nie jest pokazywany."
+
+msgid "Loading the map"
+msgstr "Ładowanie mapy"
+
+msgid "After a click on \"Show map\" (recommended)"
+msgstr "Po kliknięciu „Pokaż mapę” (zalecane)"
+
+msgid "Directly (only with your own cookie consent tool)"
+msgstr "Od razu (tylko z własnym narzędziem do zgód na cookies)"
+
+msgid ""
+"Map images come from an outside service, which sees the visitor's IP "
+"address."
+msgstr ""
+"Obrazy mapy pochodzą z zewnętrznej usługi, która widzi adres IP "
+"odwiedzającego."
+
+msgid "Map images"
+msgstr "Obrazy mapy"
+
+msgid "Own map service"
+msgstr "Własna usługa map"
+
+msgid ""
+"OpenStreetMap is free for normal use. For a busy website, choose a map "
+"service with your own key."
+msgstr ""
+"OpenStreetMap jest bezpłatny przy zwykłym użyciu. Dla strony z dużym ruchem "
+"wybierz usługę map z własnym kluczem."
+
+msgid "Address of the map images"
+msgstr "Adres obrazów mapy"
+
+msgid ""
+"Only for your own map service. Must start with https:// and contain {z}, {x}"
+" and {y}."
+msgstr ""
+"Tylko dla własnej usługi map. Musi zaczynać się od https:// i zawierać {z}, "
+"{x} oraz {y}."
+
+msgid "Credit line of the map service"
+msgstr "Informacja o źródle usługi map"
+
+msgid "Find coordinates from the address"
+msgstr "Znajdź współrzędne na podstawie adresu"
+
+msgid ""
+"Sends street, postcode, town and country to OpenStreetMap (Nominatim) once. "
+"Check the result."
+msgstr ""
+"Wysyła jednorazowo ulicę, kod pocztowy, miejscowość i kraj do OpenStreetMap "
+"(Nominatim). Sprawdź wynik."
+
+msgid "No location found. Fill in the coordinates by hand."
+msgstr "Nie znaleziono lokalizacji. Wpisz współrzędne ręcznie."
+
+msgid "Found. Check the location before you publish."
+msgstr "Znaleziono. Sprawdź lokalizację przed publikacją."
+
+msgid "Searching…"
+msgstr "Szukanie…"
+
+msgid "Search in this area"
+msgstr "Szukaj w tym obszarze"
+
+msgid "Zoom in"
+msgstr "Przybliż"
+
+msgid "Zoom out"
+msgstr "Oddal"
+
+msgid "The map is loaded from %s. That service sees your IP address."
+msgstr "Mapa jest ładowana z %s. Ta usługa widzi Twój adres IP."
+
+msgid "Show map"
+msgstr "Pokaż mapę"
+
+msgid "Remember my choice"
+msgstr "Zapamiętaj mój wybór"
+
+msgid "Approximate area. The office gives the exact address."
+msgstr "Przybliżona okolica. Biuro poda dokładny adres."
+
+msgid "Locations are approximate"
+msgstr "Lokalizacje przybliżone"
+
+msgid "Step %1$d of %2$d"
+msgstr "Krok %1$d z %2$d"
+
+msgid "Number of properties"
+msgstr "Liczba nieruchomości"
+
+msgid "Unit"
+msgstr "Lokal"
+
+msgid ""
+"Removes the sample properties, accommodations and their photos. Your own "
+"content stays."
+msgstr ""
+"Usuwa przykładowe nieruchomości, noclegi i ich zdjęcia. Twoje treści "
+"zostają."
+
+msgid "Remove all demo content?"
+msgstr "Usunąć wszystkie treści demonstracyjne?"
+
+msgid "Remove demo content"
+msgstr "Usuń treści demonstracyjne"
+
+msgid "Sample"
+msgstr "Przykład"
+
+msgid "Set up your offer and design for your first property or accommodation."
+msgstr ""
+"Przygotuj ofertę i wygląd przed dodaniem pierwszej nieruchomości lub obiektu"
+" noclegowego."
+
+msgid "Demo content"
+msgstr "Treści przykładowe"
+
+msgid "Welcome"
+msgstr "Witamy"
+
+msgid "Office details"
+msgstr "Dane biura"
+
+msgid "Sales and rentals"
+msgstr "Sprzedaż i wynajem"
+
+msgid "Publish properties for sale and rent and receive viewing requests."
+msgstr ""
+"Publikuj nieruchomości na sprzedaż i wynajem oraz odbieraj zgłoszenia chęci "
+"oglądania."
+
+msgid "Manage hotels, B&Bs, holiday homes, parks and campsites."
+msgstr ""
+"Zarządzaj hotelami, pensjonatami, domami wakacyjnymi, ośrodkami i "
+"kempingami."
+
+msgid "Both"
+msgstr "Obie opcje"
+
+msgid "Manage properties and accommodation from the same Estate menu."
+msgstr "Zarządzaj nieruchomościami i noclegami z jednego menu Estate."
+
+msgid "Setup steps"
+msgstr "Kroki konfiguracji"
+
+msgid "Welcome to Zeplanix Estate"
+msgstr "Witamy w Zeplanix Estate"
+
+msgid "Setup takes about 3 minutes."
+msgstr "Konfiguracja zajmuje około 3 minut."
+
+msgid "Choose which parts of Estate you want to use."
+msgstr "Wybierz sekcje Estate, które będą używane."
+
+msgid "Choose your offer to continue."
+msgstr "Wybierz ofertę, aby kontynuować."
+
+msgid "Enter your office details"
+msgstr "Uzupełnij dane biura"
+
+msgid ""
+"Use an email address your team checks. That’s where viewing requests arrive."
+msgstr ""
+"Podaj adres e-mail sprawdzany przez zespół. Na ten adres trafią zgłoszenia "
+"chęci oglądania."
+
+msgid "Office name"
+msgstr "Nazwa biura"
+
+msgid "Enter a name and a valid email address."
+msgstr "Wpisz nazwę i poprawny adres e-mail."
+
+msgid "Choose a theme"
+msgstr "Wybierz motyw"
+
+msgid ""
+"See how photos, colours and cards work together. You can change your choice "
+"later under Design."
+msgstr ""
+"Zobacz, jak łączą się zdjęcia, kolory i karty. Wybór można później zmienić w"
+" sekcji Wygląd."
+
+msgid "Free themes"
+msgstr "Bezpłatne motywy"
+
+msgid "Pro preview"
+msgstr "Podgląd Pro"
+
+msgid "Preview a Pro theme. Your free choice stays selected."
+msgstr "Wyświetl podgląd motywu Pro. Bezpłatny wybór zostanie zachowany."
+
+msgid "View preview"
+msgstr "Zobacz podgląd"
+
+msgid "Close preview"
+msgstr "Zamknij podgląd"
+
+msgid "How would you like to start?"
+msgstr "Od czego zacząć?"
+
+msgid "Explore the overview with sample content or start with your own data."
+msgstr "Obejrzyj przegląd z przykładami lub zacznij od własnych danych."
+
+msgid "Import demo content"
+msgstr "Zaimportuj przykłady"
+
+msgid ""
+"Add 12 sample properties and 4 sample accommodations, with photos and "
+"descriptions."
+msgstr ""
+"Dodaj 12 przykładowych nieruchomości i 4 obiekty noclegowe ze zdjęciami i "
+"opisami."
+
+msgid "Start empty"
+msgstr "Zacznij od pustej oferty"
+
+msgid "Add your first property or accommodation yourself."
+msgstr "Dodaj samodzielnie pierwszą nieruchomość lub obiekt noclegowy."
+
+msgid "Demo content is marked as sample content."
+msgstr "Treści demonstracyjne są oznaczone jako przykłady."
+
+msgid "The demo content could not be imported. Try again or start empty."
+msgstr ""
+"Nie udało się zaimportować przykładów. Spróbuj ponownie lub zacznij od "
+"pustej oferty."
+
+msgid "Start setup"
+msgstr "Rozpocznij konfigurację"
+
+msgid "Finish setup"
+msgstr "Zakończ konfigurację"
+
+msgid "Zeplanix Estate is ready"
+msgstr "Zeplanix Estate jest gotowy"
+
+msgid "Add your first property, view the overview or refine your design."
+msgstr "Dodaj pierwszą nieruchomość, otwórz przegląd lub dopracuj wygląd."
+
+msgid "Sales, rentals and accommodation"
+msgstr "Sprzedaż, wynajem i noclegi"
+
+msgid "Imported"
+msgstr "Zaimportowano"
+
+msgid "Started empty"
+msgstr "Pusta oferta"
+
+msgid "View the overview"
+msgstr "Zobacz przegląd"
+
+msgid "Open Design"
+msgstr "Otwórz sekcję Wygląd"
+
+msgid "On"
+msgstr "Włączone"
+
+msgid "Off"
+msgstr "Wyłączone"
+
+msgid "Fill the frame"
+msgstr "Wypełnij kadr"
+
+msgid "Show the whole photo"
+msgstr "Pokaż całe zdjęcie"
+
+msgid "Gallery layout"
+msgstr "Układ galerii"
+
+msgid "Mosaic"
+msgstr "Mozaika"
+
+msgid "Wide slider"
+msgstr "Szeroki pokaz zdjęć"
+
+msgid "Compact slider"
+msgstr "Kompaktowy pokaz zdjęć"
+
+msgid "Gallery photo ratio"
+msgstr "Proporcje zdjęć w galerii"
+
+msgid "Gallery photo framing"
+msgstr "Kadrowanie w galerii"
+
+msgid "Thumbnails"
+msgstr "Miniatury"
+
+msgid "Photo transition"
+msgstr "Przejście między zdjęciami"
+
+msgid "Crossfade"
+msgstr "Przenikanie"
+
+msgid "Slide"
+msgstr "Przesuwanie"
+
+msgid "Autoplay on the property page"
+msgstr "Automatyczny pokaz na stronie nieruchomości"
+
+msgid "Every 5 seconds"
+msgstr "Co 5 sekund"
+
+msgid "Every 8 seconds"
+msgstr "Co 8 sekund"
+
+msgid "Slider on property cards"
+msgstr "Pokaz zdjęć na kartach nieruchomości"
+
+msgid "Photos per card"
+msgstr "Zdjęcia na kartę"
+
+msgid "Card photo framing"
+msgstr "Kadrowanie na kartach"
+
+msgid "Photo unavailable"
+msgstr "Zdjęcie niedostępne"
+
+msgid "Open photos in full screen"
+msgstr "Otwórz zdjęcia na pełnym ekranie"
+
+msgid "Pause slideshow"
+msgstr "Wstrzymaj pokaz zdjęć"
+
+msgid "Zoom in or out"
+msgstr "Powiększ lub pomniejsz"
+
+msgid "Close photo viewer"
+msgstr "Zamknij przeglądarkę zdjęć"
+
+msgid "Play slideshow"
+msgstr "Uruchom pokaz zdjęć"
+
+msgid "Property page"
+msgstr "Strona nieruchomości"
+
+msgid "Property cards"
+msgstr "Karty nieruchomości"
+
+msgid "Photo viewing mode"
+msgstr "Sposób wyświetlania zdjęć"
+
+msgid "Slider and full-screen viewer"
+msgstr "Pokaz zdjęć i pełny ekran"
+
+msgid "Slider only"
+msgstr "Tylko pokaz zdjęć"
+
+msgid "Full-screen viewer only"
+msgstr "Tylko pełny ekran"
+
+msgid "Delete all data when uninstalling"
+msgstr "Usuń wszystkie dane przy odinstalowaniu"
+
+msgid "Arrival"
+msgstr "Przyjazd"
+
+msgid "Departure"
+msgstr "Wyjazd"
+
+msgid "Guests"
+msgstr "Goście"
+
+msgid "Complete all required fields."
+msgstr "Wypełnij wszystkie wymagane pola."
+
+msgid "Choose a room type that fits your guest numbers."
+msgstr "Wybierz typ pokoju odpowiedni dla liczby gości."
+
+msgid "Arrival is not possible on this day. Choose another date."
+msgstr "Przyjazd tego dnia nie jest możliwy. Wybierz inną datę."
+
+msgid "You do not have permission to do this."
+msgstr "Nie masz uprawnień do tej czynności."
+
+msgid "Room type"
+msgstr "Typ pokoju"
+
+msgid "Add room type"
+msgstr "Dodaj typ pokoju"
+
+msgid "Address"
+msgstr "Adres"
+
+msgid "Time zone"
+msgstr "Strefa czasowa"
+
+msgid "Check-in from"
+msgstr "Zameldowanie od"
+
+msgid "Check-out by"
+msgstr "Wymeldowanie do"
+
+msgid "House rules"
+msgstr "Zasady obiektu"
+
+msgid "Price per night"
+msgstr "Cena za noc"
+
+msgid "Maximum guests per unit"
+msgstr "Maksymalna liczba gości na jednostkę"
+
+msgid "Number of units"
+msgstr "Liczba jednostek"
+
+msgid "Amenities"
+msgstr "Udogodnienia"
+
+msgid "Minimum nights"
+msgstr "Minimalna liczba nocy"
+
+msgid "Seasons"
+msgstr "Sezony"
+
+msgid "Add season"
+msgstr "Dodaj sezon"
+
+msgid "Start date"
+msgstr "Data początkowa"
+
+msgid "End date"
+msgstr "Data końcowa"
+
+msgid "Allowed arrival days"
+msgstr "Dozwolone dni przyjazdu"
+
+msgid "Closed dates"
+msgstr "Terminy zamknięte"
+
+msgid "Close dates"
+msgstr "Zamknij terminy"
+
+msgid "Reopen dates"
+msgstr "Otwórz ponownie terminy"
+
+msgid "Inventory"
+msgstr "Zasoby"
+
+msgid "Available units"
+msgstr "Dostępne jednostki"
+
+msgid "No room types yet"
+msgstr "Brak typów pokoi"
+
+msgid "You have unsaved changes."
+msgstr "Masz niezapisane zmiany."
+
+msgid "Enter the price in the selected currency."
+msgstr "Wpisz cenę w wybranej walucie."
+
+msgid "Count separate rooms or homes, not beds."
+msgstr "Policz oddzielne pokoje lub domy, nie łóżka."
+
+msgid "Dates and times use the accommodation’s time zone."
+msgstr "Daty i godziny są podawane w strefie czasowej obiektu."
+
+msgid "Availability is prepared for the next 365 days."
+msgstr "Dostępność jest przygotowywana na kolejne 365 dni."
+
+msgid "The end date must be on or after the start date."
+msgstr "Data końcowa musi przypadać w dniu rozpoczęcia lub później."
+
+msgid "Enter a valid price of zero or more."
+msgstr "Wpisz prawidłową cenę równą zero lub większą."
+
+msgid "Enter a whole number of at least 1."
+msgstr "Wpisz liczbę całkowitą nie mniejszą niż 1."
+
+msgid "These season dates overlap. Adjust the dates."
+msgstr "Daty sezonów nakładają się. Zmień daty."
+
+msgid "Delete season “{name}”?"
+msgstr "Usunąć sezon „{name}”?"
+
+msgid "Changes could not be saved. Try again."
+msgstr "Nie udało się zapisać zmian. Spróbuj ponownie."
+
+msgctxt "season name"
+msgid "Name"
+msgstr "Nazwa"
+
+msgid "The end date is the last night that is included."
+msgstr "Data końcowa oznacza ostatnią uwzględnioną noc."
+
+msgid "Leave price empty to use the room type’s price. Leave minimum nights empty to use the accommodation’s minimum."
+msgstr "Pozostaw cenę pustą, aby użyć ceny typu pokoju. Pozostaw minimalną liczbę nocy pustą, aby użyć minimum obiektu noclegowego."
+
+msgid "Leave the end date empty to close a single night."
+msgstr "Pozostaw datę końcową pustą, aby zamknąć tylko jedną noc."
+
+msgid "Fully booked"
+msgstr "Brak wolnych miejsc"
+
+msgid "Some nights have more bookings than units. Check the inventory."
+msgstr "W niektóre noce liczba rezerwacji przekracza liczbę jednostek. Sprawdź zasoby."
+
+msgid "Previous month"
+msgstr "Poprzedni miesiąc"
+
+msgid "Next month"
+msgstr "Następny miesiąc"
+
+msgid "Choose month"
+msgstr "Wybierz miesiąc"
+
+msgid "Selected night"
+msgstr "Wybrana noc"
+
+msgid "Outside the inventory window"
+msgstr "Poza okresem zasobów"
+
+msgid "Inventory window: {start}–{end}."
+msgstr "Okres zasobów: {start}–{end}."
+
+msgid "{available} of {capacity} units available"
+msgstr "Dostępne jednostki: {available} z {capacity}"
+
+msgid "One month at a time. Select a night for details."
+msgstr "Jeden miesiąc naraz. Wybierz noc, aby zobaczyć szczegóły."
+
+msgid "Check availability"
+msgstr "Sprawdź dostępność"
+
+msgid "Unavailable"
+msgstr "Niedostępne"
+
+msgid "Total for your stay"
+msgstr "Łączna cena pobytu"
+
+msgid "Price details"
+msgstr "Szczegóły ceny"
+
+msgid "Booking reference"
+msgstr "Numer rezerwacji"
+
+msgid "Choose a departure date after your arrival date."
+msgstr "Wybierz wyjazd po dacie przyjazdu."
+
+msgid "Minimum number of nights: {nights}."
+msgstr "Minimalny pobyt — liczba nocy: {nights}."
+
+msgid "No availability for these dates and guest numbers. Try different dates."
+msgstr "Brak dostępności dla tych dat i liczby gości. Wybierz inne daty."
+
+msgid "Your selection is held until {time}."
+msgstr "Twój wybór jest wstępnie zablokowany do {time}."
+
+msgid "Your hold has expired. Check availability again."
+msgstr "Wstępna blokada wygasła. Sprawdź ponownie dostępność."
+
+msgid "Price or availability has changed. Review your selection before continuing."
+msgstr "Cena lub dostępność uległa zmianie. Sprawdź wybór przed kontynuacją."
+
+msgid "Amount"
+msgstr "Kwota"
+
+msgid "This could not be loaded. Try again."
+msgstr "Nie udało się wczytać. Spróbuj ponownie."
+
+msgid "Choose your dates"
+msgstr "Wybierz daty"
+
+msgid "Choose your room"
+msgstr "Wybierz pokój"
+
+msgid "No availability this month."
+msgstr "Brak dostępności w tym miesiącu."
+
+msgid "{date}, {status}"
+msgstr "{date}, {status}"
+
+msgid "Guests: {count}"
+msgstr "Goście: {count}"
+
+msgid "Season"
+msgstr "Sezon"
+
+msgid "Taxes and fees"
+msgstr "Podatki i opłaty"
+
+msgid "Choose an allowed arrival day."
+msgstr "Wybierz dozwolony dzień przyjazdu."
+
+msgctxt "guest calendar night"
+msgid "Closed"
+msgstr "Zamknięte"
+
+msgid "Your booking at {property} is confirmed"
+msgstr "Rezerwacja w obiekcie {property} jest potwierdzona"
+
+msgid "Hello {name},\n\nYour stay at {property} is confirmed. Check-in: {arrival_date}. Check-out: {departure_date}. Your booking reference is {booking_reference}.\n\nSee you soon,\n{office}"
+msgstr "Dzień dobry, {name},\n\npobyt w obiekcie {property} jest potwierdzony. Przyjazd: {arrival_date}. Wyjazd: {departure_date}. Numer rezerwacji: {booking_reference}.\n\nDo zobaczenia\n{office}"
+
+msgid "Payment received for {property}"
+msgstr "Potwierdzenie płatności za pobyt w obiekcie {property}"
+
+msgid "Hello {name},\n\nWe’ve received your payment of {amount} for {property}. Your booking reference is {booking_reference}.\n\nThank you,\n{office}"
+msgstr "Dzień dobry, {name},\n\notrzymaliśmy płatność w wysokości {amount} za pobyt w obiekcie {property}. Numer rezerwacji: {booking_reference}.\n\nDziękujemy\n{office}"
+
+msgid "See you in three days at {property}"
+msgstr "Za trzy dni zaczyna się pobyt w obiekcie {property}"
+
+msgid "Hello {name},\n\nYour stay at {property} begins on {date}. Check-in opens at {check_in_time}. Your booking reference is {booking_reference}. Let us know if you have any questions about arriving.\n\nSee you soon,\n{office}"
+msgstr "Dzień dobry, {name},\n\npobyt w obiekcie {property} zaczyna się {date}. Zameldowanie jest możliwe od {check_in_time}. Numer rezerwacji: {booking_reference}. W razie pytań dotyczących przyjazdu zapraszamy do kontaktu.\n\nDo zobaczenia\n{office}"
+
+msgid "Your booking at {property} has been cancelled"
+msgstr "Rezerwacja w obiekcie {property} została anulowana"
+
+msgid "Hello {name},\n\nYour booking at {property}, reference {booking_reference}, for arrival on {date} has been cancelled. Reply to this email if you have any questions.\n\nKind regards,\n{office}"
+msgstr "Dzień dobry, {name},\n\nrezerwacja w obiekcie {property} o numerze {booking_reference}, z przyjazdem zaplanowanym na {date}, została anulowana. W razie pytań można odpowiedzieć na tę wiadomość.\n\nPozdrawiamy\n{office}"
+
+msgid "Breakfast"
+msgstr "Śniadanie"
+
+msgid "Enter a whole number in the allowed range."
+msgstr "Wpisz liczbę całkowitą z dozwolonego zakresu."
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "Request this stay"
+msgstr "Zapytaj o ten pobyt"
+
+msgid "No payment now. The accommodation confirms availability and the price by email."
+msgstr "Bez płatności teraz. Obiekt potwierdzi dostępność i cenę e-mailem."
+
+msgid "Thank you. We received your stay request and will contact you to confirm availability."
+msgstr "Dziękujemy. Zapytanie o pobyt dotarło. Skontaktujemy się w sprawie potwierdzenia dostępności."
+
+msgid "Viewing request"
+msgstr "Prośba o obejrzenie"
+
+msgid "Stay request"
+msgstr "Zapytanie o pobyt"
+
+#. translators: %s: version number of Zeplanix Estate Pro, e.g. 1.4.1.
+#, php-format
+msgid "Online booking and payments are now part of Estate Pro + Stay. Install Zeplanix Estate Pro %s or later, or update to it, so guests can keep booking and paying online."
+msgstr "Rezerwacje i płatności online są teraz częścią pakietu Estate Pro + Stay. Zainstaluj wtyczkę Zeplanix Estate Pro w wersji %s lub nowszej albo ją zaktualizuj, aby goście mogli nadal rezerwować i płacić online."
+
+msgid "Booking details"
+msgstr "Szczegóły rezerwacji"
+
+msgid "Zeplanix Estate bookings"
+msgstr "Rezerwacje Zeplanix Estate"
+
+msgid "Upcoming or ongoing stay or unresolved payment problem: personal data for booking {reference} is kept for now."
+msgstr "Nadchodzący lub trwający pobyt albo nierozwiązany problem z płatnością: dane osobowe rezerwacji {reference} zostają na razie zachowane."
+
+#: includes/admin.php
+msgid "Not now"
+msgstr "Nie teraz"
+
+#: includes/admin.php
+msgid "Hide this notice"
+msgstr "Ukryj to powiadomienie"

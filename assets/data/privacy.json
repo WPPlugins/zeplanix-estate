@@ -1,0 +1,71 @@
+{
+  "author": "Zeplanix",
+  "nl": {
+    "title": "Bezoekaanvragen via Zeplanix Estate",
+    "text": "Bij een bezoekaanvraag bewaren we je naam, e-mailadres, optionele telefoonnummer, voorkeursmoment, vraag, het gekozen pand en het tijdstip van indienen. We gebruiken deze gegevens om contact op te nemen en een bezoek te plannen. Alleen Estate-beheerders met toegang tot aanvragen kunnen de aanvraag bekijken. Het kantoor krijgt een melding per e-mail met je naam, e-mailadres en het pand. De aanvraag blijft bewaard totdat een beheerder ze verwijdert. Een bewaartermijn van maximaal 12 maanden wordt aanbevolen. Voor inzage, verbetering of verwijdering kun je mailen naar {office_email}. Zeplanix Estate bewaart je IP-adres zelf niet. Om misbruik te beperken, gebruikt de plugin tijdelijk een beveiligde afgeleide code (hash), met maximaal vijf aanvragen per uur per IP-adres. Zeplanix Estate plaatst geen cookies."
+  },
+  "en": {
+    "title": "Viewing requests through Zeplanix Estate",
+    "text": "When you request a viewing, we store your name, email address, optional phone number, preferred time, question, selected property and submission time. We use these details to contact you and arrange a viewing. Only Estate managers with permission to read requests can see the request. The office receives an email notification with your name, email address and the property. We keep the request until a manager deletes it. A retention period of up to 12 months is recommended. To request access, correction or deletion, email {office_email}. Zeplanix Estate does not store the IP address itself. To limit misuse, the plugin temporarily uses a protected code derived from it (a hash) and allows up to five requests per hour per IP address. Zeplanix Estate sets no cookies."
+  },
+  "fr": {
+    "title": "Demandes de visite via Zeplanix Estate",
+    "text": "Quand vous demandez une visite, nous conservons votre nom, votre adresse e-mail, votre numéro de téléphone facultatif, le créneau souhaité, votre question, le bien choisi et l’heure d’envoi. Ces données servent à vous contacter et à organiser une visite. Seuls les gestionnaires Estate habilités peuvent consulter la demande. Le bureau reçoit un e-mail indiquant votre nom, votre adresse e-mail et le bien. La demande est conservée jusqu’à sa suppression par un gestionnaire. Une durée maximale de 12 mois est recommandée. Pour demander un accès, une rectification ou une suppression, écrivez à {office_email}. Zeplanix Estate ne conserve pas l’adresse IP elle-même. Pour limiter les abus, l’extension utilise temporairement une empreinte protégée de cette adresse et limite les envois à cinq par heure et par adresse IP. Zeplanix Estate ne dépose aucun cookie."
+  },
+  "de": {
+    "title": "Besichtigungsanfragen über Zeplanix Estate",
+    "text": "Bei einer Besichtigungsanfrage speichern wir Ihren Namen, Ihre E-Mail-Adresse, die freiwillige Telefonnummer, den Wunschtermin, Ihre Frage, die ausgewählte Immobilie und den Zeitpunkt der Anfrage. Wir verwenden diese Daten, um Sie zu kontaktieren und eine Besichtigung zu vereinbaren. Nur berechtigte Estate-Verwalter können die Anfrage einsehen. Das Büro erhält per E-Mail Ihren Namen, Ihre E-Mail-Adresse und die betreffende Immobilie. Die Anfrage bleibt gespeichert, bis sie gelöscht wird. Eine Aufbewahrung von höchstens zwölf Monaten wird empfohlen. Für Auskunft, Berichtigung oder Löschung schreiben Sie an {office_email}. Zeplanix Estate speichert die IP-Adresse selbst nicht. Zum Schutz vor Missbrauch verwendet das Plugin vorübergehend einen geschützten Hashwert und begrenzt die Anfragen auf fünf pro Stunde und IP-Adresse. Zeplanix Estate setzt keine Cookies."
+  },
+  "es": {
+    "title": "Solicitudes de visita mediante Zeplanix Estate",
+    "text": "Cuando solicitas una visita, guardamos tu nombre, correo electrónico, teléfono opcional, horario preferido, consulta, inmueble elegido y hora de envío. Usamos estos datos para contactar contigo y organizar la visita. Solo los administradores de Estate autorizados pueden consultar la solicitud. La oficina recibe un aviso por correo con tu nombre, correo electrónico e inmueble. Conservamos la solicitud hasta que un administrador la elimina. Se recomienda un plazo máximo de 12 meses. Para pedir acceso, rectificación o supresión, escribe a {office_email}. Zeplanix Estate no guarda la dirección IP en sí. Para limitar el abuso, el complemento usa temporalmente una huella digital protegida de la dirección y admite hasta cinco solicitudes por hora y dirección IP. Zeplanix Estate no instala cookies."
+  },
+  "it": {
+    "title": "Richieste di visita tramite Zeplanix Estate",
+    "text": "Quando chiedi una visita, conserviamo nome, indirizzo e-mail, numero di telefono facoltativo, orario preferito, domanda, immobile scelto e orario di invio. Usiamo questi dati per contattarti e organizzare una visita. Solo i gestori Estate autorizzati possono consultare la richiesta. L’ufficio riceve una notifica via e-mail con il tuo nome, indirizzo e-mail e l’immobile. La richiesta resta archiviata finché un gestore non la elimina. Si consiglia di conservarla per un massimo di 12 mesi. Per chiedere accesso, rettifica o cancellazione, scrivi a {office_email}. Zeplanix Estate non memorizza l’indirizzo IP. Per limitare gli abusi, il plugin usa temporaneamente un’impronta protetta derivata dall’indirizzo e accetta al massimo cinque richieste all’ora per indirizzo IP. Zeplanix Estate non imposta cookie."
+  },
+  "pl": {
+    "title": "Zgłoszenia chęci obejrzenia nieruchomości w Zeplanix Estate",
+    "text": "Po przesłaniu zgłoszenia zapisujemy imię i nazwisko, adres e-mail, opcjonalny numer telefonu, preferowany termin, pytanie, wybraną nieruchomość i czas wysłania. Dane służą do kontaktu i ustalenia terminu oglądania. Zgłoszenie widzą tylko osoby zarządzające Estate z odpowiednimi uprawnieniami. Biuro dostaje wiadomość e-mail z imieniem i nazwiskiem, adresem e-mail oraz informacją o nieruchomości. Zgłoszenie przechowujemy do chwili usunięcia przez osobę zarządzającą. Zalecany okres przechowywania to maksymalnie 12 miesięcy. W sprawie dostępu do danych, ich poprawienia lub usunięcia można napisać na {office_email}. Zeplanix Estate nie zapisuje samego adresu IP. Wtyczka tymczasowo używa jego zabezpieczonego skrótu, aby ograniczyć nadużycia do pięciu zgłoszeń na godzinę z jednego adresu IP. Zeplanix Estate nie zapisuje plików cookie."
+  },
+  "pt": {
+    "title": "Pedidos de visita através do Zeplanix Estate",
+    "text": "Ao pedir uma visita, guardamos o nome, email, telefone opcional, horário preferido, pergunta, imóvel escolhido e data do pedido. Usamos estes dados para entrar em contacto e organizar a visita. Só gestores Estate com permissão para ler pedidos têm acesso. O escritório recebe uma notificação por email com o nome, email e imóvel. Guardamos o pedido até um gestor o eliminar. Recomendamos até 12 meses de conservação. Para acesso, correção ou eliminação, contacte {office_email}. O Zeplanix Estate não guarda o endereço IP. Para limitar abusos, usa temporariamente um código protegido derivado do IP (hash), permitindo até cinco pedidos por hora e por IP. O Zeplanix Estate não instala cookies."
+  },
+  "cs": {
+    "title": "Žádosti o prohlídku přes Zeplanix Estate",
+    "text": "Při žádosti o prohlídku ukládáme jméno, email, nepovinný telefon, požadovaný termín, dotaz, vybranou nemovitost a čas odeslání. Údaje používáme ke kontaktování a domluvě prohlídky. Žádost vidí pouze správci Estate s oprávněním číst žádosti. Kancelář obdrží email se jménem, emailem a nemovitostí. Žádost uchováváme do smazání správcem. Doporučujeme nejvýše 12 měsíců. Pro přístup, opravu nebo smazání napište na {office_email}. Zeplanix Estate neukládá samotnou IP adresu. Pro omezení zneužití dočasně používá chráněný kód odvozený z IP (hash) a povoluje nejvýše pět žádostí za hodinu na IP adresu. Zeplanix Estate nenastavuje cookies."
+  },
+  "ro": {
+    "title": "Cereri de vizionare prin Zeplanix Estate",
+    "text": "La solicitarea unei vizionări, stocăm numele, emailul, telefonul opțional, ora preferată, întrebarea, proprietatea selectată și ora trimiterii. Folosim datele pentru a vă contacta și a organiza vizionarea. Doar administratorii Estate cu permisiunea de a citi cereri au acces. Biroul primește un email cu numele, emailul și proprietatea. Păstrăm cererea până când un administrator o șterge. Recomandăm cel mult 12 luni. Pentru acces, corectare sau ștergere, scrieți la {office_email}. Zeplanix Estate nu stochează adresa IP propriu-zisă. Pentru prevenirea abuzurilor, utilizează temporar un cod protejat derivat din IP (hash) și permite cel mult cinci cereri pe oră pentru fiecare IP. Zeplanix Estate nu setează cookie-uri."
+  },
+  "tr": {
+    "title": "Zeplanix Estate üzerinden ziyaret talepleri",
+    "text": "Ziyaret talebinde adınızı, e-posta adresinizi, isteğe bağlı telefon numaranızı, tercih ettiğiniz zamanı, sorunuzu, seçilen gayrimenkulü ve gönderim zamanını saklarız. Bunları sizinle iletişime geçmek ve ziyaret ayarlamak için kullanırız. Yalnızca talep okuma yetkisi olan Estate yöneticileri talebi görebilir. Ofise adınız, e-posta adresiniz ve gayrimenkul bilgisiyle bildirim gönderilir. Talep, yönetici silene kadar saklanır. En fazla 12 ay önerilir. Erişim, düzeltme veya silme için {office_email} adresine yazın. Zeplanix Estate IP adresinin kendisini saklamaz. Kötüye kullanımı sınırlamak için geçici olarak IP'den türetilen korumalı bir kod (hash) kullanır ve IP başına saatte en fazla beş talebe izin verir. Zeplanix Estate çerez yerleştirmez."
+  },
+  "ru": {
+    "title": "Заявки на просмотр через Zeplanix Estate",
+    "text": "При заявке на просмотр мы сохраняем имя, email, необязательный телефон, удобное время, вопрос, выбранный объект и время отправки. Эти данные используются для связи и организации просмотра. Заявку видят только управляющие Estate с правом чтения заявок. Офис получает email с именем, адресом почты и объектом. Заявка хранится до удаления управляющим. Рекомендуемый срок хранения — до 12 месяцев. Для доступа, исправления или удаления напишите на {office_email}. Zeplanix Estate не хранит сам IP-адрес. Для защиты от злоупотреблений временно используется защищённый код на основе IP (хеш); допускается до пяти заявок в час с одного IP-адреса. Zeplanix Estate не устанавливает cookies."
+  },
+  "hr": {
+    "title": "Zahtjevi za razgledavanje putem Zeplanix Estate",
+    "text": "Pri zahtjevu za razgledavanje spremamo ime, email, neobvezni telefon, željeni termin, pitanje, odabranu nekretninu i vrijeme slanja. Podatke koristimo za kontakt i dogovor razgledavanja. Pristup imaju samo Estate upravitelji s dopuštenjem čitanja zahtjeva. Ured prima email s imenom, emailom i nekretninom. Zahtjev čuvamo dok ga upravitelj ne izbriše. Preporučujemo najviše 12 mjeseci. Za pristup, ispravak ili brisanje javite se na {office_email}. Zeplanix Estate ne sprema samu IP adresu. Za ograničavanje zlouporabe privremeno koristi zaštićeni kod izveden iz IP adrese (hash), uz najviše pet zahtjeva na sat po IP adresi. Zeplanix Estate ne postavlja kolačiće."
+  },
+  "sv": {
+    "title": "Visningsförfrågningar via Zeplanix Estate",
+    "text": "När du begär en visning sparar vi namn, mejladress, valfritt telefonnummer, önskad tid, fråga, vald bostad och tidpunkt för förfrågan. Vi använder uppgifterna för att kontakta dig och ordna visningen. Endast Estate-administratörer med rätt att läsa förfrågningar kan se dem. Kontoret får ett mejl med namn, mejladress och bostad. Vi behåller förfrågan tills en administratör raderar den. Högst 12 månaders lagring rekommenderas. För åtkomst, rättelse eller radering, mejla {office_email}. Zeplanix Estate sparar inte själva IP-adressen. För att begränsa missbruk används tillfälligt en skyddad kod som härleds från IP-adressen (hash), med högst fem förfrågningar per timme och IP-adress. Zeplanix Estate sätter inga kakor."
+  },
+  "ar": {
+    "title": "طلبات المعاينة عبر Zeplanix Estate",
+    "text": "عند طلب معاينة، نحفظ الاسم والبريد الإلكتروني ورقم الهاتف الاختياري والموعد المفضل والسؤال والعقار المختار ووقت الإرسال. نستخدم هذه البيانات للتواصل معك وترتيب المعاينة. لا يطلع على الطلب إلا مديرو Estate الذين لديهم صلاحية قراءة الطلبات. يتلقى المكتب رسالة تتضمن الاسم والبريد الإلكتروني والعقار. نحتفظ بالطلب حتى يحذفه مدير. نوصي بمدة احتفاظ لا تتجاوز 12 شهرًا. لطلب الاطلاع أو التصحيح أو الحذف، راسل {office_email}. لا يحفظ Zeplanix Estate عنوان IP نفسه. للحد من إساءة الاستخدام، يستخدم مؤقتًا رمزًا محميًا مشتقًا منه (تجزئة)، ويسمح بخمسة طلبات كحد أقصى في الساعة لكل عنوان IP. لا يضع Zeplanix Estate ملفات تعريف ارتباط."
+  },
+  "zh": {
+    "title": "通过Zeplanix Estate提交的看房申请",
+    "text": "申请看房时，我们保存您的姓名、邮箱、可选电话、意向时间、问题、所选房产及提交时间。这些信息用于联系您并安排看房。只有有权读取申请的Estate管理员可以查看。办公室会收到包含姓名、邮箱和房产的通知邮件。申请保留至管理员删除，建议最长保留12个月。如需查阅、更正或删除，请联系{office_email}。Zeplanix Estate不保存IP地址本身。为限制滥用，插件临时使用由IP派生的受保护代码（哈希），每个IP每小时最多允许五次申请。Zeplanix Estate不设置Cookie。"
+  },
+  "ja": {
+    "title": "Zeplanix Estateでの内覧申込",
+    "text": "内覧申込時に氏名、メールアドレス、任意の電話番号、希望日時、質問、選択した物件、送信日時を保存します。連絡と内覧の手配に使用します。申込を読む権限を持つEstate管理者のみが閲覧できます。事務所には氏名、メールアドレス、物件を含む通知メールを送信します。管理者が削除するまで保管し、保管期間は最長12か月を推奨します。開示、訂正、削除のご依頼は{office_email}までご連絡ください。Zeplanix EstateはIPアドレスそのものを保存しません。不正利用を制限するため、一時的にIPから生成した保護されたコード（ハッシュ）を使用し、IPごとに1時間あたり最大5件の申込を許可します。Zeplanix EstateはCookieを設定しません。"
+  }
+}
