@@ -1,14 +1,14 @@
-=== Zeplanix Estate – Real Estate Listings & Holiday Rentals ===
+=== Zeplanix Estate – Real Estate Plugin: Property Listings, Vacation Rentals & Availability Calendar ===
 Contributors: zeplanix
 Tags: real estate, property listings, vacation rental, availability calendar, property
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.7
+Stable tag: 1.0.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Show properties for sale and rent and holiday stays on your WordPress site. Visitors request a viewing or a stay.
+Real estate listings for sale and rent and vacation rentals with an availability calendar. Visitors request a viewing or a stay.
 
 == Description ==
 
@@ -42,9 +42,15 @@ Zeplanix Estate brings your properties for sale and rent together in a showroom 
 
 = Who is it for? =
 
-* Estate agents, property managers and landlords
-* Holiday homes, B&Bs, hotels, holiday parks and campsites
-* Web designers who build websites for them
+* **Real estate agents, estate agents, realtors and real estate agencies:** real estate listings, property listings and a real estate website on WordPress
+* **Property for sale:** houses for sale, homes for sale, apartments for sale, flats for sale, villas for sale, building land and plots for sale, commercial property for sale, shops and offices for sale, garages and parking spaces for sale
+* **Property for rent:** houses for rent, homes for rent, apartments for rent, flats for rent, villas for rent, commercial property for rent, shops and offices for rent, garages and parking spaces for rent, long-term rentals and rental property
+* **Property managers, landlords and real estate brokers** who list their own properties for sale or for rent
+* **Vacation rentals and holiday rentals:** holiday homes, holiday apartments, cottages and chalets with an availability calendar and booking requests
+* **Hotels, B&Bs and guest houses:** room listings with an availability calendar and booking requests
+* **Holiday parks, resorts, campsites and glamping:** chalets, lodges, pitches, tents and cabins
+* New-build projects with units (with Zeplanix Estate Pro)
+* Web designers who build real estate and vacation rental websites for their clients
 
 Zeplanix Estate is available in 7 languages: English, Dutch, French, German, Spanish, Italian and Polish. The translations ship with the plugin. When translate.wordpress.org has a language pack, WordPress installs and updates it automatically and the pack is used instead. Regional variants such as French (Belgium) or German (Austria) use the main language when they have no pack of their own.
 
@@ -162,6 +168,9 @@ This plugin can connect to the following outside services. Nothing is sent befor
 
 == Upgrade Notice ==
 
+= 1.0.8 =
+New plugin name on WordPress.org. Nothing changes on your website.
+
 = 1.0.7 =
 Important on WordPress 7.2: the property overview showed the number of results but no properties. Update to show your listings again.
 
@@ -187,6 +196,9 @@ If you take bookings online, update Zeplanix Estate Pro to 1.1.1 first. Privacy 
 Online booking and payments moved to Zeplanix Estate Pro + Stay. If you take bookings online, update Zeplanix Estate Pro to 1.1.0 first, then update this plugin. Your bookings, vouchers and settings stay in the database.
 
 == Changelog ==
+
+= 1.0.8 =
+* Plugin page: the name and short description now say what the plugin does: real estate listings, vacation rentals and an availability calendar. No change to the plugin itself.
 
 = 1.0.7 =
 * Fix: on WordPress 7.2 the property overview showed the number of results but no properties. The sort button for visitors without JavaScript no longer uses a noscript element, which WordPress 7.2 removes together with everything after it.

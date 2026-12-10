@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:       Zeplanix Estate – Real Estate Listings & Holiday Rentals
+ * Plugin Name:       Zeplanix Estate – Real Estate Plugin: Property Listings, Vacation Rentals & Availability Calendar
  * Plugin URI:        https://zeplanix.com/estate/
  * Description:       Show properties for sale and rent on your WordPress site. Help visitors find a property and request a viewing.
- * Version:           1.0.7
+ * Version:           1.0.8
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Zeplanix
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'ZXES_VERSION', '1.0.7' );
+define( 'ZXES_VERSION', '1.0.8' );
 define( 'ZXES_FILE', __FILE__ );
 define( 'ZXES_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ZXES_URL', plugin_dir_url( __FILE__ ) );
