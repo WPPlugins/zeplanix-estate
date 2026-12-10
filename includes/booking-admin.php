@@ -262,7 +262,8 @@ function zxes_unit_seasons_box( $post ) {
 		$h .= $row( $i, $s );
 	}
 	$h .= '</div><template data-zxes-tpl>' . $row( '__i__', array() ) . '</template>';
-	$h .= '<noscript>' . $row( count( $u['seasons'] ), array() ) . '</noscript>';
+	/* 1.0.7: an empty row for use without JavaScript, hidden by booking-admin.css when scripts run (no <noscript>: WordPress 7.2 wp_kses() drops everything after it). An untouched row is not saved. */
+	$h .= '<div class="zxes-nojs">' . $row( count( $u['seasons'] ), array() ) . '</div>';
 	$h .= '<p><button type="button" class="button" data-zxes-add>' . esc_html__( 'Add season', 'zeplanix-estate' ) . '</button></p></div>';
 	echo wp_kses( $h, zxes_kses_admin() );
 }

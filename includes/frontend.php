@@ -213,7 +213,8 @@ function zxes_shortcode( $atts ) {
 	foreach ( array( 'new' => __( 'Newest', 'zeplanix-estate' ), 'lo' => __( 'Price low to high', 'zeplanix-estate' ), 'hi' => __( 'Price high to low', 'zeplanix-estate' ), 'area' => __( 'Largest living area', 'zeplanix-estate' ) ) as $sk => $sl ) {
 		$h .= '<option value="' . esc_attr( $sk ) . '"' . selected( $f['sort'], $sk, false ) . '>' . esc_html( $sl ) . '</option>';
 	}
-	$h .= '</select><noscript><button class="es-btn" type="submit">' . esc_html__( 'Sort', 'zeplanix-estate' ) . '</button></noscript></form>' . ( function_exists( 'zxes_alert_button' ) ? zxes_alert_button( $f, $mode ) : '' ) . '</div>' . ( $map ? '<div class="es-mapwrap"><div class="es-grid" data-view="list">' : '<div class="es-grid">' );
+	/* 1.0.7: no <noscript> (WordPress 7.2 wp_kses() drops everything after it); estate.css hides the button when scripts run. */
+	$h .= '</select><button class="es-btn es-nojs" type="submit">' . esc_html__( 'Sort', 'zeplanix-estate' ) . '</button></form>' . ( function_exists( 'zxes_alert_button' ) ? zxes_alert_button( $f, $mode ) : '' ) . '</div>' . ( $map ? '<div class="es-mapwrap"><div class="es-grid" data-view="list">' : '<div class="es-grid">' );
 	$h .= $q->have_posts() ? implode( '', array_map( 'zxes_card_html', wp_list_pluck( $q->posts, 'ID' ) ) ) : '<div class="es-empty">' . esc_html__( 'Nothing matches these filters.', 'zeplanix-estate' ) . '</div>';
 	$h .= '</div>';
 	if ( $map ) {

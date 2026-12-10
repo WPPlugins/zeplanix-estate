@@ -94,3 +94,4 @@
 .zxes-direct-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px}
 .zxes-direct p,.zxes-direct-none,.zxes-direct-warn{margin:.3em 0}
 .zxes-direct-warn{color:#996800;font-weight:600}
+@media (scripting:enabled){.zxes-nojs{display:none}}

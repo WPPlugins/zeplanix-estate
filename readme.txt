@@ -1,10 +1,10 @@
-=== Zeplanix Estate ===
+=== Zeplanix Estate – Real Estate Listings & Holiday Rentals ===
 Contributors: zeplanix
-Tags: real estate, property listings, holiday rentals, booking requests, availability calendar
+Tags: real estate, property listings, vacation rental, availability calendar, property
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.6
+Stable tag: 1.0.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -46,13 +46,22 @@ Zeplanix Estate brings your properties for sale and rent together in a showroom 
 * Holiday homes, B&Bs, hotels, holiday parks and campsites
 * Web designers who build websites for them
 
-Zeplanix Estate is available in 7 languages: English, Dutch, French, German, Spanish, Italian and Polish. The translations ship with the plugin. When translate.wordpress.org has a language pack, WordPress installs and updates it automatically and the pack is used instead. Regional variants such as French (Belgium) or German (Austria) use the main language when they have no pack of their own. Zeplanix Estate Pro adds 10 more languages for the whole plugin: Portuguese, Czech, Romanian, Turkish, Russian, Croatian, Swedish, Arabic, Simplified Chinese and Japanese. Arabic components use right-to-left layout.
+Zeplanix Estate is available in 7 languages: English, Dutch, French, German, Spanish, Italian and Polish. The translations ship with the plugin. When translate.wordpress.org has a language pack, WordPress installs and updates it automatically and the pack is used instead. Regional variants such as French (Belgium) or German (Austria) use the main language when they have no pack of their own.
 
-Pro also adds valuations, double-opt-in search alerts, new-build projects, multiple offices, regions and agency blocks. The six new style families each have a light and a dark theme.
+= Upgrade to Zeplanix Estate Pro =
 
-Zeplanix Estate Pro + Stay turns booking requests into online bookings: guests book and pay online (Stripe), with a booking calendar for the owner and a mobile planner for reception and housekeeping, calendar sync with Airbnb, Booking.com and Vrbo (iCal), gift vouchers, a guest portal with house guide, smart prices, extras, a direct-booking advantage, review requests and refunds.
+Zeplanix Estate Pro is a separate plugin that you install next to Zeplanix Estate.
 
-Zeplanix Estate Pro and Pro + Stay are separate paid plugins. Plans and pricing: [zeplanix.com/estate](https://zeplanix.com/estate/)
+* **42 themes** in total and **25 card styles**, with control over colours, typography, spacing, images and layout
+* **Valuation form** for owners who want to sell
+* **Search alerts** with double opt-in
+* **New-build projects** with their units, "from" price and percentage sold
+* **Multiple offices, regions and agency blocks**
+* **10 more languages:** Portuguese, Czech, Romanian, Turkish, Russian, Croatian, Swedish, Arabic, Simplified Chinese and Japanese (with right-to-left layout for Arabic)
+
+**Zeplanix Estate Pro + Stay** turns booking requests into online bookings: guests book and pay online (Stripe), with a booking calendar for the owner and a mobile planner for reception and housekeeping, calendar sync with Airbnb, Booking.com and Vrbo (iCal), gift vouchers, a guest portal with house guide, smart prices, extras, a direct-booking advantage, review requests and refunds.
+
+[See the plans and prices](https://zeplanix.com/estate/) | [Try the showroom demo](https://zeplanix.com/estate/showroom/)
 
 = Useful links =
 
@@ -153,6 +162,9 @@ This plugin can connect to the following outside services. Nothing is sent befor
 
 == Upgrade Notice ==
 
+= 1.0.7 =
+Important on WordPress 7.2: the property overview showed the number of results but no properties. Update to show your listings again.
+
 = 1.0.6 =
 Security review: the availability calendar, price check and booking form only answer for a published accommodation, and admin notices can be hidden. Nothing changes for your visitors or your data.
 
@@ -175,6 +187,11 @@ If you take bookings online, update Zeplanix Estate Pro to 1.1.1 first. Privacy 
 Online booking and payments moved to Zeplanix Estate Pro + Stay. If you take bookings online, update Zeplanix Estate Pro to 1.1.0 first, then update this plugin. Your bookings, vouchers and settings stay in the database.
 
 == Changelog ==
+
+= 1.0.7 =
+* Fix: on WordPress 7.2 the property overview showed the number of results but no properties. The sort button for visitors without JavaScript no longer uses a noscript element, which WordPress 7.2 removes together with everything after it.
+* Fix: on WordPress 7.2 the Seasons box of a room type lost its "Add season" button for the same reason.
+* The plugin name now says what it does: Zeplanix Estate – Real Estate Listings & Holiday Rentals.
 
 = 1.0.6 =
 * Security: the availability calendar, the price check (REST), the availability shortcode and the stay request form only answer when the room type and its accommodation are both published and not password-protected. A published room type under a draft or private accommodation no longer shows its availability.
